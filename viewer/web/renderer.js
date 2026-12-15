@@ -40,8 +40,9 @@ function actor(asset,subject,start) {
   const q=new T.Quaternion(),r=new T.Euler()
   const ctrl=name=>controls.get(name)?.node
   const speechRig=ctrl('speech_rig')
-  const usesSpeech=channels.has('speech')&&speechMorphs.length>0&&Boolean(speechRig)
-  if(speechRig)speechRig.visible=usesSpeech
+  const matchedSpeech=new Set(speechMorphs.map(([, ,shape])=>shape))
+  const usesSpeech=channels.has('speech')&&matchedSpeech.size===speechShapes.length&&Boolean(speechRig)
+  if(speechRig)speechRig.visible=usesSpeech||speechRig.userData.integrated_face===true
   return {root,update(frame,fps){
     const v=sample(channels,frame)
     root.position.fromArray(v.position)
