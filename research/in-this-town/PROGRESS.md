@@ -1,20 +1,20 @@
 # In This Town · Review progress
 
-**169 of 5,000 distinct, in-format videos reviewed and rated** as of 2026-12-15 at 19:50:41 UTC. **4,831 remain.** Across all reviewed posts, the team inspected 2:56:03 of footage. Qualifying videos account for 2:45:17.
+**175 of 5,000 distinct, in-format videos reviewed and rated** as of 2026-12-15 at 19:54:35 UTC. **4,825 remain.** Across all reviewed posts, the team inspected 3:05:54 of footage. Qualifying videos account for 2:51:50.
 
-[Latest batch](batches/2026-12-15-018.md) · [Index](index.csv) · [Source queue](queue.csv) · [Resume work](RESUME.md)
+[Latest batch](batches/2026-12-15-019.md) · [Index](index.csv) · [Source queue](queue.csv) · [Resume work](RESUME.md)
 
 | Platform | Posts | Reviewed or blocked | Reviewed | Rated | Qualifying | Blocked | In progress | Unattempted |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| TikTok | 1,075 | 191 | 181 | 181 | 169 | 10 | 5 | 879 |
+| TikTok | 1,075 | 201 | 190 | 190 | 175 | 11 | 5 | 869 |
 | YouTube | 3,925 | 9 | 0 | 0 | 0 | 9 | 0 | 3,916 |
-| **Total** | 5,000 | 200 | 181 | 181 | 169 | 19 | 5 | 4,795 |
+| **Total** | 5,000 | 210 | 190 | 190 | 175 | 20 | 5 | 4,785 |
 
 ## What counts
 
 The queue records 5,000 candidate posts, including 1,244 retained from the original Core list and 3,756 additional leads. Core is a screening label until someone examines the footage. The index records actual review status and format decisions. Each qualifying video needs a complete review, an original timed story breakdown, a Good or Bad judgment, and a distinct in-format story video. Views are dated public snapshots and do not determine ratings.
 
-Of the qualifying videos, 147 received Good and 22 received Bad. The early sample favors accessible clips and cannot establish a success rate. A clear rule and an earned payoff or cliffhanger support Good. Weak causality, a confusing rule or an unfulfilled promise support Bad. Unclear evidence stays unrated.
+Of the qualifying videos, 153 received Good and 22 received Bad. The early sample favors accessible clips and cannot establish a success rate. A clear rule and an earned payoff or cliffhanger support Good. Weak causality, a confusing rule or an unfulfilled promise support Bad. Unclear evidence stays unrated.
 
 ## Completed posts outside the goal
 
@@ -32,6 +32,9 @@ Of the qualifying videos, 147 received Good and 22 received Bad. The early sampl
 | [A compliment that leaves a friend airborne](story-beats/tiktok/7712455782788320532.md) | Duplicate | Same head-inflation story and footage as tiktok-7712188565781826849. |
 | [A race for the final profile tile](story-beats/tiktok/7709957795763817761.md) | Off-format | A viewer promotion invites comments in exchange for a profile tile. |
 | [The dishwasher excuse, earlier upload](story-beats/tiktok/7713302039731768590.md) | Duplicate | Same dishwasher clue and door sequence as tiktok-7714878491371605269. Reviewed later despite the earlier upload date. |
+| [A road paved with profile pictures](story-beats/tiktok/7709549632791006496.md) | Off-format | A second promotion offers a profile tile for a comment. This installment has a distinct road-repair story. |
+| [The archive of stolen voices, earlier upload](story-beats/tiktok/7710782217739341074.md) | Duplicate | Same recorded-message and lost-voices story as tiktok-7714135391397219590. The earlier-dated upload was reviewed second. |
+| [One spectator at the window](story-beats/tiktok/7719379629848431902.md) | Duplicate | Same dance challenge, crowd response and window ending as tiktok-7716034796857593119. |
 
 These records retain their story notes and ratings. Each exclusion needs a distinct qualifying replacement. A blocked post needs authorized playback or a replacement. Both original YouTube references remain blocked. A separate failed attempt on a possible repost outside the queue appears only in the pilot report.
 
@@ -43,6 +46,7 @@ Use [restart instructions](RESUME.md) to avoid repeating reviews. [Checksums](ch
 
 ## Batch history
 
+- [Batch 019](batches/2026-12-15-019.md)
 - [Batch 018](batches/2026-12-15-018.md)
 - [Batch 017](batches/2026-12-15-017.md)
 - [Batch 016](batches/2026-12-15-016.md)
