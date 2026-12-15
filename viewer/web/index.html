@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Shorts Studio</title><link rel="stylesheet" href="/styles.css"><link rel="icon" href="data:,">
+  <script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+</head>
+<body>
+  <header>
+    <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M2 7l9-5v22l-9 5zm11 0l9-5v22l-9 5zm11 0l6-3v21l-6 4z"/></svg>Shorts Studio</div>
+    <div id="title"></div>
+    <button class="primary" id="export" disabled><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 14v6h16v-6"/></svg><span>Export MP4</span></button>
+  </header>
+  <main>
+    <aside>
+      <h2>Sequence <output id="count"></output></h2>
+      <nav id="cuts" aria-label="Shots"></nav>
+    </aside>
+    <section id="preview">
+      <div class="stage"><canvas id="screen" width="360" height="640" aria-label="Film preview"></canvas></div>
+      <div class="transport">
+        <div class="secondary"><button id="replay" aria-label="Restart" title="Restart"><svg viewBox="0 0 24 24"><path d="M3 4v6h6M3.5 10a9 9 0 1 1 1 7"/></svg></button></div>
+        <div>
+          <button id="prev" title="Previous frame (←)" aria-label="Previous frame"><svg viewBox="0 0 24 24"><path d="M5 5v14m14-14L9 12l10 7Z"/></svg></button>
+          <button id="play" title="Play / pause (Space)" aria-label="Play"><svg viewBox="0 0 24 24"><path id="playicon" d="M6 4v16l14-8Z" fill="currentColor"/></svg></button>
+          <button id="next" title="Next frame (→)" aria-label="Next frame"><svg viewBox="0 0 24 24"><path d="M19 5v14M5 5l10 7-10 7Z"/></svg></button>
+        </div>
+        <div class="secondary"><button id="sound" title="Audio preview" aria-label="Audio preview" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M2 9h4l6-5v16l-6-5H2zm14-1q4 4 0 8m3-11q7 7 0 14"/></svg></button><button id="cc" title="Captions in preview and export" aria-label="Captions" aria-pressed="true">CC</button></div>
+      </div>
+    </section>
+    <aside class="inspector">
+      <h2>Output</h2>
+      <label>Resolution<select id="resolution"><option value="360">360 × 640</option><option value="540">540 × 960</option><option value="720" selected>720 × 1280</option><option value="1080">1080 × 1920</option></select></label>
+      <dl><dt>Format</dt><dd>9:16</dd><dt>Frame rate</dt><dd id="fps"></dd><dt>Audio</dt><dd id="audio"></dd><dt>Captions</dt><dd id="subs"></dd></dl>
+      <h2>On stage</h2>
+      <div id="cast"></div>
+      <div class="bottom"><span id="loaded"></span><span id="state" role="status">Loading project…</span></div>
+    </aside>
+  </main>
+  <footer>
+    <div class="timing"><strong id="tc">00:00:00</strong> / <span id="total"></span><span id="shot"></span><output id="fr"></output></div>
+    <div class="track">
+      <div id="ticks"></div><div id="bars"></div>
+      <div id="marker"></div>
+      <input id="seek" type="range" min="0" step="1" value="0" aria-label="Frame">
+    </div>
+  </footer>
+  <div id="notice" role="alert" hidden></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
