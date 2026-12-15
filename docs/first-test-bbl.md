@@ -3,8 +3,9 @@
 Use the BBL short as the first Blender production benchmark. Target a 1:1 private comparison of the reference's runtime, shot order, framing, performance beats, and sound cues. Do not publish the reconstruction or put third-party audio or footage in this repository.
 
 - Reference: [Santa Sahur gifts BBLs for Christmas](https://www.tiktok.com/@onlyfruitsceo/video/7717024425241070887)
-- Available: the supplied audio-only export, approximately 60.32 seconds.
-- Missing: the source video frames. The later batch contained five different MP4s. Do not infer the exact shot order from the audio or substitute another Santa Sahur clip. No animation has been built for this benchmark yet.
+- Source MP4 received and verified: 720 × 1280, 30 fps, 1,831 frames (61.033 seconds), 26 shots.
+- The supplied MP4, extracted audio, and derived benchmark-only assets stay private. No reference frames go into rendered output.
+- Blender authors assets; Three.js is now the playback and rendering engine. Export explicit frames at fixed time steps, then encode MP4 with FFmpeg. This is distinct from recording a live browser session.
 
 ## Test order
 

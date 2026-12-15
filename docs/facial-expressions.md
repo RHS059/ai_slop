@@ -49,6 +49,6 @@ Example at 24 fps: REST on frame 1, CLOSED on 5, OPEN on 7, ROUND on 11, REST on
 - Scrub one line with a blink and a brow move. Verify speech and expression move independently.
 - Check an Eevee viewport preview with the final rig and listen for contact sounds and vowels at phone size.
 
-**Verified so far:** Blender 4.3.2 set exactly one of six placeholder objects visible in both viewport and render flags at seven test frames. This checks switching only. The character rig and visual fit are not built or tested yet.
+**Verified so far:** Blender 4.3.2 set exactly one of six placeholder objects visible in both viewport and render flags at seven test frames. This checks switching only. The [bald base rig](../characters/bald-base/README.md) now has its own pose and GLB round-trip tests. Visual render review is recorded separately.
 
 Reference: [Blender keyframe interpolation](https://docs.blender.org/manual/en/latest/animation/keyframes/introduction.html).
