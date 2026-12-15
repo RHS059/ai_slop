@@ -1,20 +1,20 @@
 # In This Town · Review progress
 
-**417 of 5,000 distinct, in-format videos reviewed and rated** as of 2026-12-15 at 21:59:43 UTC. **4,583 remain.** Across all reviewed posts, the team inspected 8:46:05 of footage. Qualifying videos account for 8:08:55.
+**422 of 5,000 distinct, in-format videos reviewed and rated** as of 2026-12-15 at 22:01:26 UTC. **4,578 remain.** Across all reviewed posts, the team inspected 8:55:59 of footage. Qualifying videos account for 8:17:14.
 
-[Latest batch](batches/2026-12-15-062.md) · [Index](index.csv) · [Source queue](queue.csv) · [Resume work](RESUME.md)
+[Latest batch](batches/2026-12-15-063.md) · [Index](index.csv) · [Source queue](queue.csv) · [Resume work](RESUME.md)
 
 | Platform | Posts | Reviewed or blocked | Reviewed | Rated | Qualifying | Blocked | In progress | Unattempted |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| TikTok | 1,075 | 472 | 449 | 448 | 417 | 23 | 5 | 598 |
+| TikTok | 1,075 | 478 | 455 | 454 | 422 | 23 | 5 | 592 |
 | YouTube | 3,925 | 9 | 0 | 0 | 0 | 9 | 0 | 3,916 |
-| **Total** | 5,000 | 481 | 449 | 448 | 417 | 32 | 5 | 4,514 |
+| **Total** | 5,000 | 487 | 455 | 454 | 422 | 32 | 5 | 4,508 |
 
 ## What counts
 
 The queue records 5,000 candidate posts, including 1,244 retained from the original Core list and 3,756 additional leads. Core is a screening label until someone examines the footage. The index records actual review status and format decisions. Each qualifying video needs a complete review, an original timed story breakdown, a Good or Bad judgment, and a distinct in-format story video. Views are dated public snapshots and do not determine ratings.
 
-Of the qualifying videos, 380 received Good and 37 received Bad. The early sample favors accessible clips and cannot establish a success rate. A clear rule and an earned payoff or cliffhanger support Good. Weak causality, a confusing rule or an unfulfilled promise support Bad. Unclear evidence stays unrated.
+Of the qualifying videos, 385 received Good and 37 received Bad. The early sample favors accessible clips and cannot establish a success rate. A clear rule and an earned payoff or cliffhanger support Good. Weak causality, a confusing rule or an unfulfilled promise support Bad. Unclear evidence stays unrated.
 
 ## Completed posts outside the goal
 
@@ -52,6 +52,7 @@ Of the qualifying videos, 380 received Good and 37 received Bad. The early sampl
 | [A third view of the city on a cap](story-beats/tiktok/7714538922470165774.md) | Duplicate | Same city on a giant’s head as tiktok-7712139872013798678 and tiktok-7713161479482002740, matching in animation, sound and sequence. |
 | [The race for a territory crown](story-beats/tiktok/7708507790553156886.md) | Off-format | A game demonstration teaches territory capture, collectible rewards and timed events before inviting viewers to play. |
 | [A job interview without its narration](story-beats/tiktok/7713625051303578902.md) | Duplicate | The restaurant footage repeats tiktok-7709271608761896225. This upload loses its narration at 15.035 seconds, changing the standalone assessment. |
+| [The empty matching boot](story-beats/tiktok/7718245739981196558.md) | Duplicate | Same animation and narration as tiktok-7718016850113678625, from the crowded boot and ladder through the final view of both towns. |
 
 These records retain their story notes and ratings. Each exclusion needs a distinct qualifying replacement. A blocked post needs authorized playback or a replacement. Both original YouTube references remain blocked. A separate failed attempt on a possible repost outside the queue appears only in the pilot report.
 
@@ -63,6 +64,7 @@ Use [restart instructions](RESUME.md) to avoid repeating reviews. [Checksums](ch
 
 ## Batch history
 
+- [Batch 063](batches/2026-12-15-063.md)
 - [Batch 062](batches/2026-12-15-062.md)
 - [Batch 061](batches/2026-12-15-061.md)
 - [Batch 060](batches/2026-12-15-060.md)
