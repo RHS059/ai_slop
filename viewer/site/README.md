@@ -37,3 +37,12 @@ ffprobe -v error -count_frames -show_entries stream=codec_name,width,height,avg_
 ffmpeg -v error -xerror -i First-take.mp4 -f null -
 ```
 
+
+
+## Lighting calibration and MCP
+
+The lighting lab is available under `/lighting-lab/`. It shows a matte and a chrome sphere in a four-wall scene. The window and the overhead panel can be isolated without changing exposure. Chrome reflects a live cube capture of the room; diffuse bounce uses one probe. The overhead spot approximates a panel, so treat this as a controlled renderer test, not a physical calibration. `?palette=neutral` and `?palette=rgb` compare wall finishes at a fixed view.
+
+For the authenticated Worker build, place the static output under `dist/client`, run `node mcp/build.mjs /absolute/path/to/dist https://your-site-host`, bind those static assets as `ASSETS`, apply the migrations under `mcp/drizzle/` to the `DB` binding, and enable Sites MCP on the private Site. The Worker supports listing projects, inspecting a timeline, resolving an exact frame URL and reading or saving the calibration lights and palette. It does not encode movies on the server.
+
+Select **Add audio** to hear your own local soundtrack or the audio from an MP4 during preview. The source stays on your device, and the hosted export remains silent.

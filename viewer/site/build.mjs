@@ -66,6 +66,7 @@ if(privateProject){
 }
 write('project.json',JSON.stringify({projects}))
 for(const file of ['app.js','encode.js'])local(file,join(here,file))
+for(const file of ['index.html','room.js'])local('lighting-lab/'+file,join(here,'lighting-lab',file))
 write('timeline.js',fromWeb('timeline.js'))
 const three=join(viewer,'node_modules/three')
 const font=join(viewer,'node_modules/@fontsource-variable/inter')
@@ -81,7 +82,7 @@ for(const [name,path] of Object.entries({three,inter:font,'mp4-muxer':mux}))loca
 const html=fromWeb('index.html')
   .replace(/\s*<script type="importmap">.*?<\/script>/,'')
   .replace('href="/styles.css"','href="./styles.css"').replace('src="/app.js"','src="./app.js"')
-  .replace('<div id="title"></div>','<div id="title"><select id="project" aria-label="Project"></select><span class="silent">Silent</span></div>')
+  .replace('<div id="title"></div>','<div id="title"><select id="project" aria-label="Project"></select><span class="local-audio"><button type="button" id="audioPick" disabled title="Choose local preview audio. It stays on this device.">Add audio</button><button type="button" id="audioClear" aria-label="Remove local audio" hidden>×</button><input id="audioFile" aria-label="Local preview audio" type="file" accept="audio/*,video/mp4,.m4a" hidden><audio id="localTrack" preload="metadata" hidden></audio></span><a class="lab-link" href="./lighting-lab/">Lighting lab</a></div>')
   .replace('<div id="notice" role="alert" hidden></div>',read(join(here,'panel.html')))
 assert(html.includes('id="project"')&&html.includes('id="notice"')&&!html.includes('importmap'),'Viewer markup changed')
 write('index.html',html)

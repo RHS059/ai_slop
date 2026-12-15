@@ -35,6 +35,29 @@ async function init(){
   text('total',tc(frames));text('count',two(m.shots.length))
   text('fps',fps+' fps');text('audio','Silent')
   $('sound').disabled=true;$('cc').disabled=!showCC
+  const media=$('localTrack'), fileInput=$('audioFile'), choose=$('audioPick'), clear=$('audioClear')
+  const audioNote='Choose local preview audio. It stays on this device.'
+  let audioUrl
+  function positionMedia(f){
+    if(audioUrl&&Number.isFinite(media.duration))media.currentTime=Math.max(0,Math.min(media.duration,f/fps))
+  }
+  function setAudio(file){
+    pause()
+    if(audioUrl)URL.revokeObjectURL(audioUrl)
+    audioUrl=file?URL.createObjectURL(file):undefined
+    if(audioUrl)media.src=audioUrl
+    else media.removeAttribute('src')
+    media.load()
+    choose.textContent=file?'Audio loaded':'Add audio'
+    choose.title=file?file.name+' · Choose a different local file':audioNote
+    clear.hidden=!file
+    text('audio',file?'Local preview only':'Silent')
+  }
+  choose.onclick=()=>fileInput.click()
+  clear.onclick=()=>{setAudio();choose.focus()}
+  fileInput.onchange=()=>{const file=fileInput.files?.[0];fileInput.value='';if(file)setAudio(file)}
+  media.onloadedmetadata=()=>{if(!playing)positionMedia(frame)}
+  media.onerror=()=>{if(!audioUrl)return;setAudio();status('Could not play that audio file')}
   $('seek').max=last
   const width=Math.min(720,Math.ceil(Math.max(360,Math.min(canvas.clientWidth,canvas.clientHeight*9/16)*(devicePixelRatio||1))/18)*18)
   renderer.size(width)
@@ -65,19 +88,36 @@ async function init(){
     status(on?'Playing':'Ready')
   }
   function pause(){
-    session++;playState(false)
+    session++;media.pause();positionMedia(frame);playState(false)
   }
-  function seek(f){if(exporting)return;pause();return draw(f).catch(warn)}
+  function seek(f){if(exporting)return;pause();positionMedia(Math.max(0,Math.min(last,Math.round(f))));return draw(f).catch(warn)}
   async function play(from=frame){
     if(exporting)return
     if(playing){pause();return}
     const sid=++session
     const start=from===last?0:from
     playState(true)
-    const begin=performance.now()
+    let fallbackFrame=start,fallbackStart=performance.now(),usingAudio=Boolean(audioUrl)
+    if(usingAudio){
+      const loaded=Number.isFinite(media.duration)
+      positionMedia(start)
+      if(loaded&&start/fps>=media.duration)usingAudio=false
+      else try{
+        await media.play()
+        if(session!==sid)return
+        if(!loaded)positionMedia(start)
+      }catch(e){
+        if(session!==sid)return
+        pause();status('Audio playback failed. Replace or remove the local file.');return
+      }
+    }
     async function tick(){
       if(session!==sid)return
-      const f=Math.floor(start+(performance.now()-begin)*fps/1000)
+      if(usingAudio&&media.ended){
+        fallbackFrame=Math.max(start,media.currentTime*fps)
+        fallbackStart=performance.now();usingAudio=false
+      }
+      const f=Math.floor(usingAudio?media.currentTime*fps+1e-5:fallbackFrame+(performance.now()-fallbackStart)*fps/1000)
       if(frame!==Math.min(f,last))await draw(f)
       if(session!==sid)return
       if(f>=frames){pause();status('Finished')}
@@ -119,7 +159,7 @@ async function init(){
     const ready=!!saved
     $('heading').textContent=ready?'Video ready':issue?'Export failed':'Export video'
     $('details').textContent=issue|| (ready? saved.width+' × '+saved.height+' · '+saved.frames+' frames · '+(saved.size/1e6).toFixed(2)+' MB':
-      'Silent MP4 · '+fps+' fps · '+(frames/fps).toFixed(2)+' s'+(showCC?' · Captions included':''))
+      'Silent MP4 · '+fps+' fps · '+(frames/fps).toFixed(2)+' s'+(showCC?' · Captions included':'')+(audioUrl?' · Local audio is preview only':''))
     $('size').hidden=ready||!configs.size
     $('go').hidden=ready||!configs.size
     $('fallback').hidden=ready||Boolean(configs.size&&!issue)
@@ -141,7 +181,7 @@ async function init(){
     pause();exporting=true;stop=false;$('notice').hidden=true
     btn.lastElementChild.textContent='Cancel'
     document.querySelector('main').inert=true;document.querySelector('footer').inert=true
-    options.disabled=true
+    options.disabled=true;choose.disabled=true;clear.disabled=true
     const restore=frame
     try{
       status('Preparing export')
@@ -157,7 +197,7 @@ async function init(){
     }finally{
       renderer.size(width);renderer.shadows(true);exporting=false
       document.querySelector('main').inert=false;document.querySelector('footer').inert=false
-      options.disabled=projects.length===1
+      options.disabled=projects.length===1;choose.disabled=false;clear.disabled=false
       btn.lastElementChild.textContent='Export MP4'
       await draw(restore)
     }
@@ -167,7 +207,10 @@ async function init(){
     size.value=picker.value;modal.close()
     render().catch(e=>{if(stop)status('Canceled');else{status('Ready');modalView({issue:e.message})}})
   }
-  await draw(0)
+  const requestedFrame=new URL(location.href).searchParams.get('frame')
+  const startFrame=requestedFrame!==null&&/^\d+$/.test(requestedFrame)?Number(requestedFrame):0
+  await draw(Number.isSafeInteger(startFrame)&&startFrame<frames?startFrame:0)
+  choose.disabled=false
   status('Ready')
   await Promise.all(Array.from(size.options,async o=>{
     const config=await findEncoder(+o.value,fps)

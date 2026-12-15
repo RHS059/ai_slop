@@ -1,7 +1,9 @@
 [hidden]{display:none!important}
 #title{display:flex;align-items:center;gap:12px;flex:1}
 #project{width:auto;min-width:0;max-width:100%;margin:0;padding:7px 9px;color:var(--paper);font-weight:540}
-.silent{font-size:11px;color:var(--muted);font-weight:570}
+.local-audio{display:inline-flex;gap:4px;min-width:0}
+.local-audio button{font-size:11px;color:var(--muted);font-weight:570;padding:0 6px;min-height:28px;white-space:nowrap}
+.local-audio button:focus-visible{outline:2px solid var(--accent)}
 #sound{display:none}
 #cc:disabled{display:none}
 #export{min-width:118px;font-variant-numeric:tabular-nums}
@@ -27,7 +29,10 @@ main{grid-template-columns:minmax(230px,20vw) minmax(0,1fr) minmax(200px,18vw)}
   .brand svg{width:21px}
   #export{min-width:0;font-size:12px}
   #export svg{display:none}
-  .silent{font-size:10px}
+  .local-audio button{font-size:10px;padding:0 4px}
 }
 @media(max-width:380px){.brand{display:none}}
 
+
+.lab-link{flex-shrink:0;color:var(--muted);font-size:11px;text-decoration:none}
+.lab-link:hover,.lab-link:focus-visible{color:var(--accent);text-decoration:underline}
