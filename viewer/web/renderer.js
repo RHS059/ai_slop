@@ -41,8 +41,11 @@ function actor(asset,subject,start) {
   const ctrl=name=>controls.get(name)?.node
   const speechRig=ctrl('speech_rig')
   const matchedSpeech=new Set(speechMorphs.map(([, ,shape])=>shape))
-  const usesSpeech=channels.has('speech')&&matchedSpeech.size===speechShapes.length&&Boolean(speechRig)
-  if(speechRig)speechRig.visible=usesSpeech||speechRig.userData.integrated_face===true
+  const speechReady=matchedSpeech.size===speechShapes.length&&Boolean(speechRig)
+  const usesSpeech=channels.has('speech')&&speechReady
+  const twoMeshMouth=speechReady&&speechRig.userData.mouth_meshes===2
+  const legacySpeech=['','MBP','EE','AA','OO','EE'].map(name=>speechShapes.indexOf(name))
+  if(speechRig)speechRig.visible=usesSpeech||twoMeshMouth||speechRig.userData.integrated_face===true
   return {root,update(frame,fps){
     const v=sample(channels,frame)
     root.position.fromArray(v.position)
@@ -62,7 +65,7 @@ function actor(asset,subject,start) {
       const node=ctrl('mouth_'+i)
       if(node){node.visible=!usesSpeech&&i===v.mouth;node.scale.setScalar(1)}
     }
-    for(const [mesh,index,shape] of speechMorphs)mesh.morphTargetInfluences[index]=usesSpeech?v.speech[shape]:0
+    for(const [mesh,index,shape] of speechMorphs)mesh.morphTargetInfluences[index]=usesSpeech?v.speech[shape]:+(twoMeshMouth&&shape===legacySpeech[v.mouth])
     for(const side of ['L','R']){
       const eye=ctrl('eye.'+side),pupil=ctrl('look.'+side)
       if(eye)eye.scale.y=Math.max(.015,1-v.blink)
