@@ -1,5 +1,7 @@
 # In This Town · Three shorter stories · 15 December 2026
 
+> Historical snapshot. The goal later expanded to 5,000 distinct videos. See [current progress](../PROGRESS.md).
+
 **14 of 1,000 media reviews complete** as of 18:51:54 UTC. The [index](../index.csv) now has 14 reviewed TikToks, 6 blocked YouTube Shorts and 4,980 unattempted posts. The [queue](../queue.csv) still contains 5,000 distinct post IDs. Fifteen titles recur even after we ignore differences in capitalization. Different uploads can tell the same story. The two YouTube references remain blocked.
 
 | Coverage | Attempted in queue | Reviewed | Rated | Blocked | Total reviewed runtime |
