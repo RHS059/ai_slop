@@ -66,7 +66,7 @@ if(privateProject){
 }
 write('project.json',JSON.stringify({projects}))
 for(const file of ['app.js','encode.js'])local(file,join(here,file))
-for(const file of ['index.html','room.js'])local('lighting-lab/'+file,join(here,'lighting-lab',file))
+for(const file of ['index.html','room.js','tracer.js','both.webp','direct.webp','top.webp','window.webp'])local('lighting-lab/'+file,join(here,'lighting-lab',file))
 write('timeline.js',fromWeb('timeline.js'))
 const three=join(viewer,'node_modules/three')
 const font=join(viewer,'node_modules/@fontsource-variable/inter')

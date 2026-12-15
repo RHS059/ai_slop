@@ -26,7 +26,8 @@ test('static UI and local dependencies, no server endpoints or source media',()=
   const inventory=readdirSync(folder,{recursive:true,withFileTypes:true})
   for(const f of inventory){
     if(f.isDirectory())continue
-    assert(!f.isSymbolicLink() && /\.(glb|json|js|woff2|css|html|txt)$/.test(f.name),f.name)
+    assert(!f.isSymbolicLink() && /\.(glb|json|js|woff2|css|html|txt|webp)$/.test(f.name),f.name)
+    if(f.name.endsWith('.webp'))assert.match(f.parentPath||f.path,/lighting-lab$/)
     if(f.name.endsWith('.glb'))assert(names.has('models/'+(f.name==='base.glb'?'':(f.parentPath||f.path).split(/[\\/]/).at(-1)+'/')+f.name))
   }
   for(const lib of ['three','inter','mp4-muxer'])assert(read('vendor/'+lib+'-license.txt').length>500)
