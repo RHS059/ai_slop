@@ -62,3 +62,17 @@ test('loopback serves the declared GLB, not arbitrary files or cross-origin requ
   assert.equal((await get('/project.json',{headers:{Origin:'https://example.com'}})).status,403)
   assert.equal((await get('/encode',{method:'POST'})).status,404)
 })
+test('cancel before frame zero releases the encoder for another export',{timeout:8000},async t=>{
+  const app=await openStudio()
+  t.after(()=>app.close())
+  const {encoderError}=await (await fetch(app.origin+'/project.json')).json()
+  if(encoderError)return t.skip(encoderError)
+  const post=(path,body)=>fetch(app.origin+path,{method:'POST',headers:{Origin:app.origin,'X-Studio':'1'},body})
+  for(let i=0;i<2;i++){
+    const job=await post('/encode',JSON.stringify({start:0,end:4,width:180,sound:false}))
+    assert.equal(job.status,200)
+    const canceled=await post('/cancel/'+await job.text())
+    assert.equal(canceled.status,200)
+    await canceled.text()
+  }
+})

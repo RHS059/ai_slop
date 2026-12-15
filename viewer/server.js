@@ -55,7 +55,11 @@ async function encode(project,audio,{width,start,end,sound}){
   const done=new Promise(resolve=>{proc.once('error',e=>{msg=e.message;resolve(-1)});proc.once('close',code=>{closed=true;resolve(code)})})
   const dispose=async()=>{
     clearTimeout(timer)
-    if(!closed)proc.kill()
+    if(!closed){
+      // FFmpeg can block waiting for the first image even after SIGTERM.
+      proc.stdin.destroy()
+      proc.kill('SIGKILL')
+    }
     await done
     await rm(folder,{recursive:true,force:true})
   }
