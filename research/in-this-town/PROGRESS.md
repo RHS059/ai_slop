@@ -1,20 +1,20 @@
 # In This Town · Review progress
 
-**266 of 5,000 distinct, in-format videos reviewed and rated** as of 2026-12-15 at 20:57:58 UTC. **4,734 remain.** Across all reviewed posts, the team inspected 4:55:40 of footage. Qualifying videos account for 4:37:06.
+**271 of 5,000 distinct, in-format videos reviewed and rated** as of 2026-12-15 at 20:59:41 UTC. **4,729 remain.** Across all reviewed posts, the team inspected 5:04:10 of footage. Qualifying videos account for 4:43:09.
 
-[Latest batch](batches/2026-12-15-034.md) · [Index](index.csv) · [Source queue](queue.csv) · [Resume work](RESUME.md)
+[Latest batch](batches/2026-12-15-035.md) · [Index](index.csv) · [Source queue](queue.csv) · [Resume work](RESUME.md)
 
 | Platform | Posts | Reviewed or blocked | Reviewed | Rated | Qualifying | Blocked | In progress | Unattempted |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| TikTok | 1,075 | 297 | 285 | 285 | 266 | 12 | 5 | 773 |
+| TikTok | 1,075 | 304 | 292 | 292 | 271 | 12 | 5 | 766 |
 | YouTube | 3,925 | 9 | 0 | 0 | 0 | 9 | 0 | 3,916 |
-| **Total** | 5,000 | 306 | 285 | 285 | 266 | 21 | 5 | 4,689 |
+| **Total** | 5,000 | 313 | 292 | 292 | 271 | 21 | 5 | 4,682 |
 
 ## What counts
 
 The queue records 5,000 candidate posts, including 1,244 retained from the original Core list and 3,756 additional leads. Core is a screening label until someone examines the footage. The index records actual review status and format decisions. Each qualifying video needs a complete review, an original timed story breakdown, a Good or Bad judgment, and a distinct in-format story video. Views are dated public snapshots and do not determine ratings.
 
-Of the qualifying videos, 238 received Good and 28 received Bad. The early sample favors accessible clips and cannot establish a success rate. A clear rule and an earned payoff or cliffhanger support Good. Weak causality, a confusing rule or an unfulfilled promise support Bad. Unclear evidence stays unrated.
+Of the qualifying videos, 242 received Good and 29 received Bad. The early sample favors accessible clips and cannot establish a success rate. A clear rule and an earned payoff or cliffhanger support Good. Weak causality, a confusing rule or an unfulfilled promise support Bad. Unclear evidence stays unrated.
 
 ## Completed posts outside the goal
 
@@ -39,6 +39,8 @@ Of the qualifying videos, 238 received Good and 28 received Bad. The early sampl
 | [A flood of dollar bills](story-beats/tiktok/7713286033697246503.md) | Duplicate | Same money flood and empty piggy bank ending as tiktok-7713663144559709461. |
 | [The dancer at the window, another upload](story-beats/tiktok/7718924854988229901.md) | Duplicate | Another upload of the three-eyed dancer and the spectator at the window, same production as tiktok-7716034796857593119. |
 | [The boy who resembles the mail carrier](story-beats/tiktok/7711932229974379796.md) | Duplicate | Same 70.867-second production as tiktok-7711394121616772382. Matching street, trampoline, mustached baby, dialogue and final green bin shot. |
+| [The mail carrier and the family resemblance](story-beats/tiktok/7711800068046736662.md) | Duplicate | Same mail carrier story, animation and sound as tiktok-7711394121616772382 and tiktok-7711932229974379796. This post adds a search card. |
+| [Dinner from a hidden garden](story-beats/tiktok/7709237983530061070.md) | Duplicate | Same 71.967-second vegetable garden story as tiktok-7712095808828509492, including the yellow house, school lunch and final soup cart. |
 
 These records retain their story notes and ratings. Each exclusion needs a distinct qualifying replacement. A blocked post needs authorized playback or a replacement. Both original YouTube references remain blocked. A separate failed attempt on a possible repost outside the queue appears only in the pilot report.
 
@@ -50,6 +52,7 @@ Use [restart instructions](RESUME.md) to avoid repeating reviews. [Checksums](ch
 
 ## Batch history
 
+- [Batch 035](batches/2026-12-15-035.md)
 - [Batch 034](batches/2026-12-15-034.md)
 - [Batch 033](batches/2026-12-15-033.md)
 - [Batch 032](batches/2026-12-15-032.md)
