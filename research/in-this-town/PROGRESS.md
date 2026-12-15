@@ -1,20 +1,20 @@
 # In This Town · Review progress
 
-**551 of 5,000 distinct, in-format videos reviewed and rated** as of 2026-12-15 at 23:02:42 UTC. **4,449 remain.** Across all reviewed posts, the team inspected 13:11:18 of footage. Qualifying videos account for 12:11:54.
+**554 of 5,000 distinct, in-format videos reviewed and rated** as of 2026-12-15 at 23:05:42 UTC. **4,446 remain.** Across all reviewed posts, the team inspected 13:21:15 of footage. Qualifying videos account for 12:17:50.
 
-[Latest batch](batches/2026-12-15-087.md) · [Index](index.csv) · [Source queue](queue.csv) · [Resume work](RESUME.md)
+[Latest batch](batches/2026-12-15-088.md) · [Index](index.csv) · [Source queue](queue.csv) · [Resume work](RESUME.md)
 
 | Platform | Posts | Reviewed or blocked | Reviewed | Rated | Qualifying | Blocked | In progress | Unattempted |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| TikTok | 1,075 | 620 | 595 | 594 | 551 | 25 | 4 | 451 |
+| TikTok | 1,075 | 625 | 600 | 599 | 554 | 25 | 0 | 450 |
 | YouTube | 3,925 | 9 | 0 | 0 | 0 | 9 | 0 | 3,916 |
-| **Total** | 5,000 | 629 | 595 | 594 | 551 | 34 | 4 | 4,367 |
+| **Total** | 5,000 | 634 | 600 | 599 | 554 | 34 | 0 | 4,366 |
 
 ## What counts
 
 The queue records 5,000 candidate posts, including 1,244 retained from the original Core list and 3,756 additional leads. Core is a screening label until someone examines the footage. The index records actual review status and format decisions. Each qualifying video needs a complete review, an original timed story breakdown, a Good or Bad judgment, and a distinct in-format story video. Views are dated public snapshots and do not determine ratings.
 
-Of the qualifying videos, 508 received Good and 43 received Bad. The early sample favors accessible clips and cannot establish a success rate. A clear rule and an earned payoff or cliffhanger support Good. Weak causality, a confusing rule or an unfulfilled promise support Bad. Unclear evidence stays unrated.
+Of the qualifying videos, 511 received Good and 43 received Bad. The early sample favors accessible clips and cannot establish a success rate. A clear rule and an earned payoff or cliffhanger support Good. Weak causality, a confusing rule or an unfulfilled promise support Bad. Unclear evidence stays unrated.
 
 ## Completed posts outside the goal
 
@@ -64,6 +64,8 @@ Of the qualifying videos, 508 received Good and 43 received Bad. The early sampl
 | [The floating red chair](story-beats/tiktok/7710893901850103047.md) | Duplicate | The floating classroom story follows the same dialogue and action as tiktok-7712180057824939282, from the father’s reaction to the red chair and final smile. |
 | [The glint above the haystack](story-beats/tiktok/7712494775366061320.md) | Duplicate | The haystack search matches tiktok-7712214019691662631 in narration, cuts, characters and closing replay invitation. |
 | [A house for each comment](story-beats/tiktok/7712060064802016545.md) | Duplicate | This version changes costumes and cellar colors but follows the spoken script of tiktok-7712531197254995230 almost word for word. Counted once for the matching script. |
+| [A whisper on the midnight bus](story-beats/tiktok/7715932925140733217.md) | Duplicate | The script and animation match tiktok-7716244500061965582, including the old class picture and closing whisper. This upload includes the final syllable. |
+| [One trail in the snow](story-beats/tiktok/7710826906190482708.md) | Duplicate | The spoken script closely matches tiktok-7714507086415039775, including the dog beneath the porch, the single trail and the farewell. The running times differ. |
 
 These records retain their story notes and ratings. Each exclusion needs a distinct qualifying replacement. A blocked post needs authorized playback or a replacement. Both original YouTube references remain blocked. A separate failed attempt on a possible repost outside the queue appears only in the pilot report.
 
@@ -75,6 +77,7 @@ Use [restart instructions](RESUME.md) to avoid repeating reviews. [Checksums](ch
 
 ## Batch history
 
+- [Batch 088](batches/2026-12-15-088.md)
 - [Batch 087](batches/2026-12-15-087.md)
 - [Batch 086](batches/2026-12-15-086.md)
 - [Batch 085](batches/2026-12-15-085.md)
