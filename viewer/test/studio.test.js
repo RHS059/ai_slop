@@ -1,10 +1,22 @@
 import {test} from 'node:test'
 import {strict as assert} from 'node:assert'
 import {readFile} from 'node:fs/promises'
-import {validate,at,cameraAt,tracks,sample,cacheByUrl} from '../web/timeline.js'
+import {validate,at,cameraAt,tracks,sample,cacheByUrl,speechShapes} from '../web/timeline.js'
 import {openStudio,demo} from '../server.js'
 
 const manifest=JSON.parse(await readFile(demo))
+test('speech weights interpolate and maintain distinct closures and vowels',()=>{
+  const pose=name=>speechShapes.map(s=>+(s===name))
+  const ch=tracks({keys:[{frame:2,speech:pose('MBP')},{frame:4,speech:pose('OO')}]},0)
+  assert.deepEqual(sample(ch,0).speech,speechShapes.map(()=>0))
+  assert.deepEqual(sample(ch,2).speech,pose('MBP'))
+  assert.equal(sample(ch,3).speech[speechShapes.indexOf('MBP')],.5)
+  assert.equal(sample(ch,3).speech[speechShapes.indexOf('OO')],.5)
+  assert.equal(tracks({mouth:2},0).has('speech'),false)
+  const x=structuredClone(manifest)
+  x.shots[0].subjects[0].speech=speechShapes.map(()=>1)
+  assert.throws(()=>validate(x),/Invalid speech/)
+})
 test('canonical project: exact coverage and end-exclusive cuts',()=>{
   const m=validate(manifest)
   assert.equal(m.frames,96)

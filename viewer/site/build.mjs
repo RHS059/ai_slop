@@ -46,7 +46,7 @@ if(privateProject){
     assets[id]='./models/'+path
   }
   const pick=(obj,keys)=>Object.fromEntries(keys.filter(k=>obj[k]!==undefined).map(k=>[k,obj[k]]))
-  const keys=['frame','bones','look','position','rotation','yaw','scale','mouth','blink','browTilt','browLift','browArch']
+  const keys=['frame','bones','look','position','rotation','yaw','scale','mouth','speech','blink','browTilt','browLift','browArch']
   const numeric=value=>{
     if(typeof value==='object' && value!==null) Object.entries(value).forEach(([k,v])=>{assert(/^[a-z0-9_.-]+$/i.test(k));numeric(v)})
     else assert(Number.isFinite(value),'Non-numeric animation data')

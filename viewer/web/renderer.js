@@ -1,14 +1,15 @@
 import * as T from 'three'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
 import { clone } from 'three/addons/utils/SkeletonUtils.js'
-import {at, cameraAt, tracks, sample, cacheByUrl} from './timeline.js'
+import {at, cameraAt, tracks, sample, cacheByUrl, speechShapes} from './timeline.js'
 
 const groundedProps=new Set(['chair','throne','kidchair','footstool','counter','rail','gift','package'])
 const mouths=['REST','CLOSED','WIDE','OPEN','ROUND','SMILE']
+const speechIndexes=new Map(speechShapes.map((name,i)=>['V_'+name,i]))
 function actor(asset,subject,start) {
   const root=new T.Group(), model=clone(asset.scene)
   root.add(model)
-  const controls=new Map(), morphs=[], channels=tracks(subject,start)
+  const controls=new Map(), morphs=[], speechMorphs=[], channels=tracks(subject,start)
   model.traverse(node=>{
     const key=node.userData.control||node.userData.name||node.name
     if(!node.isMesh||node.isBone) controls.set(key,{node,rest:node.quaternion.clone()})
@@ -16,6 +17,9 @@ function actor(asset,subject,start) {
       node.castShadow=true; node.receiveShadow=true
       if(node.isSkinnedMesh)node.frustumCulled=false
       if(node.morphTargetDictionary){
+        for(const [name,index] of Object.entries(node.morphTargetDictionary)){
+          if(speechIndexes.has(name))speechMorphs.push([node,index,speechIndexes.get(name)])
+        }
         let parent=node,tag=''
         while(parent&&!tag.startsWith('Mouth_')){
           tag=parent.userData.name||parent.name
@@ -35,6 +39,9 @@ function actor(asset,subject,start) {
   }
   const q=new T.Quaternion(),r=new T.Euler()
   const ctrl=name=>controls.get(name)?.node
+  const speechRig=ctrl('speech_rig')
+  const usesSpeech=channels.has('speech')&&speechMorphs.length>0&&Boolean(speechRig)
+  if(speechRig)speechRig.visible=usesSpeech
   return {root,update(frame,fps){
     const v=sample(channels,frame)
     root.position.fromArray(v.position)
@@ -52,8 +59,9 @@ function actor(asset,subject,start) {
     }
     for(let i=0;i<6;i++){
       const node=ctrl('mouth_'+i)
-      if(node){node.visible=i===v.mouth;node.scale.setScalar(1)}
+      if(node){node.visible=!usesSpeech&&i===v.mouth;node.scale.setScalar(1)}
     }
+    for(const [mesh,index,shape] of speechMorphs)mesh.morphTargetInfluences[index]=usesSpeech?v.speech[shape]:0
     for(const side of ['L','R']){
       const eye=ctrl('eye.'+side),pupil=ctrl('look.'+side)
       if(eye)eye.scale.y=Math.max(.015,1-v.blink)

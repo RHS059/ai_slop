@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import {readFileSync,readdirSync} from 'node:fs'
 import {GLTFLoader} from './dist/vendor/loaders/GLTFLoader.js'
-import {validate,at,cameraAt} from './dist/timeline.js'
+import {validate,at,cameraAt,speechShapes} from './dist/timeline.js'
 import './dist/renderer.js'
 import './dist/encode.js'
 
@@ -58,14 +58,18 @@ for(const p of projects){
     for(const [name,path] of Object.entries(m.assets)){
       const bytes=readFileSync(new URL(path,folder))
       const gltf=await loader.parseAsync(bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.byteLength),'')
-      const controls=new Set()
+      const controls=new Set(),visemes=new Set()
       let meshes=0
       gltf.scene.traverse(n=>{
         if(!n.isMesh||n.isBone)controls.add(n.userData.control||n.userData.name||n.name)
-        if(n.isMesh)meshes++
+        if(n.isMesh){meshes++;for(const target of Object.keys(n.morphTargetDictionary??{}))visemes.add(target)}
       })
       assert(meshes>0,name)
       for(const subject of m.shots.flatMap(s=>s.subjects).filter(a=>a.asset===name)){
+        if(subject.speech||subject.keys?.some(k=>k.speech)){
+          assert(controls.has('speech_rig'),name)
+          for(const target of speechShapes)assert(visemes.has('V_'+target),name+' / '+target)
+        }
         for(const key of [subject,...(subject.keys||[])]){
           for(const bone of Object.keys(key.bones||{}))assert(controls.has(bone),name+' / '+bone)
         }

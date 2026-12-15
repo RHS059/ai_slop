@@ -3,6 +3,8 @@ export const mix=(a,b,t)=>Array.isArray(a)?a.map((v,i)=>mix(v,b[i],t)):a+(b-a)*t
 const vec=(v,n)=>Array.isArray(v)&&v.length===n&&v.every(Number.isFinite)
 const assert=(v,msg)=>{if(!v)throw new Error(msg)}
 const validFov=x=>Number.isFinite(x)&&x>0&&x<179
+export const speechShapes=Object.freeze(['MBP','FV','TH','L','SZ','SH','R','EE','EH','AA','AW','OH','OO'])
+const restSpeech=Object.freeze(speechShapes.map(()=>0))
 function checkPose(k){
   for(const [bone,v] of Object.entries(k.bones||{}))assert(vec(v,3),'Invalid rotation for '+bone)
   for(const name of ['position','rotation'])if(k[name]!==undefined)assert(vec(k[name],3),'Bad '+name)
@@ -11,6 +13,7 @@ function checkPose(k){
   if(k.scale!==undefined)assert(Number.isFinite(k.scale)&&k.scale>0,'Bad scale')
   if(k.blink!==undefined)assert(Number.isFinite(k.blink)&&Math.abs(k.blink)<=1,'Invalid blink')
   if(k.mouth!==undefined)assert(Number.isInteger(k.mouth)&&k.mouth>=0&&k.mouth<=5,'Invalid mouth pose')
+  if(k.speech!==undefined)assert(vec(k.speech,speechShapes.length)&&k.speech.every(w=>w>=0&&w<=1)&&k.speech.reduce((a,b)=>a+b,0)<=1.001,'Invalid speech shape weights')
 }
 export function validate(m){
   assert(typeof m.title==='string'&&m.title.trim(),'Missing project title')
@@ -61,9 +64,11 @@ export function tracks(a,start){
   }
   const init={position:[0,0,0],yaw:0,scale:1,rotation:[0,0,0],look:[0,0],blink:0,mouth:0,browLift:[0,0],browTilt:[0,0],browArch:[0,0]}
   for(const key in init)add(key,start,a[key]??init[key])
+  if(a.speech!==undefined||a.keys?.some(k=>k.speech!==undefined))add('speech',start,a.speech??restSpeech)
   for(const [bone,v] of Object.entries(a.bones||{}))add('@'+bone,start,v)
   for(const k of [...(a.keys||[])].sort((x,y)=>x.frame-y.frame)){
     for(const key in init)if(k[key]!==undefined)add(key,k.frame,k[key])
+    if(k.speech!==undefined)add('speech',k.frame,k.speech)
     for(const [bone,v] of Object.entries(k.bones||{})){
       const id='@'+bone
       if(!channels.has(id))add(id,start,[0,0,0])
