@@ -1,20 +1,20 @@
 # In This Town · Review progress
 
-**225 of 5,000 distinct, in-format videos reviewed and rated** as of 2026-12-15 at 20:07:46 UTC. **4,775 remain.** Across all reviewed posts, the team inspected 4:05:45 of footage. Qualifying videos account for 3:48:22.
+**232 of 5,000 distinct, in-format videos reviewed and rated** as of 2026-12-15 at 20:10:08 UTC. **4,768 remain.** Across all reviewed posts, the team inspected 4:13:55 of footage. Qualifying videos account for 3:56:31.
 
-[Latest batch](batches/2026-12-15-028.md) · [Index](index.csv) · [Source queue](queue.csv) · [Resume work](RESUME.md)
+[Latest batch](batches/2026-12-15-029.md) · [Index](index.csv) · [Source queue](queue.csv) · [Resume work](RESUME.md)
 
 | Platform | Posts | Reviewed or blocked | Reviewed | Rated | Qualifying | Blocked | In progress | Unattempted |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| TikTok | 1,075 | 255 | 243 | 243 | 225 | 12 | 5 | 815 |
+| TikTok | 1,075 | 262 | 250 | 250 | 232 | 12 | 5 | 808 |
 | YouTube | 3,925 | 9 | 0 | 0 | 0 | 9 | 0 | 3,916 |
-| **Total** | 5,000 | 264 | 243 | 243 | 225 | 21 | 5 | 4,731 |
+| **Total** | 5,000 | 271 | 250 | 250 | 232 | 21 | 5 | 4,724 |
 
 ## What counts
 
 The queue records 5,000 candidate posts, including 1,244 retained from the original Core list and 3,756 additional leads. Core is a screening label until someone examines the footage. The index records actual review status and format decisions. Each qualifying video needs a complete review, an original timed story breakdown, a Good or Bad judgment, and a distinct in-format story video. Views are dated public snapshots and do not determine ratings.
 
-Of the qualifying videos, 200 received Good and 25 received Bad. The early sample favors accessible clips and cannot establish a success rate. A clear rule and an earned payoff or cliffhanger support Good. Weak causality, a confusing rule or an unfulfilled promise support Bad. Unclear evidence stays unrated.
+Of the qualifying videos, 206 received Good and 26 received Bad. The early sample favors accessible clips and cannot establish a success rate. A clear rule and an earned payoff or cliffhanger support Good. Weak causality, a confusing rule or an unfulfilled promise support Bad. Unclear evidence stays unrated.
 
 ## Completed posts outside the goal
 
@@ -49,6 +49,7 @@ Use [restart instructions](RESUME.md) to avoid repeating reviews. [Checksums](ch
 
 ## Batch history
 
+- [Batch 029](batches/2026-12-15-029.md)
 - [Batch 028](batches/2026-12-15-028.md)
 - [Batch 027](batches/2026-12-15-027.md)
 - [Batch 026](batches/2026-12-15-026.md)
