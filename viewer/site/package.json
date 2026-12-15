@@ -1,0 +1,1 @@
+{"name":"shorts-static","private":true,"version":"1.0.0","type":"module","engines":{"node":">=20"},"scripts":{"build":"node build.mjs","test":"node --test *.test.mjs"},"dependencies":{"mp4-muxer":"5.2.2"}}

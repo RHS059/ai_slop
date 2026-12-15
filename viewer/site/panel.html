@@ -1,0 +1,14 @@
+<div id="notice" role="alert" hidden></div>
+  <dialog aria-labelledby="heading" id="output">
+    <form method="dialog">
+      <h2 id="heading">Export video</h2>
+      <p id="details"></p>
+      <label id="size">Resolution<select id="sizePicker"></select></label>
+      <div id="fallback" hidden>H.264 export is unavailable in this browser. Try another browser or use <a href="https://github.com/RHS059/ai_slop" rel="noreferrer" target="_blank">the local FFmpeg viewer</a>.</div>
+      <div class="actions">
+        <button id="close">Close</button>
+        <button class="primary" type="button" id="go">Export MP4</button>
+        <a class="primary" id="save" hidden>Save MP4</a>
+      </div>
+    </form>
+  </dialog>

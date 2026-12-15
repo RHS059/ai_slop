@@ -1,0 +1,33 @@
+[hidden]{display:none!important}
+#title{display:flex;align-items:center;gap:12px;flex:1}
+#project{width:auto;min-width:0;max-width:100%;margin:0;padding:7px 9px;color:var(--paper);font-weight:540}
+.silent{font-size:11px;color:var(--muted);font-weight:570}
+#sound{display:none}
+#cc:disabled{display:none}
+#export{min-width:118px;font-variant-numeric:tabular-nums}
+dialog{padding:22px 24px;color:var(--paper);background:var(--panel);border:1px solid #41454c;border-radius:14px;width:min(360px,94vw)}
+dialog::backdrop{background:rgba(6,7,9,.6)}
+dialog h2,dialog label{padding:0}
+dialog h2{font-size:18px;letter-spacing:-.3px}
+dialog :is(p,#fallback){font-size:13px;line-height:1.5;color:#c5c9ce;margin:12px 0 20px}
+dialog #fallback a{color:var(--accent)}
+.actions{display:flex;gap:12px;align-items:center;margin-top:24px}
+.actions button{padding:0 12px}
+#save{border-radius:7px;line-height:36px;font-size:13px;text-decoration:none}
+#notice{line-height:1.4;color:#fff;pointer-events:none}
+#cuts{overscroll-behavior:contain}
+main{grid-template-columns:minmax(230px,20vw) minmax(0,1fr) minmax(200px,18vw)}
+#cuts strong{min-width:0}
+#cast div{text-transform:capitalize}
+@media(max-width:950px){main{grid-template-columns:230px minmax(0,1fr)}}
+@media(max-width:660px){
+  main{grid-template-columns:minmax(0,1fr)}
+  #title{gap:6px;border:0;padding:0}
+  #project{font-size:12px;padding:6px 3px}
+  .brand svg{width:21px}
+  #export{min-width:0;font-size:12px}
+  #export svg{display:none}
+  .silent{font-size:10px}
+}
+@media(max-width:380px){.brand{display:none}}
+
