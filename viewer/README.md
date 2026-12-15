@@ -35,6 +35,12 @@ The CLI launches installed Chrome with Playwright Core. For another Chromium exe
 
 Use trusted, self-contained GLBs. Keep assets under the edit's directory or use the repository's `characters/` for shared GLBs. Put audio under the edit's directory. File paths are relative to the JSON file. This is a local tool, not a public hosting service. No source videos, third-party soundtracks, private edits or encoded output belong in this folder.
 
+## Lighting and contact shadows
+
+The studio uses a warm cyclorama; the benchmark uses warm interior key lights with cooler edge light. Stage IDs `home`, `atrium`, and `doorway` select distinct light setups; other stage assets use the warm interior setup. A shot keeps a stable shadow camera while its view camera moves. Put a named `floor` mesh in a GLB set for contact shadows to follow its surface near the stage origin.
+
+The private benchmark's cast revision uses connected sculpted surfaces for the main forms. It uses the existing performance keys; the model and GLB source pack stays private.
+
 ## Timeline contract
 
 See [the working edit](examples/demo/timeline.json). All times are integer frames. Shots cover `[0,frames)` once, without gaps. An end frame is the next shot's first frame. Camera positions are metres, +Y up, +Z toward a front camera, +X screen right. FOV is vertical degrees. Rotations are radians.
@@ -47,7 +53,7 @@ See [the working edit](examples/demo/timeline.json). All times are integer frame
 | `captions` | Non-overlapping `{start,end,text}` cues. `captionY` is normalized from the top, default 0.559. |
 | `shots[]` | `{title,start,end,stage,camera,subjects}`. Omit the stage asset ID for the studio backdrop. |
 | `camera` | `eye`, `target` and `fov`. Optional `endEye`, `endTarget`, `endFov` interpolate through the last visible frame. |
-| `subjects[]` | Unique per-shot `id`, `asset` ID, optional `position`, `yaw`, `rotation`, uniform `scale`, `bones` and `keys`. `pose: "prop"` or `contact: false` disables the floor contact patch. Pose and action labels do not generate motion. |
+| `subjects[]` | Unique per-shot `id`, `asset` ID, optional `position`, `yaw`, `rotation`, uniform `scale`, `bones` and `keys`. `contact: false` disables the floor contact shadow. `pose: "prop"` opts out unless the asset is a recognized floor-standing prop. Pose and action labels do not generate motion. |
 | `clip` | Optional embedded GLB animation name on a subject. `offset` is seconds, `speed` a multiplier, `loop` defaults to true. Explicit bone keys override the corresponding animated nodes. |
 
 Each key has an absolute `frame` and any subset of subject channels. Values interpolate independently from the subject's starting values. Mouth switches are stepped. For example:
