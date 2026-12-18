@@ -17,6 +17,7 @@ Snapshot: [index.csv](https://github.com/RHS059/ai_slop/blob/1ca42836f370295b227
 | Median views | 5,200 overall; 4,700 Good; 25,800 Bad |
 | Reach upper tail | 136 ≥100k; 52 ≥1M |
 | Creator comparison | Good median higher in 10 of 18 creators with both labels; median Good-to-Bad creator ratio 1.125 |
+| Creator + age comparison | Good median higher in 9 of 18 matched cells (17 creators); median ratio 1.012 |
 | Median runtime | 75.7 seconds; 295/554 (53.2%) were 60 to <90 seconds |
 
 | Duration | Videos | Median public views |
@@ -29,7 +30,7 @@ Snapshot: [index.csv](https://github.com/RHS059/ai_slop/blob/1ca42836f370295b227
 
 **Read this correctly.** A Good rating is an editorial judgment, not a reach prediction. The two versions of the same midnight-bus story recorded [681,000](https://github.com/RHS059/ai_slop/blob/1ca42836f370295b2276b057f437b8f4e6cd0251/research/in-this-town/story-beats/tiktok/7715932925140733217.md) and [409](https://github.com/RHS059/ai_slop/blob/1ca42836f370295b2276b057f437b8f4e6cd0251/research/in-this-town/story-beats/tiktok/7716244500061965582.md) views. That is about 1,665× apart, not proof of a distribution cause. Keep posts separate when comparing reach, but count their story once. The 120s+ cohort is too small to call a length winner. No reviewed YouTube videos, retention curves, viewer country, or RPM are available. The sample is access-selected and not controlled for age or distribution. View counts do not establish an optimal length, a growth guarantee, or a monetization forecast.
 
-**How to reproduce.** Filter the pinned index to `review_status=reviewed`, `format_fit=Core`, `rating in {Good,Bad}`. Treat duration and views as numeric; the 554 all have positive view snapshots. Use medians, and count exact half-open runtime bins. For matched creators, join the [queue](https://github.com/RHS059/ai_slop/blob/1ca42836f370295b2276b057f437b8f4e6cd0251/research/in-this-town/queue.csv) on index `(platform,video_id)` to queue `(platform,platform_id)`; require both labels, calculate their medians separately per creator, then count positive comparisons and take the median of the 18 ratios. Keep the excluded review statuses and counts separate from the eligible set. This analysis does not resume queue collection.
+**How to reproduce.** Filter the pinned index to `review_status=reviewed`, `format_fit=Core`, `rating in {Good,Bad}`. Treat duration and views as numeric; the 554 all have positive view snapshots. Use medians, and count exact half-open runtime bins. For matched creators, join the [queue](https://github.com/RHS059/ai_slop/blob/1ca42836f370295b2276b057f437b8f4e6cd0251/research/in-this-town/queue.csv) on index `(platform,video_id)` to queue `(platform,platform_id)`; require both labels, calculate their medians separately per creator, then count positive comparisons and take the median of the 18 ratios. For the age-stratified rerun, subtract the queue’s UTC post date from the view observation date and group by creator plus age: 0–2, 3–7, 8–14, 15–30, 31+ days. Compare medians only where both ratings occur. The 9/18 split is descriptive and the age bands do not control other differences. Keep the excluded review statuses and counts separate from the eligible set. This analysis does not resume queue collection.
 
 ## What to borrow, and what to leave
 
