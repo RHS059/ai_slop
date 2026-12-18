@@ -1,4 +1,4 @@
-# Oddtown Dispatch: YouTube Shorts launch plan
+# Oddtown: YouTube Shorts launch plan
 
 **Recommendation:** Launch with original, self-contained animated mysteries in a recurring small town. One impossible rule per episode, one character who has something to lose, and a payoff that happens on screen. Assume English-language, U.S.-first distribution as a starting point, not a measured audience. Do not brand the channel around AI or Roblox; viewers are coming for the story.
 
@@ -50,13 +50,15 @@ These are purposively selected examples from the timed review notes, not fresh w
 | Town Out of Order | Comedic and immediately signals the premise. |
 | Strange Local | Compact and flexible, though less explicitly a story world. |
 
-**Pick:** Oddtown Dispatch. **Proposed handle:** `@OddtownDispatch`. Public exact-name search surfaced no exact channel match when checked on Dec. 18. Handle registration and trademark clearance are unverified. No channel created.
+**Final display name:** Oddtown. **Registered handle:** `@OddtownDispatch`. The channel was created on Dec. 18; no videos were published at setup. Trademark clearance was not checked.
 
 **Slogan:** One town. Something’s always off.  
 **Description:** Original animated stories from a town where the rules don't work like ours. Meet the neighbors, watch one strange rule turn an ordinary day upside down, and see what they do about it.  
-**Banner:** ODDTOWN DISPATCH / One town. Something’s always off.
+**Banner:** ODDTOWN / One town. Something’s always off.
 
 ## First Short: Every Lie Moves the Exit
+
+[Production script v1](oddtown-episode-01-script.md) supersedes the dialogue and rough timing in the original beat sketch below.
 
 **72 seconds, 9:16.** At town hall, every lie spoken inside moves the exit one wall clockwise. When her brother gets stuck behind the clerk's rolling shutter, Mara puts that rule to work. The town looks ordinary until the architecture moves.
 
