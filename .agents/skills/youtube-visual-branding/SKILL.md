@@ -13,6 +13,11 @@ Define the viewer, channel promise, and one visual motif. Keep avatar and banner
 - **Banner:** Make a 2560 × 1440 canvas (minimum 2048 × 1152, 16:9, at most 6 MB). At the minimum canvas, the documented center safe area is 1235 × 338; at the recommended canvas this scales to about 1544 × 422. Target an inner 1480 × 380 for essential text/marks. Keep side and top/bottom art expendable. Preview desktop, mobile and TV in Studio. A short promise can help; don't include an unconfirmed schedule. [YouTube branding](https://support.google.com/youtube/answer/10456525)
 - **Description:** Lead with what viewers get and the format in the first sentence. Add premise or format detail only if useful. Once authorized to apply, verify exact channel, crop previews, final saved description and visible branding. Don't change visibility, handles, or other settings as a side effect.
 
+
+## Audit the actual niche
+
+Before choosing a palette, inspect 3–5 relevant channels' actual profile images from first-party channel pages. Compare at 32 and 98 px: mascot scale, eye/mouth readability, background saturation, detail that survives and recognizable palette. Don't confuse thumbnails or subscriber counts with avatar test evidence. A small example: [Kor](https://www.youtube.com/@KorbloxStudios) centers a single figure on bright blue/rainbow scenery; [Stories From This Town](https://www.youtube.com/@StoriesFromThisTown) uses a warm town scene behind a smiling block character; [Gelo Stories](https://www.youtube.com/@GeloStories98) gets color pop from a red costume against white. These point to strong color/subject separation, not a rule to copy their imagery or to use a rainbow.
+
 ## Episode thumbnails
 
 - Match title + thumbnail: title states the promise; art gives a visible clue, tension or reaction from the episode. Use one readable focal point, clear silhouette and foreground/background contrast. If useful, add only a few large words that don't repeat the title, with room for UI overlays. Test at phone size; no reveal spoilers or action not in the episode. [YouTube title and thumbnail tips](https://support.google.com/youtube/answer/12340300) · [Thumbnails policy](https://support.google.com/youtube/answer/9229980)
