@@ -41,6 +41,10 @@ class QueueTest(unittest.TestCase):
         self.assertEqual([r["id"] for r in ledger.next_batch(rows, 1)], ["T25", "T26", "T27"])
 
     def test_hold(self):
+        self.write(dict(id="T22", status="narration_hold", retry=False, replacement=False))
+        legacy = ledger.load(self.reports)["T22"]
+        self.assertEqual(legacy["status"], "blocked")
+        self.assertEqual(legacy["blockers"], ["narration"])
         self.write(dict(id="T22", status="narration_hold", retry=True, replacement=False))
         with self.assertRaises(ValueError):
             ledger.load(self.reports)
@@ -52,6 +56,68 @@ class QueueTest(unittest.TestCase):
         (self.reports / "T22.json").unlink()
         with self.assertRaises(ValueError):
             ledger.load(self.reports)
+
+    def test_narration_blocks_alternate_and_cannot_be_relabeled(self):
+        report = dict(id="T22", status="blocked", blockers=["narration"], retry=False, replacement=False)
+        self.write(report)
+        self.assertEqual(ledger.load(self.reports)["T22"]["status"], "blocked")
+        for extra in ({"retry": True}, {"replacement": True}, {"voice_resolution": "user_confirmed"},
+                      {"master": dict(file="T22-Caption.mp4", sha256="2"*64, fps=60, frames=2640, bytes=1)}):
+            with self.subTest(extra=extra), self.assertRaises(ValueError):
+                self.write({**report, **extra})
+                ledger.load(self.reports)
+        self.write(dict(id="T22", status="blocked", blockers=["render"]))
+        with self.assertRaisesRegex(ValueError, "explicit user resolution"):
+            ledger.load(self.reports)
+
+    def test_any_blocker_excludes_entire_episode_with_or_without_master(self):
+        master = dict(file="T26-Test.mp4", sha256="a"*64, bytes=100, fps=60, frames=2520)
+        self.write(dict(id="T26", status="ready_for_review", master=master))
+        self.write(dict(id="E09", status="in_progress"))
+        before = ledger.summarize(ledger.load(self.reports))
+        self.write(dict(id="E09", status="blocked", blockers=["visual_reference"]))
+        for blockers in (["private_audio_backup", "captions"], ["private_audio_backup"]):
+            self.write(dict(id="T26", status="blocked", blockers=blockers, master=master))
+            rows = ledger.load(self.reports)
+            self.assertEqual(rows["T26"]["master"], master)
+            self.assertEqual(rows["T26"]["blockers"], blockers)
+            self.assertFalse({"T26", "E09"} & {r["id"] for r in ledger.next_batch(rows, 89)})
+            summary = ledger.summarize(rows, media_verified=1)
+            self.assertEqual(summary["finished"], before["finished"] - 1)
+            self.assertEqual(summary["ready_for_review"], before["ready_for_review"] - 1)
+            self.assertEqual(summary["blocked"], before["blocked"] + 2)
+            self.assertEqual(sum(summary[k] for k in ledger.STATES), summary["episodes"])
+        self.write(dict(id="T26", status="ready_for_review", master=master))
+        self.assertEqual(ledger.summarize(ledger.load(self.reports))["finished"], before["finished"])
+
+    def test_rejects_inconsistent_reports(self):
+        for value in (None, [], "audio", [None], ["", "render"], ["render", "render"], ["a/b"]):
+            with self.subTest(value=value), self.assertRaises(ValueError):
+                self.write(dict(id="T28", status="blocked", blockers=value))
+                ledger.load(self.reports)
+        for status in ("in_progress", "pending_review", "ready_for_review", "complete"):
+            self.write(dict(id="T28", status=status, blockers=["sound"]))
+            with self.subTest(status=status), self.assertRaisesRegex(ValueError, "require blocked"):
+                ledger.load(self.reports)
+        self.write(dict(id="T28", status="blocked", blockers=["caption"], master={}))
+        with self.assertRaisesRegex(ValueError, "master fields"):
+            ledger.load(self.reports)
+
+    def test_next_skips_blocked_day_and_status_explains_it(self):
+        # Use a fixture independent of whichever other jobs have since been claimed.
+        for f in self.reports.glob("*.json"):
+            f.unlink()
+        self.write(dict(id="T22", status="blocked", blockers=["narration"], retry=False, replacement=False))
+        for eid in ("E08", "T23", "T24"):
+            self.write(dict(id=eid, status="blocked", blockers=["captions"]))
+        cli = [sys.executable, "-B", str(ledger.HERE / "ledger.py"), "--reports", str(self.reports)]
+        status = json.loads(subprocess.check_output(cli + ["status", "--json"]))
+        self.assertEqual(status["summary"]["blocked"], 4)
+        self.assertEqual(status["summary"]["finished"], 0)
+        self.assertEqual(status["rows"][0]["blockers"], ["narration"])
+        upcoming = json.loads(subprocess.check_output(cli + ["next", "--json"]))
+        self.assertEqual([x["id"] for x in upcoming["rows"]], ["T25", "E09", "T26", "T27"])
+        self.assertNotIn("T22", subprocess.check_output(cli + ["next"], text=True))
 
     def test_repeated_movie(self):
         master = json.loads((self.reports / "E08.json").read_text())["master"]
@@ -69,6 +135,10 @@ class QueueTest(unittest.TestCase):
         self.write(dict(id="T25", status="complete", master=master))
         rows = ledger.load(self.reports)
         ledger.verify_media(dest, rows)
+        self.write(dict(id="T25", status="blocked", blockers=["backup"], master=master))
+        blocked = ledger.load(self.reports)
+        ledger.verify_media(dest, blocked)
+        self.assertEqual(ledger.summarize(blocked)["finished"], ledger.summarize(rows)["finished"] - 1)
         movie.unlink()
         cmd = [sys.executable, str(dest / "restore.py")]
         subprocess.run(cmd, check=True, capture_output=True)

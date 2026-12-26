@@ -9,7 +9,8 @@ import re
 
 HERE = Path(__file__).resolve().parent
 QUEUE_SHA = "c3903b65909411a67d19fc5e45804fa56c2c06fcd18754d8e79b46821d1665ea"
-STATES = ("planned", "in_progress", "narration_hold", "pending_review", "ready_for_review", "complete")
+STATES = ("planned", "in_progress", "blocked", "pending_review", "ready_for_review", "complete")
+FINISHED = ("ready_for_review", "complete")
 STORY = ("title", "hook", "beats", "payoff", "camera", "sound", "closing")
 SLOTS = ("09:00", "12:00", "14:00", "19:00")
 
@@ -57,15 +58,30 @@ def load(reports):
         r = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=unique_fields)
         eid, state = r["id"], r["status"]
         require(eid in rows and eid == path.stem, f"{path.name} unknown ID or name mismatch")
+        # Older narration-only holds must also block the entire episode.
+        if state == "narration_hold":
+            require("blockers" not in r, f"{eid} use blocked for multiple blockers")
+            r["status"] = state = "blocked"
+            r["blockers"] = ["narration"]
         require(state in STATES[1:], f"{eid} unsupported report state")
         keys = {"id", "status"}
-        if eid == "T22" and state != "narration_hold":
+        blockers = r.get("blockers", [])
+        if state == "blocked":
+            keys.add("blockers")
+            require(isinstance(blockers, list) and blockers and
+                    all(isinstance(b, str) and re.fullmatch("[a-z][a-z0-9_]{0,63}", b) for b in blockers)
+                    and len(set(blockers)) == len(blockers), f"{eid} specify distinct blocked components")
+            # pack.py requires a matching T22 master. Keep all T22 alternates private.
+            require(eid != "T22" or "master" not in r, "T22 blocked. Keep alternate media private.")
+        else:
+            require("blockers" not in r, f"{eid} unresolved blockers require blocked status")
+        if eid == "T22" and "narration" not in blockers:
             keys.add("voice_resolution")
             require(r.get("voice_resolution") == "user_confirmed", "T22 needs explicit user resolution")
-        if state == "narration_hold":
+        if "narration" in blockers:
             keys.update(("retry", "replacement"))
-            require(r["retry"] is False and r["replacement"] is False, f"{eid} preserve voice hold")
-        if state in ("complete", "ready_for_review"):
+            require(r.get("retry") is False and r.get("replacement") is False, f"{eid} preserve voice hold")
+        if state in FINISHED or (state == "blocked" and "master" in r):
             keys.add("master")
             master = r["master"]
             require(set(master) == {"file", "sha256", "bytes", "fps", "frames"}, f"{eid} master fields")
@@ -104,6 +120,13 @@ def next_batch(rows, days):
     return [x for x in planned if x["brief"]["date"] in dates]
 
 
+def summarize(rows, media_verified=0):
+    count = Counter(row["status"] for row in rows.values())
+    return {"episodes": len(rows), "mayor_overlays": sum(x["mayor_applied"] for x in rows.values()),
+            "media_verified": media_verified, **{s: count[s] for s in STATES},
+            "finished": sum(count[s] for s in FINISHED)}
+
+
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("action", choices=("check", "status", "next", "show"))
@@ -123,9 +146,7 @@ def main():
             print(json.dumps(rows[args.id], ensure_ascii=False, indent=2))
             return
         require(args.id is None, "Only show accepts an ID")
-        count = Counter(row["status"] for row in rows.values())
-        summary = {"episodes": len(rows), "mayor_overlays": sum(x["mayor_applied"] for x in rows.values()),
-                   "media_verified": len(args.media), **{s: count[s] for s in STATES}}
+        summary = summarize(rows, len(args.media))
         selection = (next_batch(rows, args.days) if args.action == "next"
                      else [r for r in rows.values() if r["status"] != "planned"] if args.action == "status" else [])
         if args.json:
@@ -134,9 +155,10 @@ def main():
         print("  ".join(f"{key}={value}" for key, value in summary.items()))
         for row in selection:
             b = row["brief"]
-            print(f"{b['date']} {b['time']}  {row['id']:4}  {row['status']:17}  {b['title']}")
-        if rows["T22"]["status"] == "narration_hold":
-            print("T22 stays on narration hold. No retry or replacement.")
+            reason = f"  [{', '.join(row['blockers'])}]" if row["status"] == "blocked" else ""
+            print(f"{b['date']} {b['time']}  {row['id']:4}  {row['status']:17}  {b['title']}{reason}")
+        if args.action != "next" and "narration" in rows["T22"].get("blockers", []):
+            print("T22 is blocked by narration. No retry or replacement.")
     except (KeyError, ValueError, TypeError, AttributeError, OSError) as exc:
         cli.error(str(exc))
 

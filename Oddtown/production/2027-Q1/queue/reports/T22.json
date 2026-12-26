@@ -1,6 +1,7 @@
 {
   "id": "T22",
-  "status": "narration_hold",
+  "status": "blocked",
+  "blockers": ["narration"],
   "retry": false,
   "replacement": false
 }
