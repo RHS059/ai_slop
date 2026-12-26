@@ -1,0 +1,19 @@
+{
+  "episode": "T37",
+  "title": "I Shrunk the Line",
+  "seconds": 44,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "capture": [
+    540,
+    960
+  ],
+  "frames": 2640,
+  "shots": 22,
+  "captions": 29,
+  "renderer": "Oddtown Three.js r180",
+  "sha256": "2cec259d276d23780a4fb03b0972db1fa4f1a2634c9cc933137a9f7f14e44bb0",
+  "bytes": 16856313,
+  "file": "T37-I-Shrunk-the-Line.mp4"
+}

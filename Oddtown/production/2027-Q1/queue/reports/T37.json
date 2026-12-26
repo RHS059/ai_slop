@@ -1,1 +1,14 @@
-{"id":"T37","status":"in_progress"}
+{
+  "id": "T37",
+  "status": "blocked",
+  "master": {
+    "file": "T37-I-Shrunk-the-Line.mp4",
+    "bytes": 16856313,
+    "frames": 2640,
+    "fps": 60,
+    "sha256": "2cec259d276d23780a4fb03b0972db1fa4f1a2634c9cc933137a9f7f14e44bb0"
+  },
+  "blockers": [
+    "youtube_daily_limit"
+  ]
+}

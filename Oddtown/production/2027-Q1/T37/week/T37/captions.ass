@@ -1,0 +1,40 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.10,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN THIS {\c&H004BD9FF&}TOWN{\c&H00FFFFFF&},
+Dialogue: 0,0:00:01.10,0:00:01.92,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}STANDING IN {\c&H004BD9FF&}LINE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.92,0:00:02.37,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}MAKES YOU
+Dialogue: 0,0:00:02.37,0:00:04.68,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}SHORTER{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:04.68,0:00:05.38,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I’M DOWN TO
+Dialogue: 0,0:00:05.38,0:00:08.17,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}THREE{\c&H00FFFFFF&} {\c&H004BD9FF&}INCHES{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:08.17,0:00:09.03,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE {\c&H004BD9FF&}BAKERY{\c&H00FFFFFF&}’S
+Dialogue: 0,0:00:09.03,0:00:11.62,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}ALMOST {\c&H004BD9FF&}SOLD{\c&H00FFFFFF&} {\c&H004BD9FF&}OUT{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:11.62,0:00:12.18,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}FROM UNDER
+Dialogue: 0,0:00:12.18,0:00:12.72,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE DOOR,
+Dialogue: 0,0:00:12.72,0:00:14.15,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}I SPOT THE {\c&H004BD9FF&}BAKER{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.15,0:00:15.00,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}HUNTING FOR
+Dialogue: 0,0:00:15.00,0:00:17.37,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}HIS {\c&H004BD9FF&}GLASSES{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:17.37,0:00:18.17,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I CLIMB HIS
+Dialogue: 0,0:00:18.17,0:00:19.48,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}APRON{\c&H00FFFFFF&} AND POINT
+Dialogue: 0,0:00:19.48,0:00:21.97,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}TO HIS {\c&H004BD9FF&}HEAD{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:21.97,0:00:23.02,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}HE FINDS THEM
+Dialogue: 0,0:00:23.02,0:00:23.97,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AND OPENS
+Dialogue: 0,0:00:23.97,0:00:26.88,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}THE {\c&H004BD9FF&}SECOND{\c&H00FFFFFF&} {\c&H004BD9FF&}LINE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:26.97,0:00:28.02,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}MY {\c&H004BD9FF&}ROLL{\c&H00FFFFFF&} ARRIVES
+Dialogue: 0,0:00:28.02,0:00:28.92,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}BEFORE I
+Dialogue: 0,0:00:28.92,0:00:31.83,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}GROW BACK.
+Dialogue: 0,0:00:33.67,0:00:34.32,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IT TAKES
+Dialogue: 0,0:00:34.32,0:00:34.83,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}TWO HANDS
+Dialogue: 0,0:00:34.83,0:00:37.75,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AND A {\c&H004BD9FF&}WAGON{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:40.63,0:00:41.37,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WHAT WOULD YOU
+Dialogue: 0,0:00:41.37,0:00:41.88,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ORDER AT
+Dialogue: 0,0:00:41.88,0:00:42.53,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}THREE{\c&H00FFFFFF&} {\c&H004BD9FF&}INCHES{\c&H00FFFFFF&}
+Dialogue: 0,0:00:42.53,0:00:44.00,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}TALL?

@@ -1,0 +1,22 @@
+{
+  "file": "T37-I-Shrunk-the-Line.mp4",
+  "bytes": 16856313,
+  "sha256": "2cec259d276d23780a4fb03b0972db1fa4f1a2634c9cc933137a9f7f14e44bb0",
+  "parts": [
+    {
+      "name": "T37-I-Shrunk-the-Line.mp4.001",
+      "bytes": 6000000,
+      "sha256": "3d20a8b42c530e4998f338b642e194768f821c4b0273ae4840b17431fd291948"
+    },
+    {
+      "name": "T37-I-Shrunk-the-Line.mp4.002",
+      "bytes": 6000000,
+      "sha256": "be28c8e736c01d693d2a16eefe12ff2da233ba1465347817bfce86c0c29b5cb8"
+    },
+    {
+      "name": "T37-I-Shrunk-the-Line.mp4.003",
+      "bytes": 4856313,
+      "sha256": "f1d697668adaa203fda5c5dfcc572e09e7ab328b998b845dd1527bb92e25bce0"
+    }
+  ]
+}
