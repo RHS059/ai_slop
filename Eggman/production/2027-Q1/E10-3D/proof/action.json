@@ -1,0 +1,200 @@
+{
+  "frames": 2700,
+  "minimumContrast": 32.358,
+  "stillFrames": 0,
+  "captionsChecked": 35,
+  "shots": [
+    {
+      "shot": "Call again",
+      "startFrame": 0,
+      "endExclusive": 91,
+      "minimumContrast": 52.699,
+      "maximumMovement": 4.963,
+      "changeAtCut": null
+    },
+    {
+      "shot": "Listening",
+      "startFrame": 91,
+      "endExclusive": 221,
+      "minimumContrast": 59.974,
+      "maximumMovement": 4.391,
+      "changeAtCut": 62.549
+    },
+    {
+      "shot": "Busy",
+      "startFrame": 221,
+      "endExclusive": 271,
+      "minimumContrast": 54.785,
+      "maximumMovement": 4.909,
+      "changeAtCut": 68.357
+    },
+    {
+      "shot": "Through the glass",
+      "startFrame": 271,
+      "endExclusive": 389,
+      "minimumContrast": 39.308,
+      "maximumMovement": 3.022,
+      "changeAtCut": 51.583
+    },
+    {
+      "shot": "Averted gaze",
+      "startFrame": 389,
+      "endExclusive": 504,
+      "minimumContrast": 60.163,
+      "maximumMovement": 2.953,
+      "changeAtCut": 57.442
+    },
+    {
+      "shot": "On hold",
+      "startFrame": 504,
+      "endExclusive": 579,
+      "minimumContrast": 53.779,
+      "maximumMovement": 5.315,
+      "changeAtCut": 60.059
+    },
+    {
+      "shot": "Again",
+      "startFrame": 579,
+      "endExclusive": 637,
+      "minimumContrast": 56.858,
+      "maximumMovement": 3.701,
+      "changeAtCut": 63.689
+    },
+    {
+      "shot": "Override",
+      "startFrame": 637,
+      "endExclusive": 758,
+      "minimumContrast": 57.606,
+      "maximumMovement": 5.464,
+      "changeAtCut": 61.697
+    },
+    {
+      "shot": "Tape starts",
+      "startFrame": 758,
+      "endExclusive": 839,
+      "minimumContrast": 55.327,
+      "maximumMovement": 4.098,
+      "changeAtCut": 63.13
+    },
+    {
+      "shot": "Bedtime",
+      "startFrame": 839,
+      "endExclusive": 1011,
+      "minimumContrast": 61.649,
+      "maximumMovement": 3.118,
+      "changeAtCut": 69.774
+    },
+    {
+      "shot": "The little star",
+      "startFrame": 1011,
+      "endExclusive": 1193,
+      "minimumContrast": 39.595,
+      "maximumMovement": 1.334,
+      "changeAtCut": 48.369
+    },
+    {
+      "shot": "Recognition",
+      "startFrame": 1193,
+      "endExclusive": 1358,
+      "minimumContrast": 56.977,
+      "maximumMovement": 4.06,
+      "changeAtCut": 48.651
+    },
+    {
+      "shot": "Chapter one",
+      "startFrame": 1358,
+      "endExclusive": 1544,
+      "minimumContrast": 65.985,
+      "maximumMovement": 3.518,
+      "changeAtCut": 66.499
+    },
+    {
+      "shot": "Every night",
+      "startFrame": 1544,
+      "endExclusive": 1712,
+      "minimumContrast": 62.519,
+      "maximumMovement": 3.166,
+      "changeAtCut": 73.015
+    },
+    {
+      "shot": "Pull up a chair",
+      "startFrame": 1712,
+      "endExclusive": 1826,
+      "minimumContrast": 44.18,
+      "maximumMovement": 3.314,
+      "changeAtCut": 58.009
+    },
+    {
+      "shot": "Turn the page",
+      "startFrame": 1826,
+      "endExclusive": 1897,
+      "minimumContrast": 32.358,
+      "maximumMovement": 3.606,
+      "changeAtCut": 39.929
+    },
+    {
+      "shot": "The storyteller",
+      "startFrame": 1897,
+      "endExclusive": 2000,
+      "minimumContrast": 53.388,
+      "maximumMovement": 3.855,
+      "changeAtCut": 52.061
+    },
+    {
+      "shot": "Moonlight",
+      "startFrame": 2000,
+      "endExclusive": 2138,
+      "minimumContrast": 37.014,
+      "maximumMovement": 1.361,
+      "changeAtCut": 52.633
+    },
+    {
+      "shot": "She looks up",
+      "startFrame": 2138,
+      "endExclusive": 2237,
+      "minimumContrast": 66.277,
+      "maximumMovement": 23.974,
+      "changeAtCut": 68.4
+    },
+    {
+      "shot": "Disconnect",
+      "startFrame": 2237,
+      "endExclusive": 2300,
+      "minimumContrast": 63.026,
+      "maximumMovement": 3.79,
+      "changeAtCut": 63.98
+    },
+    {
+      "shot": "All other lines",
+      "startFrame": 2300,
+      "endExclusive": 2428,
+      "minimumContrast": 36.212,
+      "maximumMovement": 3.148,
+      "changeAtCut": 60.011
+    },
+    {
+      "shot": "One line left",
+      "startFrame": 2428,
+      "endExclusive": 2489,
+      "minimumContrast": 51.207,
+      "maximumMovement": 3.411,
+      "changeAtCut": 49.374
+    },
+    {
+      "shot": "An unwritten ending",
+      "startFrame": 2489,
+      "endExclusive": 2599,
+      "minimumContrast": 49.197,
+      "maximumMovement": 4.388,
+      "changeAtCut": 53.773
+    },
+    {
+      "shot": "Goodnight",
+      "startFrame": 2599,
+      "endExclusive": 2700,
+      "minimumContrast": 36.483,
+      "maximumMovement": 2.627,
+      "changeAtCut": 47.19
+    }
+  ]
+}

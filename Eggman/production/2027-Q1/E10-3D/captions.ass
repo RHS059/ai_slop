@@ -1,0 +1,46 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.40,Town,,0,0,0,,{\an5\pos(511,1530)\fs61}YOU’RE DOCTOR EGGMAN.
+Dialogue: 0,0:00:01.57,0:00:02.46,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}{\c&H004BD9FF&}SAGE{\c&H00FFFFFF&} HAS
+Dialogue: 0,0:00:02.46,0:00:03.37,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}{\c&H004BD9FF&}STOPPED{\c&H00FFFFFF&} TAKING
+Dialogue: 0,0:00:03.37,0:00:04.40,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}YOUR {\c&H004BD9FF&}CALLS{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:04.58,0:00:05.43,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}YOU CAN SEE HER
+Dialogue: 0,0:00:05.43,0:00:06.57,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}THROUGH THE {\c&H004BD9FF&}GLASS{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:07.94,0:00:08.56,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}SHE PUTS YOU
+Dialogue: 0,0:00:08.56,0:00:09.18,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}ON {\c&H004BD9FF&}HOLD{\c&H00FFFFFF&},
+Dialogue: 0,0:00:09.18,0:00:09.89,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}{\c&H004BD9FF&}AGAIN{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:10.72,0:00:11.37,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}YOU {\c&H004BD9FF&}OVERRIDE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.37,0:00:12.02,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}THE {\c&H004BD9FF&}SWITCHBOARD{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.02,0:00:12.78,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}AND LISTEN.
+Dialogue: 0,0:00:14.08,0:00:15.04,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}SOMEONE’S {\c&H004BD9FF&}READING{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.04,0:00:15.62,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}HER A
+Dialogue: 0,0:00:15.62,0:00:16.59,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}{\c&H004BD9FF&}BEDTIME STORY{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:17.03,0:00:17.84,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}THE LITTLE {\c&H004BD9FF&}STAR{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.84,0:00:18.48,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}WAS AFRAID
+Dialogue: 0,0:00:18.48,0:00:19.43,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}OF THE {\c&H004BD9FF&}DARK{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:20.93,0:00:22.08,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}THAT’S {\c&H004BD9FF&}YOUR VOICE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:22.85,0:00:23.58,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}YOU RECORDED
+Dialogue: 0,0:00:23.58,0:00:24.38,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}{\c&H004BD9FF&}ONE CHAPTER{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.38,0:00:25.25,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}YEARS AGO.
+Dialogue: 0,0:00:26.18,0:00:26.95,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}SHE PLAYS IT
+Dialogue: 0,0:00:26.95,0:00:27.89,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}{\c&H004BD9FF&}EVERY NIGHT{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:29.02,0:00:30.17,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}YOU PULL UP A {\c&H004BD9FF&}CHAIR{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:31.67,0:00:32.87,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}{\c&H004BD9FF&}CHAPTER TWO{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:33.42,0:00:34.25,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}SO THE {\c&H004BD9FF&}MOON{\c&H00FFFFFF&}
+Dialogue: 0,0:00:34.25,0:00:35.41,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}LEFT A {\c&H004BD9FF&}LIGHT{\c&H00FFFFFF&} ON.
+Dialogue: 0,0:00:36.92,0:00:37.66,Town,,0,0,0,,{\an5\pos(511,1548)\fs68}{\c&H004BD9FF&}SAGE{\c&H00FFFFFF&} CUTS
+Dialogue: 0,0:00:37.66,0:00:38.68,Town,,0,0,0,,{\an5\pos(511,1548)\fs68}{\c&H004BD9FF&}EVERY OTHER{\c&H00FFFFFF&} LINE
+Dialogue: 0,0:00:38.68,0:00:39.29,Town,,0,0,0,,{\an5\pos(511,1548)\fs68}ON THE SHIP,
+Dialogue: 0,0:00:39.29,0:00:40.67,Town,,0,0,0,,{\an5\pos(511,1548)\fs68}{\c&H004BD9FF&}ONE BY ONE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:41.51,0:00:42.21,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}WHICH {\c&H004BD9FF&}STORY{\c&H00FFFFFF&}
+Dialogue: 0,0:00:42.21,0:00:42.93,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}COULD YOU FINISH
+Dialogue: 0,0:00:42.93,0:00:44.18,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}WITHOUT THE {\c&H004BD9FF&}BOOK{\c&H00FFFFFF&}?

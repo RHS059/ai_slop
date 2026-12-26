@@ -1,1 +1,11 @@
-{"id":"E10","status":"in_progress"}
+{
+  "id": "E10",
+  "status": "ready_for_review",
+  "master": {
+    "file": "E10-Sage-Puts-You-on-Hold.mp4",
+    "bytes": 81554125,
+    "frames": 2700,
+    "fps": 60,
+    "sha256": "61a3b466623602510cbcf850587ff5b7512ef663e60f689f5bdbf8ff9963ddf4"
+  }
+}

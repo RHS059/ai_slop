@@ -1,0 +1,11 @@
+work/
+node_modules/
+engine/bridge.node
+__pycache__/
+*.wav
+*.dat
+*.flac
+*.mp4
+sound.json
+proof/f*.jpg
+proof/list.txt
