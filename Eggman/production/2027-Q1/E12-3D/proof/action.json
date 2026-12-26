@@ -1,0 +1,200 @@
+{
+  "frames": 2460,
+  "minimumContrast": 23.741,
+  "stillFrames": 0,
+  "captionsChecked": 23,
+  "shots": [
+    {
+      "shot": "The short",
+      "startFrame": 0,
+      "endExclusive": 92,
+      "minimumContrast": 46.321,
+      "maximumMovement": 5.749,
+      "changeAtCut": null
+    },
+    {
+      "shot": "A spark in the dark",
+      "startFrame": 92,
+      "endExclusive": 221,
+      "minimumContrast": 44.577,
+      "maximumMovement": 3.406,
+      "changeAtCut": 46.707
+    },
+    {
+      "shot": "Cut power",
+      "startFrame": 221,
+      "endExclusive": 315,
+      "minimumContrast": 26.209,
+      "maximumMovement": 1.925,
+      "changeAtCut": 43.201
+    },
+    {
+      "shot": "One ring",
+      "startFrame": 315,
+      "endExclusive": 407,
+      "minimumContrast": 48.007,
+      "maximumMovement": 4.554,
+      "changeAtCut": 46.93
+    },
+    {
+      "shot": "Open till",
+      "startFrame": 407,
+      "endExclusive": 500,
+      "minimumContrast": 34.742,
+      "maximumMovement": 5.33,
+      "changeAtCut": 48.825
+    },
+    {
+      "shot": "No deal",
+      "startFrame": 500,
+      "endExclusive": 607,
+      "minimumContrast": 41.332,
+      "maximumMovement": 4.756,
+      "changeAtCut": 38.059
+    },
+    {
+      "shot": "Lights out",
+      "startFrame": 607,
+      "endExclusive": 698,
+      "minimumContrast": 23.949,
+      "maximumMovement": 3.43,
+      "changeAtCut": 37.198
+    },
+    {
+      "shot": "The wall",
+      "startFrame": 698,
+      "endExclusive": 830,
+      "minimumContrast": 27.314,
+      "maximumMovement": 7.168,
+      "changeAtCut": 26.299
+    },
+    {
+      "shot": "Manual power",
+      "startFrame": 830,
+      "endExclusive": 944,
+      "minimumContrast": 28.014,
+      "maximumMovement": 5.18,
+      "changeAtCut": 37.006
+    },
+    {
+      "shot": "Crank",
+      "startFrame": 944,
+      "endExclusive": 1031,
+      "minimumContrast": 27.069,
+      "maximumMovement": 2.478,
+      "changeAtCut": 33.525
+    },
+    {
+      "shot": "Pedals",
+      "startFrame": 1031,
+      "endExclusive": 1167,
+      "minimumContrast": 27.981,
+      "maximumMovement": 4.782,
+      "changeAtCut": 29.238
+    },
+    {
+      "shot": "Work",
+      "startFrame": 1167,
+      "endExclusive": 1256,
+      "minimumContrast": 31.174,
+      "maximumMovement": 4.453,
+      "changeAtCut": 30.626
+    },
+    {
+      "shot": "Cadence",
+      "startFrame": 1256,
+      "endExclusive": 1347,
+      "minimumContrast": 23.741,
+      "maximumMovement": 2.101,
+      "changeAtCut": 28.758
+    },
+    {
+      "shot": "Current",
+      "startFrame": 1347,
+      "endExclusive": 1440,
+      "minimumContrast": 35.921,
+      "maximumMovement": 6.278,
+      "changeAtCut": 28.083
+    },
+    {
+      "shot": "The grid",
+      "startFrame": 1440,
+      "endExclusive": 1559,
+      "minimumContrast": 34.706,
+      "maximumMovement": 17.44,
+      "changeAtCut": 47.689
+    },
+    {
+      "shot": "One left",
+      "startFrame": 1559,
+      "endExclusive": 1664,
+      "minimumContrast": 64.453,
+      "maximumMovement": 6.253,
+      "changeAtCut": 65.008
+    },
+    {
+      "shot": "A glint",
+      "startFrame": 1664,
+      "endExclusive": 1769,
+      "minimumContrast": 36.439,
+      "maximumMovement": 3.694,
+      "changeAtCut": 68.35
+    },
+    {
+      "shot": "Terms of service",
+      "startFrame": 1769,
+      "endExclusive": 1910,
+      "minimumContrast": 58.452,
+      "maximumMovement": 8.899,
+      "changeAtCut": 61.594
+    },
+    {
+      "shot": "Till receipt",
+      "startFrame": 1910,
+      "endExclusive": 1984,
+      "minimumContrast": 51.836,
+      "maximumMovement": 4.135,
+      "changeAtCut": 65.563
+    },
+    {
+      "shot": "Still pedaling",
+      "startFrame": 1984,
+      "endExclusive": 2084,
+      "minimumContrast": 40.513,
+      "maximumMovement": 6.312,
+      "changeAtCut": 56.378
+    },
+    {
+      "shot": "A difficult realization",
+      "startFrame": 2084,
+      "endExclusive": 2214,
+      "minimumContrast": 55.514,
+      "maximumMovement": 8.551,
+      "changeAtCut": 57.204
+    },
+    {
+      "shot": "Another turn",
+      "startFrame": 2214,
+      "endExclusive": 2317,
+      "minimumContrast": 34.234,
+      "maximumMovement": 3.153,
+      "changeAtCut": 44.844
+    },
+    {
+      "shot": "Business is good",
+      "startFrame": 2317,
+      "endExclusive": 2404,
+      "minimumContrast": 37.634,
+      "maximumMovement": 1.932,
+      "changeAtCut": 38.755
+    },
+    {
+      "shot": "Loop",
+      "startFrame": 2404,
+      "endExclusive": 2460,
+      "minimumContrast": 52.04,
+      "maximumMovement": 9.768,
+      "changeAtCut": 43.426
+    }
+  ]
+}

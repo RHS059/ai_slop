@@ -1,0 +1,34 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.40,Town,,0,0,0,,{\an5\pos(511,1530)\fs61}YOU’RE DOCTOR EGGMAN.
+Dialogue: 0,0:00:01.57,0:00:02.40,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}{\c&H004BD9FF&}SURGE{\c&H00FFFFFF&} IS SELLING
+Dialogue: 0,0:00:02.40,0:00:02.96,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}YOUR {\c&H004BD9FF&}POWER{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.96,0:00:03.69,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}BACK TO YOU.
+Dialogue: 0,0:00:05.34,0:00:05.91,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}ONE {\c&H004BD9FF&}RING{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.91,0:00:06.54,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}PER {\c&H004BD9FF&}LIGHT{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:08.46,0:00:09.90,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}YOU {\c&H004BD9FF&}REFUSE{\c&H00FFFFFF&} TO PAY.
+Dialogue: 0,0:00:11.71,0:00:12.83,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}YOU FOLLOW THE {\c&H004BD9FF&}WALL{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.83,0:00:13.71,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}TO THE {\c&H004BD9FF&}GENERATOR{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:16.33,0:00:17.35,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}THE {\c&H004BD9FF&}BACKUP CRANK{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.35,0:00:18.05,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}HAS {\c&H004BD9FF&}PEDALS{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:19.62,0:00:20.46,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}YOU GET TO {\c&H004BD9FF&}WORK{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:22.58,0:00:23.34,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}EVERY {\c&H004BD9FF&}BULB{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.34,0:00:24.42,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}IN THE {\c&H004BD9FF&}BUILDING{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.42,0:00:25.14,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}COMES {\c&H004BD9FF&}ON{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:26.04,0:00:27.10,Town,,0,0,0,,{\an5\pos(511,247)\fs68}THE LAST ONE
+Dialogue: 0,0:00:27.10,0:00:28.44,Town,,0,0,0,,{\an5\pos(511,247)\fs68}LIGHTS UP A {\c&H004BD9FF&}SIGN{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.44,0:00:29.36,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}BEHIND {\c&H004BD9FF&}SURGE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:30.00,0:00:31.17,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}{\c&H004BD9FF&}EXERCISE BIKE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.17,0:00:31.80,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}{\c&H004BD9FF&}RENTAL{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:33.17,0:00:34.29,Town,,0,0,0,,{\an5\pos(511,1530)\fs65}YOU’RE STILL {\c&H004BD9FF&}PEDALING{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:37.27,0:00:38.06,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}HOW MANY {\c&H004BD9FF&}LIGHTS{\c&H00FFFFFF&}
+Dialogue: 0,0:00:38.06,0:00:39.11,Town,,0,0,0,,{\an5\pos(511,1530)\fs64}WOULD YOU {\c&H004BD9FF&}PEDAL{\c&H00FFFFFF&} FOR?

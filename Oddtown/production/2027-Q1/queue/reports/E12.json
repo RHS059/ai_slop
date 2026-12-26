@@ -1,1 +1,14 @@
-{"id":"E12","status":"in_progress"}
+{
+  "id": "E12",
+  "status": "blocked",
+  "master": {
+    "file": "E12-Surge-Steals-Your-Blackout.mp4",
+    "bytes": 61615499,
+    "frames": 2460,
+    "fps": 60,
+    "sha256": "d990e87dddf472cba96f5f6d9a24a4ec0ed3b9b5f1aea7e73c0bafdc4a0ed2d6"
+  },
+  "blockers": [
+    "youtube_daily_limit"
+  ]
+}
