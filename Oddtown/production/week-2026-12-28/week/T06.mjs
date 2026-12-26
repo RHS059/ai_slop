@@ -1,0 +1,31 @@
+import {cut,cam,cur,door,prop,hand,socket,init,done,character,joe,friend,mayor,asset,refer,ref,at,curve,fade,mix,V,Q,E,rig,pi,half,hold,down,low,raise,point,nod,gaze,recoil,react} from './core.mjs';
+import {zero,bx,bl,cy,disc,ring,panel,sign,image,ink,loadImage,gold,red,navy,blue,cyan,cream,ice,wood,brown,white,green,orange,black,gray} from './shapes.mjs';
+import {H,B,S,T,M,A,F,J,Y,W,R,K,c,C,p,a,j,f,m,g,r,o,h,z,l,D,N,q,Z,off,up,right,left,look,lift,label,fly,pop,swap,grip,av,pair,group,reveal,art,tiny,sweeps,balance,mid,finish} from './kit.mjs';
+import {canteen,cook,dinner} from './kit.mjs';
+import {borrow,snow} from './kit.mjs';
+init(6);
+
+canteen();snow();borrow('door',3);borrow('kitchen',3);label('sign','SHELTER',1.575,.41,navy);
+a('skylight',[...[-1,1].flatMap(s=>[bx(.621*s,.842,0,.12,.088,1.357,gold),bx(0,.842,.611*s,1.351,.084,.12,gold),bx(1.717*s,.601,0,2.21,.46,5,ice),bx(0,.601,1.743*s,1.212,.46,2.281,ice)])]);
+a('mitt',[bl(0,0,0,.298,.309,.38,red),bl(-.157,.033,.068,.116,.17,.164,red),cy(0,0,.23,.12,.138,cream,up)]);
+a('tray',[bx(0,0,0,1.031,.056,.637,gray),...[-1,1].map(s=>bx(0,.04,.304*s,1.027,.107,.041,ice))]);
+a('bread',[bl(0,0,0,.34,.184,.184,'#ed9726'),...[-1,0,1].map(s=>bx(s*.075,.08,0,.025,.015,.117,cream))]);
+a('shovel',[cy(0,.051,0,.041,1.448,wood),bx(0,-.693,0,.362,.413,.054,blue),ring(0,.841,0,.113,.021,wood)]);
+const pane=()=>p('skylight',[0,0,0]);
+c(.49,S,C(0,.79,2.84,0,1.4));pane();p('mitt',[0,.44,.033],1,z,[[.17,[0,.767,.033]],[.32,[0,.468,.033]],[.47,[0,.767,.033]],[.6,[0,.432,.033]],[.838,[0,.776,.033]]]);j(.09,-.881,0,{y:.823,jump:[[.238,.64,.29]],face:'gasp',H:look});
+reveal(1,S,J,null,'worry','gasp',{H:look});
+c(1.55,S,C(0,.74,2.29,0,1.463));pane();cook(0,1.567,0,{H:g(),y:.303,face:'worry',contact:(a,k)=>k.rotation=[-half,0,0]});p('snow',[0,.843,.1],.617,z,[[.711,[1.473,.852,.352]]]);
+
+c(2,A,C(0,1.67,3.031));cook(.14,.09,0,{R:r(.44,-2.37),H:N,face:q('gasp','worry')});dinner();
+a('light',[bx(0,0,0,.72,.041,.52,gold),bx(0,.024,0,.654,.02,.456,cream)]);
+c(2.48,S,mid(.112,.86,5.75,-.13,.483,.429));for(let i=0;i<5;i++)p('light',[-.452,.027,-.956+i*.94]);j(.345,-.644,0,{walk:[2.19,.06,.943],H:look,face:'focus'});
+const buried=(free=false)=>{p('door',[0,0,-.902]);p('sign',[0,1.856,-.832]);if(!free)p('snow',[0,.274,-.272],1.589)};
+c(3,S,mid());buried();j(.16,1.124,pi,{R:r(),L:left,H:g(1)});
+const dig=(t,x=-.397)=>{c(t,S,mid(0,1.1,5.892,-.096,.231));buried();grip(j(x,.936,x<0?.908:-.868,{face:q('focus','worry'),T:recoil,H:look,R:sweeps(2,-1,1,.424)}),'shovel',.88,[0,-.033,0],[.758,0,.103])};dig(3.31);dig(3.619,.389);
+c(4,A,C(0,1.371,4.777));grip(cook(.109,0,0,{face:'gasp',L:o,R:sweeps(3,-1,1.459,.168)}),'tray',.721,[.183,-.122,.083],[3.01,0,0]);
+reveal(4.31,S,J,null,'focus','grin',{H:look,R:r(.46,-.554),L:r(.48,-.56)});
+c(4.59,A,mid(0,1.01,4.853,.269,.327));cook(.101,0,.09,{H:look,L:l,R:l,T:recoil,face:'focus'});p('tray',[0,.933,.48],1,z,[[.42,[0,.077,.634]],[1,[.101,.127,1.336]]]);
+c(5,S,C(0,.521,3.987,.246,.437,.542));buried();p('tray',[0,.143,.549],1,z,[[.818,[0,.167,1.293]]]);
+dig(5.31);c(5.61,S,mid());buried(true);cook(.15,-.421,0,{walk:[.883],face:'grin',R:r(.58,-2.34)});
+c(5.822,S,mid());grip(j(-.728,.11,.484,{H:g(),R:h,face:'grin'}),'bread',1.2,[0,-.034,.239]);cook(.739,0,-.451,{R:o,L:left,H:N,face:'grin'});
+c(6,S,mid(.081,.963,6.17,.292,.504,.624));for(let i=0;i<5;i++)p('light',[-.452,.027,-.956+i*.94]);j(.423,.762,-.346,{R:right,L:left,T:recoil,H:look,face:q()});done();

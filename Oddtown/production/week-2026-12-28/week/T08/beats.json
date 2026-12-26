@@ -1,0 +1,45 @@
+{
+  "id": "T08",
+  "title": "My Boots Went First",
+  "fps": 60,
+  "duration": 47,
+  "frames": 2820,
+  "beats": [
+    {
+      "start": 0,
+      "end": 7,
+      "text": "In this town, the snow shows your next ten steps. Mine went straight up a wall.",
+      "action": "Orange prints race up a snow-covered wall. End six feet above Joe."
+    },
+    {
+      "start": 7,
+      "end": 15,
+      "text": "I count four on the ground, six up the side of town hall. I check my boots. Still ordinary.",
+      "action": "Tilt down to bare soles. Joe looks up and swallows."
+    },
+    {
+      "start": 15,
+      "end": 23,
+      "text": "I toss a snowball at the fifth print. The wall moves. Then I hear wheels spinning behind me.",
+      "action": "Impact ripples across the surface. Cut on a wheel squeak."
+    },
+    {
+      "start": 23,
+      "end": 31,
+      "text": "A stroller’s stuck in the slush. The wind lifts a corner of the wall and I see the mayor’s nose.",
+      "action": "Reveal a painted nose on the reverse as the corner flips."
+    },
+    {
+      "start": 31,
+      "end": 39,
+      "text": "It’s his parade banner! I unhook it, lay it over the slush and help push the stroller across.",
+      "action": "Joe takes four steps. Show both hands releasing the hooks. Lay the banner flat."
+    },
+    {
+      "start": 39,
+      "end": 47,
+      "text": "My boots land right on the last six prints. The stroller leaves two new ones across the mayor’s face.",
+      "action": "Six quick footfalls. Look down on two muddy tire tracks."
+    }
+  ]
+}

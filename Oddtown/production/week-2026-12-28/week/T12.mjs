@@ -1,0 +1,30 @@
+import {cut,cam,cur,door,prop,hand,socket,init,done,character,joe,friend,mayor,asset,refer,ref,at,curve,fade,mix,V,Q,E,rig,pi,half,hold,down,low,raise,point,nod,gaze,recoil,react} from './core.mjs';
+import {zero,bx,bl,cy,disc,ring,panel,sign,image,ink,loadImage,gold,red,navy,blue,cyan,cream,ice,wood,brown,white,green,orange,black,gray} from './shapes.mjs';
+import {H,B,S,T,M,A,F,J,Y,W,R,K,c,C,p,a,j,f,m,g,r,o,h,z,l,D,N,q,Z,off,up,right,left,look,lift,label,fly,pop,swap,grip,av,pair,group,reveal,art,tiny,sweeps,balance,mid,finish} from './kit.mjs';
+import {canteen,cook,dinner} from './kit.mjs';
+import {borrow,snow} from './kit.mjs';
+import {tools,grandma} from './kit.mjs';
+import {stars,sweeping} from './kit.mjs';
+init(12);
+
+tools();stars();
+label('old','2026',1.445,.513,navy);label('new','2027',1.445,.513,'#9d1235',gold);
+a('rope',[cy(0,1.12,0,.023,2.235,gold),ring(0,-.14,0,.149,.023,gold),bx(0,-.26,0,.173,.064,.061,red)]);
+const eve=(t,cam=mid(),where=T)=>c(t,where,cam,'Midnight',21);
+const paper=(x,z,clear=false)=>{for(let i=0;i<8;i++){let pos=[x-.97+.27*i,.061,z+.21*Math.sin(6.894*i)];p('star',pos,.494,[half,0,.627*i],clear?[[i*.0624,pos],[.542+i*.061,[1.27,.063,z+.182*i]]]:[])}};
+eve(.515,C(-.211,1.399,3.057));j(.166,0,.096,{face:'worry',H:g(-1),R:h,T:z});p('rope',[-.326,1.403,.664]);
+eve(1,mid(.021,1.381,6.23),H);p('old',[-.79,2.33,-.423]);swap('old','new',[.79,2.33,-.426],1,.46);group([F,R],0,0,true,.83);
+eve(1.33,C(.106,1.314,3.762),H);j(.115,0,0,{H:g(),face:q('happy','worry'),L:r(.454,-.661)});
+eve(1.613,mid(0,1.02,7.17,.213,.283));group([F,R,W],0,.721,false,.627);sweeping(0,-.514,K);
+eve(2,mid(0,1.045,4.691,.168,.239));sweeping(.29,0,K);paper(-.046,.641);
+eve(2.486,mid(0,1.362,8.445));for(let i=0;i<3;i++)swap('old','new',[(i-1)*1.492,2.46,-.448],.932,.177+i*.237);group([W,R,F],0,.221,true,.846);
+eve(3,mid(0,1.36,5.563));pair(R,'worry','stern',{L:h},{R:r(.428,-2.18)});p('rope',[0,1.79,.661]);
+
+eve(3.388);pair(R,'focus',q('stern','gasp'),{L:h},{R:r()});p('broom',[-.178,1.179,.677],1,[0,0,.242],[[.496,[.113,1.15,.611],[0,0,-.04]]]);
+eve(3.646,C(.167,1.43,3.692));sweeping(.309,0,R,{face:q('worry','grin')});
+eve(4,mid());sweeping(.85,0,R,{face:'happy'});sweeping(-.581,-.124,W,{face:'grin'});paper(.147,.628);
+eve(4.4,mid(.037,1.145,8.379,.041,.574));for(let [i,u] of [K,R,F].entries())sweeping((i-1)*1.444+.119,0,u,{face:'grin'});paper(.006,.761,true);
+eve(4.672,mid());grip(av(K,.411,-.167,'grin',{z:-.536,walk:[1.562],R:l,strength:0}),'broom',1,[0,-.121,.053],[1.114,0,.137]);
+eve(5,C(.035,1.344,4.781));pair(K,'happy','grin',{L:h},{R:h});p('rope',[0,1.462,.709]);p('broom',[.015,1.273,.769],.893,[0,0,.241],[[.66,[0,1.322,.688],z]]);
+eve(5.5,mid(0,1.341,6.101),H);pair(K,'grin','laugh',{L:r(.213,-1.623)},{R:h,H:N});p('rope',[0,1.68,.698],1,z,[[.56,[0,1.275,.713]]]);p('broom',[.03,1.164,.714],1,z,[[.56,[.012,.964,.719]]]);swap('old','new',[0,2.367,-.361],1,.56);
+eve(6,mid(0,1.31,6.142),H);pair(K,'laugh','grin',{jump:[[.191,.67,.228]],R:r(.166,-2.016)},{R:o,L:lift,H:g(-1)});p('new',[0,2.397,-.362],1.124);for(let i=0;i<7;i++)fly('star',[-1.266+i*.419,3.811,.362],[-1.115+i*.44,-.25,.337],.534,.231,5,i*.054,.719+i*.05);done();

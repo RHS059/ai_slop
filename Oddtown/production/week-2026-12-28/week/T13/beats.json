@@ -1,0 +1,45 @@
+{
+  "id": "T13",
+  "title": "A Year Without Left Turns",
+  "fps": 60,
+  "duration": 47,
+  "frames": 2820,
+  "beats": [
+    {
+      "start": 0,
+      "end": 9,
+      "text": "In this town, the first rule of the year lasts all year. No left turns. My house is on the left.",
+      "action": "Both boots jump right as Joe leans left toward his house."
+    },
+    {
+      "start": 9,
+      "end": 17,
+      "text": "I try again. My boots spin me around. I try backing up. Now I’m walking into a bush.",
+      "action": "Repeat the ankle snap. Branches bounce as Joe backs out."
+    },
+    {
+      "start": 17,
+      "end": 24,
+      "text": "A delivery cart rolls past me. I hear its bell behind the bank. Then behind town hall.",
+      "action": "Follow a red cart to the corner. Pan with the bell from building to building."
+    },
+    {
+      "start": 24,
+      "end": 31,
+      "text": "It pops out on the street facing my house. Wait. I never saw that driver turn left.",
+      "action": "Cut wide to the red cart. Replay the route from above."
+    },
+    {
+      "start": 31,
+      "end": 40,
+      "text": "I run to the corner. Right at the bank. Right at the hall. One more right and I’m home.",
+      "action": "Trace three right angles. Match Joe’s turns to three footfalls."
+    },
+    {
+      "start": 40,
+      "end": 47,
+      "text": "The driver hands me a box. It’s the new town map. Every shortcut goes around the block.",
+      "action": "Open the box. Unfold an absurdly long map onto the pavement."
+    }
+  ]
+}

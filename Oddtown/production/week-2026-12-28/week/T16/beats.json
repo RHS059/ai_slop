@@ -1,0 +1,45 @@
+{
+  "id": "T16",
+  "title": "The Kitchen in My Pocket",
+  "fps": 60,
+  "duration": 47,
+  "frames": 2820,
+  "beats": [
+    {
+      "start": 0,
+      "end": 7,
+      "text": "In this town, you can fold up one room when you move. I picked our kitchen.",
+      "action": "A lit kitchen folds into a square. Joe slips it into his pocket."
+    },
+    {
+      "start": 7,
+      "end": 14,
+      "text": "My sister wanted our bedroom. She hasn’t said a word to me since the moving truck left.",
+      "action": "She hugs a pillow and turns away. Close the van doors."
+    },
+    {
+      "start": 14,
+      "end": 22,
+      "text": "At the new house, I pull out the kitchen. Its corners hit all four walls and it snaps shut.",
+      "action": "Unfold to each wall. Collapse it with a paper snap."
+    },
+    {
+      "start": 22,
+      "end": 31,
+      "text": "We try the hall. Too narrow. We try the porch. Too short. My sister points at the empty yard.",
+      "action": "Three quick cuts. She puts down her pillow and points."
+    },
+    {
+      "start": 31,
+      "end": 39,
+      "text": "We each take a corner. Out come the stove, the chairs and the table. She hears our old little bell.",
+      "action": "Pull the square open together. Ring a tiny bell below the table."
+    },
+    {
+      "start": 39,
+      "end": 47,
+      "text": "She lifts the tablecloth. Our blanket fort! She crawls in, drops her pillow and makes room for mine.",
+      "action": "Reveal the bell tied to a blanket. End inside the fort with both kids."
+    }
+  ]
+}

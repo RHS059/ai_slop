@@ -1,0 +1,1346 @@
+{
+  "T01": {
+    "id": "T01",
+    "title": "Tomorrow I Go Missing",
+    "fps": 60,
+    "duration": 44,
+    "frames": 2640,
+    "beats": [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "In this town, we get tomorrow’s paper. Today I’m on the missing page.",
+        "action": "Snap open on MISSING. Put a red scarf on a ladder behind Joe in the photo."
+      },
+      {
+        "start": 6,
+        "end": 12,
+        "text": "It even says when I disappear. Eight tomorrow morning. My best friend grabs my hand.",
+        "action": "Zoom to 8 AM. Cut to the red scarf as his friend steps in."
+      },
+      {
+        "start": 12,
+        "end": 19,
+        "text": "He teaches me a secret knock. Two taps, wait, one more. We practice all night.",
+        "action": "Match knuckles across a wall. Tap twice, pause, tap once."
+      },
+      {
+        "start": 19,
+        "end": 28,
+        "text": "Next morning at seven fifty-nine, a gust blows my paper into the bank. I grab it just as the vault slams shut.",
+        "action": "Chase the page into the vault. Plant both boots. Steel slam."
+      },
+      {
+        "start": 28,
+        "end": 35,
+        "text": "I scream. Nobody hears. Then I spot the metal wheel. Two taps. Wait. One more.",
+        "action": "Hold close on Joe’s fist. Repeat the rhythm through the wheel."
+      },
+      {
+        "start": 35,
+        "end": 44,
+        "text": "Two taps come back. My friend found me! At eight oh one, I fix the headline myself.",
+        "action": "Friend points. Clerk opens the vault. Joe crosses out MISSING and writes FOUND."
+      }
+    ]
+  },
+  "T02": {
+    "id": "T02",
+    "title": "The Ten-Step Tax",
+    "fps": 60,
+    "duration": 43,
+    "frames": 2580,
+    "beats": [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "In this town, you pay a coin every ten steps. I live at the bottom of a hill.",
+        "action": "A boot lands on ten. A coin jumps into the mayor’s till."
+      },
+      {
+        "start": 8,
+        "end": 15,
+        "text": "The mayor put meters on our boots. When it hits ten again, that’s my lunch money gone.",
+        "action": "Cut to the counter resetting, then one last coin in Joe’s hand."
+      },
+      {
+        "start": 15,
+        "end": 21,
+        "text": "I try giant steps. One. Two. My house still looks like a postage stamp.",
+        "action": "Wide downhill view. Stretch two strides. Stop on planted feet."
+      },
+      {
+        "start": 21,
+        "end": 28,
+        "text": "Then my friend drops an empty Christmas box. It slides halfway down the hill by itself.",
+        "action": "Follow the box. Joe’s eyes track it. Cardboard skids on snow."
+      },
+      {
+        "start": 28,
+        "end": 35,
+        "text": "I climb in. He shoves. The meter stays on two. The mayor takes off after me.",
+        "action": "Lock boots above the snow. Cut to the mayor’s meter racing up."
+      },
+      {
+        "start": 35,
+        "end": 43,
+        "text": "Nine. Ten. His coin flies all the way back up the hill. I spend mine on a sandwich.",
+        "action": "Coin zips uphill. Match a round coin to a sandwich and crunch."
+      }
+    ]
+  },
+  "T03": {
+    "id": "T03",
+    "title": "A Chair for One",
+    "fps": 60,
+    "duration": 43,
+    "frames": 2580,
+    "beats": [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "In this town, an empty chair rolls to whoever’s eating alone. Tonight ours ran into a door.",
+        "action": "Chair tears away from the table and bumps a kitchen door."
+      },
+      {
+        "start": 7,
+        "end": 13,
+        "text": "We’re all here. I count every kid, every parent, even the mayor. Nobody’s missing.",
+        "action": "Pan across a full table. Joe counts the diners."
+      },
+      {
+        "start": 13,
+        "end": 19,
+        "text": "I park the chair beside my friend. Squeak. Right back to the kitchen.",
+        "action": "Brake the wheels. Let the chair roll back on its own."
+      },
+      {
+        "start": 19,
+        "end": 26,
+        "text": "I’m about to tie it down when I hear a spoon scrape the bottom of a bowl.",
+        "action": "Tighten on the rope. Drop the room noise for one scrape."
+      },
+      {
+        "start": 26,
+        "end": 34,
+        "text": "Through the hatch I see our cook. She’s eating on her feet, with her bowl on a flour tin.",
+        "action": "Reveal the cook’s bowl first. Tilt to her tired face."
+      },
+      {
+        "start": 34,
+        "end": 43,
+        "text": "I pull out the chair for her and carry my soup around back. We eat together. The wheels don’t move.",
+        "action": "Seat the cook. Joe joins her on the tin. End on still wheels."
+      }
+    ]
+  },
+  "T04": {
+    "id": "T04",
+    "title": "Please Stop Liking My Scarf",
+    "fps": 60,
+    "duration": 43,
+    "frames": 2580,
+    "beats": [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "In this town, every compliment makes your scarf a foot longer. Mine just landed in my soup.",
+        "action": "A kid says “Nice scarf!” A new stripe drops into soup."
+      },
+      {
+        "start": 7,
+        "end": 14,
+        "text": "I wring it out. The cook loves the color. Now it’s wrapped around my ankles.",
+        "action": "Squeeze out orange drops. Whip down to the tangled boots."
+      },
+      {
+        "start": 14,
+        "end": 21,
+        "text": "I tie the end to a post. A whole class walks past. They love the stripes.",
+        "action": "Loop the fringe over a post. Cut to five kids applauding."
+      },
+      {
+        "start": 21,
+        "end": 27,
+        "text": "Now the mayor wants to tell everyone how nice I look. On a loudspeaker.",
+        "action": "Tilt up to the speaker. Let it squeal. Joe eyes the cold kids."
+      },
+      {
+        "start": 27,
+        "end": 36,
+        "text": "Wait. Half these kids are shivering. I pass the loose end down the line and give the mayor a thumbs up.",
+        "action": "Track the handoff. Show shivering kids taking a section each."
+      },
+      {
+        "start": 36,
+        "end": 43,
+        "text": "One big cheer later, the whole class shares my scarf. Sorry, buddy. You got the soupy end.",
+        "action": "Pull back along the stripes. Last kid sniffs the wool and grins."
+      }
+    ]
+  },
+  "T05": {
+    "id": "T05",
+    "title": "A Note from My Sister",
+    "fps": 60,
+    "duration": 49,
+    "frames": 2940,
+    "beats": [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "In this town, each stamp can carry one sound. My sister mailed me a whistle.",
+        "action": "Peel up a stamp. A single high whistle rings out."
+      },
+      {
+        "start": 6,
+        "end": 15,
+        "text": "I know that note. It’s the start of the tune we made up before she moved across the street.",
+        "action": "Match two open mouths to the same pitch. Show both windows."
+      },
+      {
+        "start": 15,
+        "end": 23,
+        "text": "Snow’s piled up to our doors. But the mail still flies. I whistle the next note into a stamp.",
+        "action": "Show a buried doorknob. Launch a folded envelope over the drift."
+      },
+      {
+        "start": 23,
+        "end": 31,
+        "text": "Back comes a third note. I send the fourth. She sends the fifth. We’re one note from the end.",
+        "action": "Alternate windows and envelopes to the rhythm of an original six-note phrase."
+      },
+      {
+        "start": 31,
+        "end": 38,
+        "text": "I tear open the drawer. No stamps. I look out. She’s got her ear pressed to the glass.",
+        "action": "Rattle an empty drawer. Cut to her hand cupping one ear."
+      },
+      {
+        "start": 38,
+        "end": 49,
+        "text": "So I open my window and whistle. She throws hers open too. This time we play the whole thing together.",
+        "action": "Open both windows in one wide shot. Leave room for the duet."
+      }
+    ]
+  },
+  "T06": {
+    "id": "T06",
+    "title": "The Window in the Snow",
+    "fps": 60,
+    "duration": 47,
+    "frames": 2820,
+    "beats": [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "In this town, windows glow when someone needs help. Why is one under my boots?",
+        "action": "A mitten taps beneath an icy square. Joe jumps back."
+      },
+      {
+        "start": 6,
+        "end": 13,
+        "text": "I scrape away the snow. There’s a face looking straight up at me. It’s our cook.",
+        "action": "Clear a hand-sized patch. Reveal the familiar apron."
+      },
+      {
+        "start": 13,
+        "end": 22,
+        "text": "I follow a row of windows to the shelter. Last night’s snow covered the steps and buried the door.",
+        "action": "Track low along lit squares. Stop at a white mound."
+      },
+      {
+        "start": 22,
+        "end": 30,
+        "text": "I dig where I think the door is. Brick. I try again. More brick. The cook bangs a baking tray.",
+        "action": "Two shovel scrapes. On the clang, cut to the tray."
+      },
+      {
+        "start": 30,
+        "end": 38,
+        "text": "I point down and slide my hands forward. She pushes the tray under her door. There! A silver corner.",
+        "action": "Mirror Joe’s gesture inside. Rack focus to the metal tip."
+      },
+      {
+        "start": 38,
+        "end": 47,
+        "text": "Ten scoops later, she’s out. She hands me a warm roll and asks if I’d mind clearing the windows too.",
+        "action": "Open the door into frame. Pan from one warm roll to a long row of panes."
+      }
+    ]
+  },
+  "T07": {
+    "id": "T07",
+    "title": "Grandma’s Last Light",
+    "fps": 60,
+    "duration": 45,
+    "frames": 2700,
+    "beats": [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "In this town, you can give away daylight. Grandma just gave away her last minute.",
+        "action": "The dial on her wrist drops to zero. A dark crossing turns gold."
+      },
+      {
+        "start": 6,
+        "end": 15,
+        "text": "Every winter afternoon she stands at the corner. One turn of her dial and a kid gets home before dark.",
+        "action": "Show a small hand taking hers. Follow two pairs of boots."
+      },
+      {
+        "start": 15,
+        "end": 21,
+        "text": "I thought the streetlights came on for her. Then one night I stayed behind.",
+        "action": "Joe waits by the gate. The last kid leaves the frame."
+      },
+      {
+        "start": 21,
+        "end": 30,
+        "text": "Her whole walk home is pitch black. I look down at my wrist. I’ve only got enough for one corner.",
+        "action": "Hold a wide shot of the dark street. Punch in on one glowing tick."
+      },
+      {
+        "start": 30,
+        "end": 38,
+        "text": "I turn my dial. At the next corner, my friend turns his. A kid from the crossing spots us.",
+        "action": "Light one patch at a time. Pan to another raised wrist."
+      },
+      {
+        "start": 38,
+        "end": 45,
+        "text": "By the time Grandma gets to her door, every kid on the block is walking her home.",
+        "action": "High angle on a glowing path. She turns and gives the crowd a little wave."
+      }
+    ]
+  },
+  "T08": {
+    "id": "T08",
+    "title": "My Boots Went First",
+    "fps": 60,
+    "duration": 47,
+    "frames": 2820,
+    "beats": [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "In this town, the snow shows your next ten steps. Mine went straight up a wall.",
+        "action": "Orange prints race up a snow-covered wall. End six feet above Joe."
+      },
+      {
+        "start": 7,
+        "end": 15,
+        "text": "I count four on the ground, six up the side of town hall. I check my boots. Still ordinary.",
+        "action": "Tilt down to bare soles. Joe looks up and swallows."
+      },
+      {
+        "start": 15,
+        "end": 23,
+        "text": "I toss a snowball at the fifth print. The wall moves. Then I hear wheels spinning behind me.",
+        "action": "Impact ripples across the surface. Cut on a wheel squeak."
+      },
+      {
+        "start": 23,
+        "end": 31,
+        "text": "A stroller’s stuck in the slush. The wind lifts a corner of the wall and I see the mayor’s nose.",
+        "action": "Reveal a painted nose on the reverse as the corner flips."
+      },
+      {
+        "start": 31,
+        "end": 39,
+        "text": "It’s his parade banner! I unhook it, lay it over the slush and help push the stroller across.",
+        "action": "Joe takes four steps. Show both hands releasing the hooks. Lay the banner flat."
+      },
+      {
+        "start": 39,
+        "end": 47,
+        "text": "My boots land right on the last six prints. The stroller leaves two new ones across the mayor’s face.",
+        "action": "Six quick footfalls. Look down on two muddy tire tracks."
+      }
+    ]
+  },
+  "T09": {
+    "id": "T09",
+    "title": "No Standing",
+    "fps": 60,
+    "duration": 42,
+    "frames": 2520,
+    "beats": [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "In this town, you have to obey every sign. The mayor just put up “No Standing.”",
+        "action": "The sign flips. A whole row of people drops onto the pavement."
+      },
+      {
+        "start": 7,
+        "end": 13,
+        "text": "I’m first in line to hear his big speech. Now I’m staring at his shoes.",
+        "action": "Drop the camera to Joe’s height. The mayor taps a polished boot."
+      },
+      {
+        "start": 13,
+        "end": 20,
+        "text": "The furniture shop opens across the street. Its sign says “Take a Seat.” So we do.",
+        "action": "Unfold the shop sign. Everyone scoots over and grabs a chair."
+      },
+      {
+        "start": 20,
+        "end": 29,
+        "text": "We roll the chairs back on our knees. Now the mayor can’t even get through his own front door.",
+        "action": "Frame the door behind a barricade of chair backs. Wooden clatter."
+      },
+      {
+        "start": 29,
+        "end": 36,
+        "text": "He grabs a hammer. One more sign should clear the doorway. This one says “Keep Moving.”",
+        "action": "Two loud hammer hits. Hold on the words for a beat."
+      },
+      {
+        "start": 36,
+        "end": 42,
+        "text": "He finally starts his speech. We’re already halfway home, and we’ve still got the chairs.",
+        "action": "Keep everyone seated. Roll the chairs downhill as the mayor’s voice fades."
+      }
+    ]
+  },
+  "T10": {
+    "id": "T10",
+    "title": "The Thirteenth Chime",
+    "fps": 60,
+    "duration": 46,
+    "frames": 2760,
+    "beats": [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "In this town, we ring one bell for each month we’ve lived through. This year I counted thirteen.",
+        "action": "Race through twelve gold dots on the dial. Add one dull thud."
+      },
+      {
+        "start": 8,
+        "end": 15,
+        "text": "The mayor starts writing a name for the extra month. I ask the clock keeper what happened.",
+        "action": "The mayor scribbles on a calendar. Joe turns toward an empty stool."
+      },
+      {
+        "start": 15,
+        "end": 22,
+        "text": "He’s gone. I replay the sound my friend recorded. Twelve clear notes. Then that strange little clunk.",
+        "action": "Phone close-up. Play two bright tones and a muffled knock."
+      },
+      {
+        "start": 22,
+        "end": 29,
+        "text": "I tap the brass rail. Clunk. Something taps back. I follow the rail down the steps.",
+        "action": "Carry a knock down the rail. Joe follows with his hand."
+      },
+      {
+        "start": 29,
+        "end": 37,
+        "text": "There’s a broom wedged across the service door. I pull it out and the clock keeper tumbles into my arms.",
+        "action": "Lift the broom out of its brackets. Catch the keeper with both arms."
+      },
+      {
+        "start": 37,
+        "end": 46,
+        "text": "He’d been knocking for an hour. We give him his own bell. The mayor looks so sad to lose “Mayoruary.”",
+        "action": "Ring the handbell once. Cut to the mayor crossing out his new month."
+      }
+    ]
+  },
+  "T11": {
+    "id": "T11",
+    "title": "I Promised to Eat My Hat",
+    "fps": 60,
+    "duration": 49,
+    "frames": 2940,
+    "beats": [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "In this town, your last promise of the year follows you until you keep it.",
+        "action": "The mayor runs past Joe. A black hat hops after him."
+      },
+      {
+        "start": 6,
+        "end": 14,
+        "text": "The mayor said he’d eat his hat if it snowed. One tiny flake just landed on his nose.",
+        "action": "Cut back to the promise. Snow lands. The hat springs off."
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "text": "He throws it in a bin. It jumps out. He locks it outside the bakery. It squeezes under the door.",
+        "action": "Lid clanks. Compress the brim through the gap. Let it pop back."
+      },
+      {
+        "start": 23,
+        "end": 30,
+        "text": "I ask him exactly what he said. “I’ll eat my hat.” Good. He didn’t say which hat.",
+        "action": "Freeze the chase for a breath. Joe grabs a ball of dough."
+      },
+      {
+        "start": 30,
+        "end": 39,
+        "text": "We shape a brim, bake it golden and put it on his head. Is that your hat now? He nods.",
+        "action": "Match three shapes across cuts. Set the bread hat on his head."
+      },
+      {
+        "start": 39,
+        "end": 49,
+        "text": "He takes a bite. His old hat drops to the floor. Then he asks if I can make him a pair of buttered shoes.",
+        "action": "Crunch and a soft felt flop. Joe holds two bread rolls by his boots."
+      }
+    ]
+  },
+  "T12": {
+    "id": "T12",
+    "title": "Save Midnight for Dad",
+    "fps": 60,
+    "duration": 46,
+    "frames": 2760,
+    "beats": [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "In this town, midnight starts when somebody pulls the cord on your street. I’m holding ours.",
+        "action": "A gold cord hangs in Joe’s hand. Next door flips to 2027."
+      },
+      {
+        "start": 7,
+        "end": 14,
+        "text": "Dad promised we’d pull it together. But he’s still out there sweeping up after the parade.",
+        "action": "Cut through the crowd to Dad sweeping a ribbon of paper stars."
+      },
+      {
+        "start": 14,
+        "end": 21,
+        "text": "One by one, every other block lights up. A man reaches over my head for the cord.",
+        "action": "Rows of lights ripple toward Joe. One block stays dark."
+      },
+      {
+        "start": 21,
+        "end": 30,
+        "text": "I put a broom in his hand. He looks at me, looks at Dad, then grabs another broom for his wife.",
+        "action": "Hold the awkward handoff. The man catches Dad’s eye."
+      },
+      {
+        "start": 30,
+        "end": 39,
+        "text": "In five minutes the whole street’s clean. Dad comes running. His hands are full, so I make a loop.",
+        "action": "Brushes sweep in rhythm. Joe ties the cord around the broom handle."
+      },
+      {
+        "start": 39,
+        "end": 46,
+        "text": "We pull together. We’re the last street to get to January. Dad says we’re right on time.",
+        "action": "Light every window on the pull. Hold on Dad and Joe as the year flips."
+      }
+    ]
+  },
+  "T13": {
+    "id": "T13",
+    "title": "A Year Without Left Turns",
+    "fps": 60,
+    "duration": 47,
+    "frames": 2820,
+    "beats": [
+      {
+        "start": 0,
+        "end": 9,
+        "text": "In this town, the first rule of the year lasts all year. No left turns. My house is on the left.",
+        "action": "Both boots jump right as Joe leans left toward his house."
+      },
+      {
+        "start": 9,
+        "end": 17,
+        "text": "I try again. My boots spin me around. I try backing up. Now I’m walking into a bush.",
+        "action": "Repeat the ankle snap. Branches bounce as Joe backs out."
+      },
+      {
+        "start": 17,
+        "end": 24,
+        "text": "A delivery cart rolls past me. I hear its bell behind the bank. Then behind town hall.",
+        "action": "Follow a red cart to the corner. Pan with the bell from building to building."
+      },
+      {
+        "start": 24,
+        "end": 31,
+        "text": "It pops out on the street facing my house. Wait. I never saw that driver turn left.",
+        "action": "Cut wide to the red cart. Replay the route from above."
+      },
+      {
+        "start": 31,
+        "end": 40,
+        "text": "I run to the corner. Right at the bank. Right at the hall. One more right and I’m home.",
+        "action": "Trace three right angles. Match Joe’s turns to three footfalls."
+      },
+      {
+        "start": 40,
+        "end": 47,
+        "text": "The driver hands me a box. It’s the new town map. Every shortcut goes around the block.",
+        "action": "Open the box. Unfold an absurdly long map onto the pavement."
+      }
+    ]
+  },
+  "T14": {
+    "id": "T14",
+    "title": "The First Trail",
+    "fps": 60,
+    "duration": 45,
+    "frames": 2700,
+    "beats": [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "In this town, your first twenty steps of the year melt ice forever. I’ve got six left.",
+        "action": "Count down to six on a boot as blue ice turns to warm brick."
+      },
+      {
+        "start": 7,
+        "end": 15,
+        "text": "I saved them for the shortcut up the sled hill. Even my best friend can’t climb that part.",
+        "action": "A sled slips past Joe. His friend slides back into view."
+      },
+      {
+        "start": 15,
+        "end": 22,
+        "text": "Across the road, Grandma tests the shelter steps with her cane. It slips on the first one.",
+        "action": "Close on the rubber tip skating sideways. Grandma grips a rail."
+      },
+      {
+        "start": 22,
+        "end": 32,
+        "text": "I count the steps. Six. I look at the hill. Then I ask my friend to pull me across the road.",
+        "action": "Point down each step. Joe sits on the box sled. Friend pulls."
+      },
+      {
+        "start": 32,
+        "end": 39,
+        "text": "I step off at the bottom. One warm brick. Two. All the way up to Grandma.",
+        "action": "Follow six deliberate foot plants. Let the ice crackle into brick."
+      },
+      {
+        "start": 39,
+        "end": 45,
+        "text": "She walks straight down, climbs into my sled and says, “You steering or am I?”",
+        "action": "She gives Joe the cane. He jumps in behind her. Cut on their laugh."
+      }
+    ]
+  },
+  "T15": {
+    "id": "T15",
+    "title": "The Mirror Was Dripping",
+    "fps": 60,
+    "duration": 44,
+    "frames": 2640,
+    "beats": [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "In this town, mirrors show you ten minutes ahead. My reflection was soaked.",
+        "action": "Dry Joe touches the glass. Water drips off the reflected sleeve."
+      },
+      {
+        "start": 6,
+        "end": 14,
+        "text": "I shut both taps. I check the ceiling. Dry. In the mirror, something gold slides off my shoulder.",
+        "action": "Twist two taps. Rack focus to a gold paper star."
+      },
+      {
+        "start": 14,
+        "end": 21,
+        "text": "I know that star. I made a hundred of them for the roof over the shelter door.",
+        "action": "Match the star to a row of them outside. Start a soft creak."
+      },
+      {
+        "start": 21,
+        "end": 30,
+        "text": "I run over. All that snow has melted into a giant puddle in the awning. The dinner line’s right under it.",
+        "action": "Bow the fabric above the line. A seam begins to split."
+      },
+      {
+        "start": 30,
+        "end": 37,
+        "text": "I wave everyone back, grab the low corner and pull. Every drop comes down my sleeve.",
+        "action": "Move the crowd clear. Joe plants both feet. Release the water on contact."
+      },
+      {
+        "start": 37,
+        "end": 44,
+        "text": "Ten minutes exactly. I peel a gold star off my shoulder. First one I’ve ever earned.",
+        "action": "Match the mirror angle. Joe sticks the star on his chest like a medal."
+      }
+    ]
+  },
+  "T16": {
+    "id": "T16",
+    "title": "The Kitchen in My Pocket",
+    "fps": 60,
+    "duration": 47,
+    "frames": 2820,
+    "beats": [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "In this town, you can fold up one room when you move. I picked our kitchen.",
+        "action": "A lit kitchen folds into a square. Joe slips it into his pocket."
+      },
+      {
+        "start": 7,
+        "end": 14,
+        "text": "My sister wanted our bedroom. She hasn’t said a word to me since the moving truck left.",
+        "action": "She hugs a pillow and turns away. Close the van doors."
+      },
+      {
+        "start": 14,
+        "end": 22,
+        "text": "At the new house, I pull out the kitchen. Its corners hit all four walls and it snaps shut.",
+        "action": "Unfold to each wall. Collapse it with a paper snap."
+      },
+      {
+        "start": 22,
+        "end": 31,
+        "text": "We try the hall. Too narrow. We try the porch. Too short. My sister points at the empty yard.",
+        "action": "Three quick cuts. She puts down her pillow and points."
+      },
+      {
+        "start": 31,
+        "end": 39,
+        "text": "We each take a corner. Out come the stove, the chairs and the table. She hears our old little bell.",
+        "action": "Pull the square open together. Ring a tiny bell below the table."
+      },
+      {
+        "start": 39,
+        "end": 47,
+        "text": "She lifts the tablecloth. Our blanket fort! She crawls in, drops her pillow and makes room for mine.",
+        "action": "Reveal the bell tied to a blanket. End inside the fort with both kids."
+      }
+    ]
+  },
+  "T17": {
+    "id": "T17",
+    "title": "Something Rang in the Vault",
+    "fps": 60,
+    "duration": 46,
+    "frames": 2760,
+    "beats": [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "In this town, stolen things ring at noon. Today the whole bank rang.",
+        "action": "Vault hardware shakes as a clock hand hits twelve. Metallic rattle."
+      },
+      {
+        "start": 6,
+        "end": 14,
+        "text": "The mayor swears every coin is his. He brings out the cash drawers. I put my ear to each one.",
+        "action": "Track three cash bundles across the counter. Cut to silence."
+      },
+      {
+        "start": 14,
+        "end": 20,
+        "text": "Nothing. Then the clerk lets go of the vault handle. There’s that ringing again.",
+        "action": "Release the handle. Bring back the same rattling sound."
+      },
+      {
+        "start": 20,
+        "end": 29,
+        "text": "I grab it. Silence. When I let go, there’s gold paint on my hand and a flash of blue underneath.",
+        "action": "Stop the rattle on contact. Reveal blue under a flake of gold."
+      },
+      {
+        "start": 29,
+        "end": 38,
+        "text": "I rub off the paint. It’s our shelter bell! The mayor needed a handle and took it right off the dinner cart.",
+        "action": "Wipe to a blue bell with a bowl symbol. Match the same symbol on a cart."
+      },
+      {
+        "start": 38,
+        "end": 46,
+        "text": "We’re back to hot lunches at noon. The mayor’s back to opening his vault with a pair of pliers.",
+        "action": "Ring for lunch. Cut to pliers slipping off a tiny spindle."
+      }
+    ]
+  },
+  "T18": {
+    "id": "T18",
+    "title": "My Shadow Took Saturday Off",
+    "fps": 60,
+    "duration": 45,
+    "frames": 2700,
+    "beats": [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "In this town, your shadow does half your chores. Mine just took Saturday off.",
+        "action": "Joe lifts a broom. His shadow lies down and makes a snow angel."
+      },
+      {
+        "start": 6,
+        "end": 14,
+        "text": "I sweep left. It rolls right. I switch on a second lamp. Now I have two lazy shadows.",
+        "action": "Sweep hard. Light a second flat shape. Both shadows yawn."
+      },
+      {
+        "start": 14,
+        "end": 21,
+        "text": "I swing the lamp around to get them on their feet. One slips behind the bins.",
+        "action": "Move the cast shadow with the light. Slide one shape behind a bin."
+      },
+      {
+        "start": 21,
+        "end": 30,
+        "text": "I pull a bin aside. Six bags of leaves. Monday, Tuesday, all the way through Saturday. My bag’s still empty.",
+        "action": "Reveal six dated bags. Cut to Joe’s flat sack. Wind whistles."
+      },
+      {
+        "start": 30,
+        "end": 38,
+        "text": "It’s been doing my half too. I switch off the extra lamp, fill my bag and lie down beside it.",
+        "action": "Fade one shadow. Compress the cleanup into three broom strokes."
+      },
+      {
+        "start": 38,
+        "end": 45,
+        "text": "My shadow gets up. Just long enough to tuck me in.",
+        "action": "Let a blanket-shaped shadow cover Joe. Hold until both sets of eyes close."
+      }
+    ]
+  },
+  "T19": {
+    "id": "T19",
+    "title": "Where Did Number Four Go?",
+    "fps": 60,
+    "duration": 41,
+    "frames": 2460,
+    "beats": [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "In this town, houses follow their welcome mats every Sunday. Mine never showed up.",
+        "action": "Three houses slide after striped mats. Joe’s mat sits alone."
+      },
+      {
+        "start": 6,
+        "end": 13,
+        "text": "I check the number. Four. Right mat, right street. I can still smell Dad’s toast.",
+        "action": "Tilt from the four on the mat to a thin curl of smoke."
+      },
+      {
+        "start": 13,
+        "end": 19,
+        "text": "Two sets of tracks lead to Number Five. I press one button. Two doorbells ring.",
+        "action": "Trace two grooves in the snow. Use two distinct bell sounds."
+      },
+      {
+        "start": 19,
+        "end": 27,
+        "text": "There’s a blue chimney sticking out of their red roof. Then Dad waves from inside their kitchen window.",
+        "action": "A blue chimney rises. Reveal a smaller blue frame inside a red one."
+      },
+      {
+        "start": 27,
+        "end": 34,
+        "text": "Our house slid right inside theirs! I hold my mat up to the glass and walk backwards.",
+        "action": "Show the mat reflected in glass. A blue doorway edges forward."
+      },
+      {
+        "start": 34,
+        "end": 41,
+        "text": "Number Four follows me home. Dad hands me my toast. It’s got two layers of butter.",
+        "action": "Slide the house onto its mark. End on Dad at the door with breakfast."
+      }
+    ]
+  },
+  "T20": {
+    "id": "T20",
+    "title": "One Pancake for the Whole Town",
+    "fps": 60,
+    "duration": 44,
+    "frames": 2640,
+    "beats": [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "In this town, breakfast falls from the sky. Today they predicted one pancake.",
+        "action": "Flip the weather board to a single pancake. A fork clinks."
+      },
+      {
+        "start": 6,
+        "end": 14,
+        "text": "One pancake for everybody? The mayor runs out with his best china and stands right in the middle of town.",
+        "action": "Push toward a tiny plate held under empty sky."
+      },
+      {
+        "start": 14,
+        "end": 20,
+        "text": "Then it gets dark. Really dark. A yellow block floats past the clock tower.",
+        "action": "Sweep a round shadow over the square. Track the yellow block."
+      },
+      {
+        "start": 20,
+        "end": 28,
+        "text": "That’s butter. It’s the size of a car! I tell everyone to push the picnic tables together.",
+        "action": "Reveal the wrapper. Move tables into a grid in two cuts."
+      },
+      {
+        "start": 28,
+        "end": 38,
+        "text": "The pancake lands from the bank steps to the mayor’s front gate. We cut him a piece exactly the size of his plate.",
+        "action": "Soft landing. Cut from a giant circle to the little matching plate."
+      },
+      {
+        "start": 38,
+        "end": 44,
+        "text": "Then the weather report comes back on. Everybody inside. We’re expecting one drop of syrup.",
+        "action": "A single amber drop fills the sky. Empty the square before it lands."
+      }
+    ]
+  },
+  "T21": {
+    "id": "T21",
+    "title": "The Last Christmas Light",
+    "fps": 60,
+    "duration": 46,
+    "frames": 2760,
+    "beats": [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "In this town, each Christmas light goes out when you thank whoever hung it. I’ve got one left.",
+        "action": "A row of bulbs clicks off. One golden bulb stays lit."
+      },
+      {
+        "start": 8,
+        "end": 14,
+        "text": "I thank Dad. Still glowing. I thank the mayor. He gives a speech. Still glowing.",
+        "action": "Two quick reactions. Cut the speech short with a loud electrical hum."
+      },
+      {
+        "start": 14,
+        "end": 21,
+        "text": "It’s the bulb over my front door. It stayed on every night I walked home late.",
+        "action": "A small pool of light catches Joe’s boots on the snowy step."
+      },
+      {
+        "start": 21,
+        "end": 30,
+        "text": "I pull out last week’s paper. Behind my photo there’s a ladder. And a red scarf hanging off the top.",
+        "action": "Push into the corner of a familiar newspaper photo. Reveal the fringe."
+      },
+      {
+        "start": 30,
+        "end": 38,
+        "text": "I find my best friend and tell him, “Thanks for making sure I could always find my way home.”",
+        "action": "Match the red scarf to his friend. Both look up. Click to darkness."
+      },
+      {
+        "start": 38,
+        "end": 46,
+        "text": "He switches on his flashlight. I switch on mine. Tonight I’m walking him home.",
+        "action": "Two beams overlap in the snow. Follow both pairs of boots out of frame."
+      }
+    ]
+  },
+  "E01": {
+    "id": "E01",
+    "title": "Sonic Gives Your Trap One Star",
+    "fps": 60,
+    "duration": 45,
+    "frames": 2700,
+    "beats": [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "You’re Dr. Eggman. Sonic just gave your death trap one star.",
+        "action": "Open on Sonic’s thumb hitting one gold star. Eggman’s grin drops in the reflection."
+      },
+      {
+        "start": 4,
+        "end": 10,
+        "text": "He’s still in the cage. You lean in. He points to the review. “Too short.”",
+        "action": "Rack focus through the bars to TOO SHORT. The seat belt clicks open."
+      },
+      {
+        "start": 10,
+        "end": 16,
+        "text": "You could leave him there. Instead, you get a pencil. “How much longer?”",
+        "action": "Plant both boots. Lower the key, flip over the blueprint and start taking notes."
+      },
+      {
+        "start": 16,
+        "end": 22,
+        "text": "He wants a second loop. You give him three, a tunnel and a gift shop.",
+        "action": "Trace three loops. Cut through a dark tunnel to a souvenir mug hitting the counter."
+      },
+      {
+        "start": 22,
+        "end": 28,
+        "text": "You strap him in yourself. This time you hear screaming. Beautiful, terrified screaming.",
+        "action": "Tug the belt twice. Let the scream rise as the car drops out of sight."
+      },
+      {
+        "start": 28,
+        "end": 34,
+        "text": "Then the car rolls in. He’s waving both arms. “Can my friends come?”",
+        "action": "Car brakes. Reveal a delighted Sonic, then a line of raised hands behind him."
+      },
+      {
+        "start": 34,
+        "end": 40,
+        "text": "By sunset, you’ve sold two hundred tickets. Finally, another review. Five stars!",
+        "action": "Stamp tickets to the beat. A receipt slides out. Fill all five stars in sequence."
+      },
+      {
+        "start": 40,
+        "end": 45,
+        "text": "For the ride. The little box marked “staff”? Still one.",
+        "action": "Tilt down to STAFF. Match his jab at the single star to the opening frame."
+      }
+    ]
+  },
+  "E02": {
+    "id": "E02",
+    "title": "Metal Sonic Refuses to Win",
+    "fps": 60,
+    "duration": 45,
+    "frames": 2700,
+    "beats": [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "You’re Dr. Eggman. Metal Sonic brakes an inch from victory.",
+        "action": "Open on hot skid marks ending a fingertip from the tape. Hold the gap."
+      },
+      {
+        "start": 4,
+        "end": 10,
+        "text": "Sonic’s miles behind. You push the throttle. Metal pushes it right back.",
+        "action": "Cut from a tiny blue speck on the monitor to the lever shoving Eggman’s hand off."
+      },
+      {
+        "start": 10,
+        "end": 16,
+        "text": "You check his engine. Perfect. His battery? Full. Then he points to your orders.",
+        "action": "Cut from twin green gauges to Metal pointing at the orders on his pit board."
+      },
+      {
+        "start": 16,
+        "end": 22,
+        "text": "“Beat Sonic. Return to storage.” You’d already hung up his dust cover.",
+        "action": "Underline STORAGE. Match Metal’s silhouette to the empty hanging cover."
+      },
+      {
+        "start": 22,
+        "end": 28,
+        "text": "Now you hear sneakers. Any second, your greatest invention is about to throw the race.",
+        "action": "Close the gap behind him. Keep the tape taut. Let sneaker strikes get louder."
+      },
+      {
+        "start": 28,
+        "end": 34,
+        "text": "You grab a marker. Cross out “storage.” Write, “Prepare for tomorrow’s race.”",
+        "action": "Scratch out the last line on the pit board. Metal turns his head to read it."
+      },
+      {
+        "start": 34,
+        "end": 40,
+        "text": "One step. He wins. You hold up a finger. “Best of three?”",
+        "action": "His toe tears the tape just ahead of Sonic. Cut the crowd for the offer."
+      },
+      {
+        "start": 40,
+        "end": 45,
+        "text": "Metal takes the marker. He draws an infinity sign.",
+        "action": "Follow the two loops in ink. Metal and Sonic toe the line again."
+      }
+    ]
+  },
+  "E03": {
+    "id": "E03",
+    "title": "Knuckles Helps You Steal the Emerald",
+    "fps": 60,
+    "duration": 45,
+    "frames": 2700,
+    "beats": [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "You’re Dr. Eggman. Knuckles just helped you steal the Master Emerald.",
+        "action": "Open on two spiked gloves tightening a strap around the giant green gem."
+      },
+      {
+        "start": 4,
+        "end": 10,
+        "text": "He even packs a lunch. “You’ll want this when you get to the ocean.”",
+        "action": "Knuckles wedges a lunch bag beside the gem. Eggman checks it for a trick."
+      },
+      {
+        "start": 10,
+        "end": 16,
+        "text": "You lift off. Angel Island starts sinking. That much you’d planned for.",
+        "action": "Lift the gem clear of its pedestal. A cloud rises past the sinking cliff."
+      },
+      {
+        "start": 16,
+        "end": 22,
+        "text": "What you hadn’t planned for was where you parked your entire fleet.",
+        "action": "Pan straight down. Rows of Egg Mobiles float under the island’s growing shadow."
+      },
+      {
+        "start": 22,
+        "end": 28,
+        "text": "You call for an evacuation. Every pilot is at your surprise victory parade.",
+        "action": "Ring three empty cockpits. Cut to Badniks blowing party horns beneath a banner."
+      },
+      {
+        "start": 28,
+        "end": 34,
+        "text": "You turn around so fast the sandwich hits you in the face.",
+        "action": "Bank hard. The bag stays wedged as a sandwich shoots out of its open top."
+      },
+      {
+        "start": 34,
+        "end": 40,
+        "text": "You slam the Emerald back. The island stops inches above your best ship.",
+        "action": "Seat the green gem. Show daylight returning between the hull and the rocks."
+      },
+      {
+        "start": 40,
+        "end": 45,
+        "text": "Knuckles hands you a parking ticket. “You’re still in my spot.”",
+        "action": "Ticket flaps against the windshield. Reveal a tiny reserved sign far below."
+      }
+    ]
+  },
+  "E04": {
+    "id": "E04",
+    "title": "Shadow Stops New Year’s Eve",
+    "fps": 60,
+    "duration": 45,
+    "frames": 2700,
+    "beats": [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "You’re Dr. Eggman. It’s been midnight for eleven minutes.",
+        "action": "Open on a frozen firework. Beside it, a timer in Eggman’s hand hits eleven minutes."
+      },
+      {
+        "start": 4,
+        "end": 10,
+        "text": "You asked Shadow to freeze time for one perfect picture. Big mistake.",
+        "action": "Flash back to the shutter timer. Shadow lifts an Emerald. Even the confetti stops."
+      },
+      {
+        "start": 10,
+        "end": 16,
+        "text": "He kept you moving to work the camera. Now he’s inspecting every face.",
+        "action": "Track Shadow from the lens to the lineup. Only his feet and Eggman’s hands move."
+      },
+      {
+        "start": 16,
+        "end": 22,
+        "text": "Sonic’s blinking. Tails has cake on his nose. You fix both with sunglasses.",
+        "action": "Slide shades over Sonic’s closed eyes. Use the second pair to hide the icing."
+      },
+      {
+        "start": 22,
+        "end": 28,
+        "text": "You try again. Shadow shakes his head. “There’s still somebody missing.”",
+        "action": "Tap the shutter. Shadow points past the lens. The clock stays pinned at twelve."
+      },
+      {
+        "start": 28,
+        "end": 34,
+        "text": "You count twice. Then he takes the camera out of your hands.",
+        "action": "Count the heads with a gloved finger. Pass the camera across the frame."
+      },
+      {
+        "start": 34,
+        "end": 40,
+        "text": "He sets the timer and makes room for you. Nobody’s ever done that.",
+        "action": "Place the camera on the rail. Shadow steps aside. Eggman smooths his jacket."
+      },
+      {
+        "start": 40,
+        "end": 45,
+        "text": "Time starts. Flash. It’s perfect. Except now you’re blinking.",
+        "action": "Release the confetti. Hold the photo. Close on shut eyes behind tilted glasses."
+      }
+    ]
+  },
+  "E05": {
+    "id": "E05",
+    "title": "Your Robots Quit on January 1st",
+    "fps": 60,
+    "duration": 45,
+    "frames": 2700,
+    "beats": [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "You’re Dr. Eggman. Your entire army just handed in its notice.",
+        "action": "Open on a resignation letter. A taller stack drops and flattens Eggman’s breakfast."
+      },
+      {
+        "start": 4,
+        "end": 10,
+        "text": "Their New Year’s resolution? Find a job where Sonic won’t punch them.",
+        "action": "A dented Crabmeat points at its shell. The factory queue empties onto the street."
+      },
+      {
+        "start": 10,
+        "end": 16,
+        "text": "You laugh. Who’s going to hire a crab with two enormous claws?",
+        "action": "Eggman imitates the pincers. A shopkeeper measures the opening between them."
+      },
+      {
+        "start": 16,
+        "end": 22,
+        "text": "By lunch he’s cutting ribbons at grand openings. He’s booked through June.",
+        "action": "Snip a red ribbon. Repeat twice in two new storefronts. Flip through a full diary."
+      },
+      {
+        "start": 22,
+        "end": 28,
+        "text": "The flying ones deliver pizza. Even your wrecking ball got a job in demolition.",
+        "action": "Pass a box from air to street. Swing the ball clean through a condemned shed."
+      },
+      {
+        "start": 28,
+        "end": 34,
+        "text": "Meanwhile, you’re trying to open a jar. It’s been forty minutes.",
+        "action": "Return to the cold breakfast. Twist, brace, then sink slowly out of frame."
+      },
+      {
+        "start": 34,
+        "end": 40,
+        "text": "You call the crab. “How much for one more opening?”",
+        "action": "Cut from the phone to a steel claw turning the lid. Let the seal pop."
+      },
+      {
+        "start": 40,
+        "end": 45,
+        "text": "He charges double. Apparently, it’s a holiday.",
+        "action": "Tap the holiday rate on the bill. The same claw collects two stacks of rings."
+      }
+    ]
+  },
+  "E06": {
+    "id": "E06",
+    "title": "Tails Found a Loose Screw",
+    "fps": 60,
+    "duration": 45,
+    "frames": 2700,
+    "beats": [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "You’re Dr. Eggman. Tails just picked up a screw under your mech.",
+        "action": "Open low. A shiny screw rolls from beneath the machine into Tails’ glove."
+      },
+      {
+        "start": 4,
+        "end": 10,
+        "text": "He holds it up. “You sure you want to take off?”",
+        "action": "Let the engines flare, then cough out. Eggman glances from the screw to the wing."
+      },
+      {
+        "start": 10,
+        "end": 16,
+        "text": "Of course you’re sure. You built every inch of this magnificent machine.",
+        "action": "Pat the red hull with pride. Linger on a hairline seam by the engine."
+      },
+      {
+        "start": 16,
+        "end": 22,
+        "text": "Still, you check the wing. Then the engine. Then the other wing.",
+        "action": "Ratchet left, down and right. Tails quietly pulls up a folding chair."
+      },
+      {
+        "start": 22,
+        "end": 28,
+        "text": "Three hours later, the entire mech is arranged alphabetically on the runway.",
+        "action": "Cut to neat rows of parts. Track from AXLE to WING. One cup holds every screw."
+      },
+      {
+        "start": 28,
+        "end": 34,
+        "text": "You count every screw on the plans. Twice. You’ve got one extra.",
+        "action": "Pair the screws with circles on the blueprint. Leave one gleaming in the cup."
+      },
+      {
+        "start": 34,
+        "end": 40,
+        "text": "Tails points behind you. “Doctor, did you check your chair?”",
+        "action": "Follow his finger to Eggman’s rolling workshop chair. One caster wobbles."
+      },
+      {
+        "start": 40,
+        "end": 45,
+        "text": "You sit down. Four wheels go east. You go west.",
+        "action": "Send the wheels right and Eggman left. Roll the spare screw back into frame."
+      }
+    ]
+  },
+  "E07": {
+    "id": "E07",
+    "title": "Sage Won’t Delete Your Worst Defeat",
+    "fps": 60,
+    "duration": 45,
+    "frames": 2700,
+    "beats": [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "You’re Dr. Eggman. Sage refuses to erase your most embarrassing defeat.",
+        "action": "Open on DELETE beneath a soaked Eggman. Sage slides a window over the button."
+      },
+      {
+        "start": 4,
+        "end": 10,
+        "text": "You try again. She makes a backup. Then a backup of the backup.",
+        "action": "Duplicate the file twice beneath his tapping finger. Let the last copy squeak."
+      },
+      {
+        "start": 10,
+        "end": 16,
+        "text": "It’s the day Sonic wrecked your flagship. You escaped in an inflatable duck.",
+        "action": "Open the file. A bright yellow duck drifts out of the smoke with Eggman aboard."
+      },
+      {
+        "start": 16,
+        "end": 22,
+        "text": "“That duck was regulation size.” Sage rewinds six seconds.",
+        "action": "Hold Eggman’s offended stare. Pull the duck backward past the smoking rail."
+      },
+      {
+        "start": 22,
+        "end": 28,
+        "text": "There’s one waterproof case. You’ve got your blueprints in one hand. Her drive in the other.",
+        "action": "Frame both hands above the open case. Match the drive’s red light to Sage’s eyes."
+      },
+      {
+        "start": 28,
+        "end": 34,
+        "text": "You drop twenty years of work into the sea. You save her.",
+        "action": "Let the drawings fan out over the water. Click the lid shut around the drive."
+      },
+      {
+        "start": 34,
+        "end": 40,
+        "text": "She’s watched that part four hundred times. You take your hand off Delete.",
+        "action": "Show the replay count. Release the mouse. Let the projector hum through a pause."
+      },
+      {
+        "start": 40,
+        "end": 45,
+        "text": "You make a new folder. “Wins.” And put the duck in it.",
+        "action": "Drag the clip into WINS. Leave the duck thumbnail in view for one soft squeak."
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "T09",
+  "title": "No Standing",
+  "fps": 60,
+  "duration": 42,
+  "frames": 2520,
+  "beats": [
+    {
+      "start": 0,
+      "end": 7,
+      "text": "In this town, you have to obey every sign. The mayor just put up “No Standing.”",
+      "action": "The sign flips. A whole row of people drops onto the pavement."
+    },
+    {
+      "start": 7,
+      "end": 13,
+      "text": "I’m first in line to hear his big speech. Now I’m staring at his shoes.",
+      "action": "Drop the camera to Joe’s height. The mayor taps a polished boot."
+    },
+    {
+      "start": 13,
+      "end": 20,
+      "text": "The furniture shop opens across the street. Its sign says “Take a Seat.” So we do.",
+      "action": "Unfold the shop sign. Everyone scoots over and grabs a chair."
+    },
+    {
+      "start": 20,
+      "end": 29,
+      "text": "We roll the chairs back on our knees. Now the mayor can’t even get through his own front door.",
+      "action": "Frame the door behind a barricade of chair backs. Wooden clatter."
+    },
+    {
+      "start": 29,
+      "end": 36,
+      "text": "He grabs a hammer. One more sign should clear the doorway. This one says “Keep Moving.”",
+      "action": "Two loud hammer hits. Hold on the words for a beat."
+    },
+    {
+      "start": 36,
+      "end": 42,
+      "text": "He finally starts his speech. We’re already halfway home, and we’ve still got the chairs.",
+      "action": "Keep everyone seated. Roll the chairs downhill as the mayor’s voice fades."
+    }
+  ]
+}

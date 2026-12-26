@@ -1,0 +1,38 @@
+{
+  "friend": {
+    "outfitTexture": "./models/cast-winter-r6/friend.png",
+    "accessory": "./models/cast-winter-r6/friend.glb"
+  },
+  "joe": {
+    "outfitTexture": "./models/cast-winter-r6/joe.png",
+    "accessory": "./models/cast-winter-r6/joe.glb"
+  },
+  "mayor": {
+    "outfitTexture": "./models/cast-winter-r6/mayor.png",
+    "accessory": "./models/cast-winter-r6/mayor.glb"
+  },
+  "rich": {
+    "outfitTexture": "./models/cast-winter-r6/rich.png",
+    "accessory": "./models/cast-winter-r6/rich.glb"
+  },
+  "woman-2": {
+    "outfitTexture": "./models/cast-winter-r6/woman-2.png",
+    "accessory": "./models/cast-winter-r6/woman-2.glb"
+  },
+  "extra2": {
+    "outfitTexture": "./models/cast-winter-r6/extra2.png",
+    "accessory": "./models/cast-winter-r6/extra2.glb"
+  },
+  "joe_worry": {
+    "outfitTexture": "./models/cast-winter-r6/joe.png",
+    "accessory": "./models/cast-winter-r6/joe.glb"
+  },
+  "joe_shock": {
+    "outfitTexture": "./models/cast-winter-r6/joe.png",
+    "accessory": "./models/cast-winter-r6/joe.glb"
+  },
+  "mayor_shock": {
+    "outfitTexture": "./models/cast-winter-r6/mayor.png",
+    "accessory": "./models/cast-winter-r6/mayor.glb"
+  }
+}

@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.08,0:00:01.28,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:01.28,0:00:02.26,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}{\c&H004BD9FF&}MIDNIGHT{\c&H00FFFFFF&} STARTS
+Dialogue: 0,0:00:02.26,0:00:03.13,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}WHEN SOMEBODY
+Dialogue: 0,0:00:03.13,0:00:03.60,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}PULLS THE CORD
+Dialogue: 0,0:00:03.60,0:00:04.86,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}ON YOUR {\c&H004BD9FF&}STREET{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:05.31,0:00:07.06,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}I’M HOLDING OURS.
+Dialogue: 0,0:00:07.06,0:00:08.18,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}DAD{\c&H00FFFFFF&} PROMISED WE’D
+Dialogue: 0,0:00:08.18,0:00:09.35,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}PULL IT TOGETHER.
+Dialogue: 0,0:00:09.71,0:00:10.76,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}BUT HE’S STILL OUT
+Dialogue: 0,0:00:10.76,0:00:12.06,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THERE SWEEPING UP
+Dialogue: 0,0:00:12.06,0:00:13.71,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}AFTER THE PARADE.
+Dialogue: 0,0:00:14.38,0:00:15.68,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}ONE{\c&H00FFFFFF&} BY {\c&H004BD9FF&}ONE{\c&H00FFFFFF&},
+Dialogue: 0,0:00:15.68,0:00:16.43,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}EVERY OTHER
+Dialogue: 0,0:00:16.43,0:00:17.61,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}BLOCK LIGHTS UP.
+Dialogue: 0,0:00:18.31,0:00:19.01,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}A MAN REACHES
+Dialogue: 0,0:00:19.01,0:00:19.68,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}OVER MY HEAD
+Dialogue: 0,0:00:19.68,0:00:20.83,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}FOR THE CORD.
+Dialogue: 0,0:00:21.23,0:00:22.23,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I PUT A BROOM
+Dialogue: 0,0:00:22.23,0:00:23.06,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IN HIS HAND.
+Dialogue: 0,0:00:23.81,0:00:25.31,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HE LOOKS AT ME,
+Dialogue: 0,0:00:25.31,0:00:26.53,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}LOOKS AT {\c&H004BD9FF&}DAD{\c&H00FFFFFF&},
+Dialogue: 0,0:00:26.90,0:00:27.23,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THEN GRABS
+Dialogue: 0,0:00:27.23,0:00:27.98,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ANOTHER BROOM
+Dialogue: 0,0:00:27.98,0:00:29.31,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}FOR HIS WIFE.
+Dialogue: 0,0:00:30.00,0:00:30.86,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IN FIVE MINUTES
+Dialogue: 0,0:00:30.86,0:00:31.60,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE WHOLE
+Dialogue: 0,0:00:31.60,0:00:32.46,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}STREET{\c&H00FFFFFF&}’S CLEAN.
+Dialogue: 0,0:00:33.83,0:00:34.96,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}DAD{\c&H00FFFFFF&} COMES RUNNING.
+Dialogue: 0,0:00:35.33,0:00:36.01,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HIS HANDS ARE
+Dialogue: 0,0:00:36.01,0:00:37.23,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}FULL, SO I
+Dialogue: 0,0:00:37.23,0:00:38.23,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}MAKE A LOOP.
+Dialogue: 0,0:00:39.05,0:00:40.35,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}WE PULL TOGETHER.
+Dialogue: 0,0:00:40.35,0:00:41.25,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}WE’RE THE {\c&H004BD9FF&}LAST{\c&H00FFFFFF&}
+Dialogue: 0,0:00:41.25,0:00:41.91,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}{\c&H004BD9FF&}STREET{\c&H00FFFFFF&} TO GET
+Dialogue: 0,0:00:41.91,0:00:42.56,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}TO JANUARY.
+Dialogue: 0,0:00:43.13,0:00:44.23,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}{\c&H004BD9FF&}DAD{\c&H00FFFFFF&} SAYS WE’RE
+Dialogue: 0,0:00:44.23,0:00:45.31,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}{\c&H004BD9FF&}RIGHT{\c&H00FFFFFF&} ON {\c&H004BD9FF&}TIME{\c&H00FFFFFF&}.

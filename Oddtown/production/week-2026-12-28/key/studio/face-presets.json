@@ -1,0 +1,147 @@
+{
+  "slots": {
+    "eye.L": {
+      "rect": [
+        957,
+        27,
+        35,
+        37
+      ],
+      "kind": "eye",
+      "side": 1
+    },
+    "eye.R": {
+      "rect": [
+        926,
+        27,
+        35,
+        37
+      ],
+      "kind": "eye",
+      "side": -1
+    },
+    "mouth": {
+      "rect": [
+        931,
+        56,
+        56,
+        41
+      ],
+      "kind": "mouth"
+    }
+  },
+  "presets": {
+    "happy": {
+      "eyeMode": "dot",
+      "browMode": "none",
+      "mouthMode": "smile",
+      "mouthWidth": 34,
+      "mouthCurve": 12,
+      "mouthY": 65
+    },
+    "neutral": {
+      "eyeMode": "normal",
+      "browMode": "flat",
+      "browAngle": 0,
+      "browHeight": 10,
+      "mouthMode": "line",
+      "mouthWidth": 22
+    },
+    "worry": {
+      "eyeMode": "normal",
+      "browMode": "angled",
+      "browAngle": -0.34,
+      "browHeight": 12,
+      "mouthMode": "frown",
+      "mouthWidth": 27,
+      "mouthCurve": 8
+    },
+    "shock": {
+      "eyeMode": "wide",
+      "browMode": "arch",
+      "browHeight": 14,
+      "mouthMode": "round",
+      "mouthWidth": 20,
+      "mouthHeight": 24,
+      "tongue": true
+    },
+    "stern": {
+      "eyeMode": "dot",
+      "browMode": "angled",
+      "browAngle": 0.37,
+      "browHeight": 10,
+      "mouthMode": "line",
+      "mouthWidth": 22,
+      "mouthTilt": 0
+    },
+    "smug": {
+      "eyeMode": "squint",
+      "browMode": "angled",
+      "browAngle": -0.12,
+      "browHeight": 10,
+      "mouthMode": "smile",
+      "mouthWidth": 30,
+      "mouthCurve": 8,
+      "mouthTilt": 3
+    },
+    "laugh": {
+      "eyeMode": "squint",
+      "browMode": "arch",
+      "browHeight": 12,
+      "mouthMode": "open",
+      "mouthWidth": 35,
+      "mouthHeight": 17,
+      "teeth": true,
+      "tongue": true
+    },
+    "sad": {
+      "eyeMode": "normal",
+      "browMode": "angled",
+      "browAngle": -0.27,
+      "browHeight": 12,
+      "mouthMode": "frown",
+      "mouthWidth": 28,
+      "mouthCurve": 11
+    },
+    "sleepy": {
+      "eyeMode": "squint",
+      "browMode": "none",
+      "mouthMode": "line",
+      "mouthWidth": 18
+    }
+  },
+  "speechShapes": {
+    "rest": {
+      "mode": "line",
+      "w": 16,
+      "h": 2
+    },
+    "closed": {
+      "mode": "line",
+      "w": 18,
+      "h": 2
+    },
+    "wide": {
+      "mode": "open",
+      "w": 34,
+      "h": 10,
+      "teeth": true
+    },
+    "open": {
+      "mode": "open",
+      "w": 26,
+      "h": 20,
+      "tongue": true
+    },
+    "round": {
+      "mode": "round",
+      "w": 15,
+      "h": 20
+    },
+    "smile": {
+      "mode": "smile",
+      "w": 30,
+      "h": 6
+    }
+  }
+}

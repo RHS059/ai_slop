@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "assetType": "Authentic R6 original source mesh + original procedural runtime face",
+  "sourceGeometry": "Aeresei_R6.blend original Head_MBlocky/Torso_MBlocky and 4 exact limb meshes",
+  "faceModule": "./face-material.js",
+  "controls": [
+    "torso",
+    "head",
+    "upper_arm.L",
+    "upper_arm.R",
+    "thigh.L",
+    "thigh.R",
+    "key_socket.R"
+  ],
+  "faceSlots": [
+    "eye.L",
+    "eye.R",
+    "mouth"
+  ],
+  "actors": [
+    {
+      "id": "joe",
+      "file": "models/cast-shoulder-r6/joe_shoe-white-neck-r5-shoulder-r6.glb",
+      "face": {
+        "preset": "happy",
+        "skin": "#FFFFFF",
+        "faceCenterX": 960,
+        "eyeMode": "normal",
+        "eyeSpacing": 29,
+        "eyeWidth": 10,
+        "eyeHeight": 16,
+        "eyeY": 51,
+        "browMode": "arch",
+        "browHeight": 14,
+        "browLength": 16,
+        "browWidth": 3.5,
+        "mouthMode": "smile",
+        "mouthWidth": 39,
+        "mouthCurve": 18,
+        "mouthY": 80
+      },
+      "accessory": "joe-contour-r3",
+      "accessoryFile": "models/accessories/hair-joe-contour-r3.glb",
+      "accessoryAttachment": "head",
+      "accessoryLocalOffset": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "friend",
+      "file": "models/cast-shoulder-r6/friend-white-neck-r5-shoulder-r6.glb",
+      "face": {
+        "preset": "happy",
+        "skin": "#FFFFFF",
+        "faceCenterX": 960,
+        "eyeMode": "normal",
+        "eyeSpacing": 25,
+        "eyeWidth": 9,
+        "eyeHeight": 15,
+        "eyeY": 49,
+        "browMode": "arch",
+        "browHeight": 14,
+        "browLength": 13,
+        "browWidth": 3.5,
+        "mouthMode": "smile",
+        "mouthWidth": 38,
+        "mouthCurve": 17,
+        "mouthY": 79
+      },
+      "accessory": "friend-contour-r3",
+      "accessoryFile": "models/accessories/hair-friend-contour-r3.glb",
+      "accessoryAttachment": "head",
+      "accessoryLocalOffset": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "rich",
+      "file": "models/cast-shoulder-r6/rich-white-neck-r5-shoulder-r6.glb",
+      "face": {
+        "preset": "smug",
+        "skin": "#FFFFFF",
+        "faceCenterX": 960,
+        "eyeMode": "squint",
+        "eyeSpacing": 28,
+        "eyeWidth": 11,
+        "eyeHeight": 11,
+        "eyeY": 51,
+        "browMode": "angry",
+        "browHeight": 13,
+        "browLength": 17,
+        "browWidth": 4,
+        "mouthMode": "smile",
+        "mouthWidth": 35,
+        "mouthCurve": 8,
+        "mouthY": 80
+      },
+      "accessory": "rich-contour-r3",
+      "accessoryFile": "models/accessories/hair-rich-contour-r3.glb",
+      "accessoryAttachment": "head",
+      "accessoryLocalOffset": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "mayor",
+      "file": "models/cast-shoulder-r6/mayor-white-neck-r5-shoulder-r6.glb",
+      "face": {
+        "preset": "stern",
+        "skin": "#FFFFFF",
+        "faceCenterX": 960,
+        "eyeMode": "normal",
+        "eyeSpacing": 25,
+        "eyeWidth": 10,
+        "eyeHeight": 14,
+        "eyeY": 48,
+        "browMode": "angry",
+        "browHeight": 12,
+        "browLength": 16,
+        "browWidth": 4,
+        "mouthMode": "frown",
+        "mouthWidth": 31,
+        "mouthCurve": 5,
+        "mouthY": 78
+      },
+      "accessory": "mayor-contour-r3",
+      "accessoryFile": "models/accessories/hair-mayor-contour-r3.glb",
+      "accessoryAttachment": "head",
+      "accessoryLocalOffset": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "clerk",
+      "file": "models/cast-shoulder-r6/clerk-white-neck-r5-shoulder-r6.glb",
+      "face": {
+        "preset": "happy",
+        "skin": "#FFFFFF",
+        "faceCenterX": 960,
+        "eyeMode": "normal",
+        "eyeSpacing": 24,
+        "eyeWidth": 9,
+        "eyeHeight": 18,
+        "eyeY": 49,
+        "browMode": "arch",
+        "browHeight": 14,
+        "browLength": 14,
+        "browWidth": 3.5,
+        "mouthMode": "smile",
+        "mouthWidth": 31,
+        "mouthCurve": 7,
+        "mouthY": 80
+      },
+      "accessory": "clerk-contour-r3",
+      "accessoryFile": "models/accessories/hair-clerk-contour-r3.glb",
+      "accessoryAttachment": "head",
+      "accessoryLocalOffset": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "extra2",
+      "file": "models/cast-shoulder-r6/extra2-shoulder-r6.glb",
+      "face": {
+        "preset": "happy",
+        "skin": "#AA7447"
+      },
+      "accessory": "extra2-contour-r3",
+      "accessoryFile": "models/accessories/hair-extra2-contour-r3.glb",
+      "accessoryAttachment": "head",
+      "accessoryLocalOffset": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "woman-2",
+      "file": "models/cast-shoulder-r6/woman-2-shoulder-r6.glb",
+      "face": {
+        "preset": "happy",
+        "skin": "#8E5739",
+        "faceCenterX": 960,
+        "eyeMode": "normal",
+        "eyeSpacing": 28,
+        "eyeWidth": 10,
+        "eyeHeight": 17,
+        "eyeY": 50,
+        "browMode": "arch",
+        "browHeight": 12,
+        "browLength": 16,
+        "browWidth": 3,
+        "mouthMode": "smile",
+        "mouthWidth": 33,
+        "mouthCurve": 8,
+        "mouthY": 78,
+        "lashes": true,
+        "eyeHighlight": true
+      },
+      "accessory": "woman-2-coils-r4",
+      "accessoryFile": "models/accessories/hair-woman-2-coils-r4.glb",
+      "accessoryAttachment": "head",
+      "accessoryLocalOffset": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

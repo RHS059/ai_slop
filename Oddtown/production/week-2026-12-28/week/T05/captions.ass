@@ -1,0 +1,49 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.33,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:01.33,0:00:02.21,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}EACH {\c&H004BD9FF&}STAMP{\c&H00FFFFFF&} CAN
+Dialogue: 0,0:00:02.21,0:00:03.55,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}CARRY {\c&H004BD9FF&}ONE{\c&H00FFFFFF&} SOUND.
+Dialogue: 0,0:00:03.86,0:00:04.43,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}MY SISTER MAILED
+Dialogue: 0,0:00:04.43,0:00:05.80,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}ME A WHISTLE.
+Dialogue: 0,0:00:08.83,0:00:10.51,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I KNOW THAT NOTE.
+Dialogue: 0,0:00:10.51,0:00:11.41,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IT’S THE START
+Dialogue: 0,0:00:11.41,0:00:12.41,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}OF THE TUNE WE
+Dialogue: 0,0:00:12.41,0:00:12.93,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}MADE UP BEFORE
+Dialogue: 0,0:00:12.93,0:00:13.56,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SHE MOVED ACROSS
+Dialogue: 0,0:00:13.56,0:00:14.71,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE {\c&H004BD9FF&}STREET{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:15.06,0:00:16.16,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}SNOW{\c&H00FFFFFF&}’S PILED UP
+Dialogue: 0,0:00:16.16,0:00:17.33,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}TO OUR DOORS.
+Dialogue: 0,0:00:17.33,0:00:18.51,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}BUT THE MAIL
+Dialogue: 0,0:00:18.51,0:00:19.38,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}STILL FLIES.
+Dialogue: 0,0:00:19.38,0:00:19.90,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I WHISTLE
+Dialogue: 0,0:00:20.31,0:00:21.31,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE NEXT NOTE
+Dialogue: 0,0:00:21.31,0:00:22.71,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}INTO A {\c&H004BD9FF&}STAMP{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:23.20,0:00:24.06,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}BACK COMES
+Dialogue: 0,0:00:24.06,0:00:25.11,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}A THIRD NOTE.
+Dialogue: 0,0:00:25.38,0:00:26.33,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I SEND THE FOURTH.
+Dialogue: 0,0:00:26.33,0:00:28.58,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SHE SENDS THE FIFTH.
+Dialogue: 0,0:00:29.16,0:00:29.48,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}WE’RE {\c&H004BD9FF&}ONE{\c&H00FFFFFF&} NOTE
+Dialogue: 0,0:00:29.48,0:00:30.76,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}FROM THE END.
+Dialogue: 0,0:00:31.26,0:00:31.91,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I TEAR OPEN
+Dialogue: 0,0:00:31.91,0:00:32.70,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE DRAWER.
+Dialogue: 0,0:00:32.96,0:00:33.86,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}NO STAMPS.
+Dialogue: 0,0:00:33.86,0:00:35.38,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I LOOK OUT.
+Dialogue: 0,0:00:35.38,0:00:36.18,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SHE’S GOT HER
+Dialogue: 0,0:00:36.18,0:00:36.85,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}EAR PRESSED
+Dialogue: 0,0:00:36.85,0:00:37.83,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}TO THE GLASS.
+Dialogue: 0,0:00:38.15,0:00:40.01,Town,,0,0,0,,{\an5\pos(511,1544)\fs67}SO I OPEN MY {\c&H004BD9FF&}WINDOW{\c&H00FFFFFF&}
+Dialogue: 0,0:00:40.01,0:00:41.11,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}AND WHISTLE.
+Dialogue: 0,0:00:41.71,0:00:42.01,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}SHE THROWS
+Dialogue: 0,0:00:42.01,0:00:43.46,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}HERS OPEN TOO.
+Dialogue: 0,0:00:43.93,0:00:44.81,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THIS {\c&H004BD9FF&}TIME{\c&H00FFFFFF&} WE
+Dialogue: 0,0:00:44.81,0:00:46.06,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}PLAY THE WHOLE
+Dialogue: 0,0:00:46.06,0:00:47.50,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THING TOGETHER.

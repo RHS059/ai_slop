@@ -1,0 +1,49 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.08,0:00:01.28,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:01.28,0:00:02.33,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}YOU CAN FOLD
+Dialogue: 0,0:00:02.33,0:00:03.01,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}UP {\c&H004BD9FF&}ONE{\c&H00FFFFFF&} ROOM
+Dialogue: 0,0:00:03.01,0:00:04.35,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}WHEN YOU MOVE.
+Dialogue: 0,0:00:05.00,0:00:05.36,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}I PICKED
+Dialogue: 0,0:00:05.36,0:00:07.01,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}OUR KITCHEN.
+Dialogue: 0,0:00:07.01,0:00:08.01,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}MY SISTER WANTED
+Dialogue: 0,0:00:08.01,0:00:09.03,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}OUR BEDROOM.
+Dialogue: 0,0:00:09.03,0:00:10.38,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SHE HASN’T SAID
+Dialogue: 0,0:00:10.38,0:00:11.43,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}A WORD TO ME
+Dialogue: 0,0:00:11.43,0:00:12.33,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SINCE THE MOVING
+Dialogue: 0,0:00:12.33,0:00:13.61,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}TRUCK {\c&H004BD9FF&}LEFT{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:14.01,0:00:14.78,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}AT THE {\c&H004BD9FF&}NEW{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.78,0:00:16.26,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HOUSE, I PULL
+Dialogue: 0,0:00:16.26,0:00:18.38,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}OUT THE KITCHEN.
+Dialogue: 0,0:00:18.38,0:00:19.13,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ITS CORNERS HIT
+Dialogue: 0,0:00:19.13,0:00:20.28,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ALL {\c&H004BD9FF&}FOUR{\c&H00FFFFFF&} WALLS
+Dialogue: 0,0:00:20.28,0:00:21.78,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}AND IT SNAPS SHUT.
+Dialogue: 0,0:00:22.38,0:00:23.61,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}WE TRY THE HALL.
+Dialogue: 0,0:00:23.95,0:00:24.93,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}TOO NARROW.
+Dialogue: 0,0:00:25.50,0:00:26.46,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}WE TRY THE PORCH.
+Dialogue: 0,0:00:26.46,0:00:27.81,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}TOO SHORT.
+Dialogue: 0,0:00:28.48,0:00:29.15,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}MY SISTER POINTS
+Dialogue: 0,0:00:29.15,0:00:30.56,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}AT THE EMPTY YARD.
+Dialogue: 0,0:00:31.08,0:00:31.95,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}WE EACH TAKE
+Dialogue: 0,0:00:31.95,0:00:33.33,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}A CORNER.
+Dialogue: 0,0:00:33.33,0:00:34.71,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}OUT COME THE STOVE,
+Dialogue: 0,0:00:34.71,0:00:35.41,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE CHAIRS
+Dialogue: 0,0:00:35.41,0:00:36.13,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}AND THE TABLE.
+Dialogue: 0,0:00:36.61,0:00:37.45,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SHE HEARS OUR
+Dialogue: 0,0:00:37.45,0:00:38.66,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}OLD LITTLE {\c&H004BD9FF&}BELL{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:39.11,0:00:39.58,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}SHE LIFTS
+Dialogue: 0,0:00:39.58,0:00:40.91,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THE TABLECLOTH.
+Dialogue: 0,0:00:40.91,0:00:42.20,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}OUR BLANKET FORT!
+Dialogue: 0,0:00:42.50,0:00:43.75,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}SHE CRAWLS
+Dialogue: 0,0:00:43.75,0:00:44.26,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}IN, DROPS HER
+Dialogue: 0,0:00:44.26,0:00:45.23,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}PILLOW AND MAKES
+Dialogue: 0,0:00:45.23,0:00:46.36,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}ROOM FOR MINE.

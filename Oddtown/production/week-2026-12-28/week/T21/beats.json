@@ -1,0 +1,45 @@
+{
+  "id": "T21",
+  "title": "The Last Christmas Light",
+  "fps": 60,
+  "duration": 46,
+  "frames": 2760,
+  "beats": [
+    {
+      "start": 0,
+      "end": 8,
+      "text": "In this town, each Christmas light goes out when you thank whoever hung it. I’ve got one left.",
+      "action": "A row of bulbs clicks off. One golden bulb stays lit."
+    },
+    {
+      "start": 8,
+      "end": 14,
+      "text": "I thank Dad. Still glowing. I thank the mayor. He gives a speech. Still glowing.",
+      "action": "Two quick reactions. Cut the speech short with a loud electrical hum."
+    },
+    {
+      "start": 14,
+      "end": 21,
+      "text": "It’s the bulb over my front door. It stayed on every night I walked home late.",
+      "action": "A small pool of light catches Joe’s boots on the snowy step."
+    },
+    {
+      "start": 21,
+      "end": 30,
+      "text": "I pull out last week’s paper. Behind my photo there’s a ladder. And a red scarf hanging off the top.",
+      "action": "Push into the corner of a familiar newspaper photo. Reveal the fringe."
+    },
+    {
+      "start": 30,
+      "end": 38,
+      "text": "I find my best friend and tell him, “Thanks for making sure I could always find my way home.”",
+      "action": "Match the red scarf to his friend. Both look up. Click to darkness."
+    },
+    {
+      "start": 38,
+      "end": 46,
+      "text": "He switches on his flashlight. I switch on mine. Tonight I’m walking him home.",
+      "action": "Two beams overlap in the snow. Follow both pairs of boots out of frame."
+    }
+  ]
+}

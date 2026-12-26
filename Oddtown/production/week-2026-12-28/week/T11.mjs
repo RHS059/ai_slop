@@ -1,0 +1,31 @@
+import {cut,cam,cur,door,prop,hand,socket,init,done,character,joe,friend,mayor,asset,refer,ref,at,curve,fade,mix,V,Q,E,rig,pi,half,hold,down,low,raise,point,nod,gaze,recoil,react} from './core.mjs';
+import {zero,bx,bl,cy,disc,ring,panel,sign,image,ink,loadImage,gold,red,navy,blue,cyan,cream,ice,wood,brown,white,green,orange,black,gray} from './shapes.mjs';
+import {H,B,S,T,M,A,F,J,Y,W,R,K,c,C,p,a,j,f,m,g,r,o,h,z,l,D,N,q,Z,off,up,right,left,look,lift,label,fly,pop,swap,grip,av,pair,group,reveal,art,tiny,sweeps,balance,mid,finish} from './kit.mjs';
+import {canteen,cook,dinner} from './kit.mjs';
+import {borrow,snow} from './kit.mjs';
+import {tools,grandma} from './kit.mjs';
+init(11);
+
+canteen();borrow('door',3);borrow('bread',6);
+for(let [k,co] of [['felt',black],['loaf','#cb762a']])a(k,[cy(0,0,0,.468,.066,co),cy(0,.177,0,.313,.361,co,z,.326),cy(0,.135,0,.341,.081,k==='felt'?red:cream),bx(0,.136,.324,.092,.075,.026,gold)]);
+a('flake',[...[0,1,2].map(i=>bx(0,0,0,.147,.024,.021,white,[0,0,i*pi/3]))]);
+a('bin',[cy(0,.487,0,.447,.984,green,z,.341),cy(0,.979,0,.457,.061,navy),ring(0,.977,0,.467,.035,green,up)]);
+a('dough',[bl(0,0,0,.545,.331,.545,cream)]);
+a('butter',[bx(0,0,0,.196,.081,.161,'#f7cc42')]);
+const hat=(who,name='felt')=>socket(who,name,'head',[0,.407,0],.93);
+const chase=(t,d,az)=>{c(t,T,mid(.021,1.124,d,az,.286,.469));m(.123,-.678,.147,{face:'gasp',walk:[1.982,0,1],R:sweeps(4),L:sweeps(4,1,.742,-.427)});p('felt',[-.438,.354,-.9],.93,z,Array.from({length:13},(_,i)=>[i/12,[-.422,.213+(i%2)*.841,-.889+i*.137],[0,i*.202,i%2?.174:-.27]]))};
+chase(.58,6.371,.401);c(1,T,mid(.142,1.327,5.761));pair(Y,'gasp','deny',{R:o},{L:left,R:r(),z:-.53,walk:[.841]});fly('felt',[.844,.163,-.713],[.634,.068,.518],1,1.624,2.55);
+c(1.418,T,C(0,1.474,4.169));hat(m(0,0,.03,{face:'smug',R:o,L:left,H:N}));
+c(2,T,C(0,1.789,2.497,.053));hat(m(0,0,.012,{face:q('smug','gasp',.518),T:z,H:z}));fly('flake',[.226,2.54,.253],[.02,1.619,.308],1,.075,2*pi,0,.512);
+
+c(2.415,T,mid());p('bin',[.761,0,.214]);m(-.664,0,.467,{L:r(.22,-1.98),R:left,H:g(),face:'deny'});p('felt',[.021,1.826,.682],.864,z,[[.341,[.765,1.014,.229]],[.465,[.761,.583,.251]],[.708,[.76,1.86,.235]],[1,[-.041,1.25,.867]]]);
+chase(2.733,6.422,-.457);
+c(3,H,C(.119,.784,3.323,.391,.204));p('door',[0,.127,-.194]);p('felt',[0,.266,-.824],.833,z,[[.38,[0,.05,.104],z,.244],[.689,[.032,.054,.619],z,.373],[1,[.079,.337,.883],z,.93]]);
+c(3.421,A,mid(0,1.381,6.134));pair(Y,'focus','worry',{L:o},{H:N,R:right});p('felt',[.14,0,.718],.881);
+reveal(3.686,A,J,'dough','focus','grin');c(4,A,C(0,1.116,3.952,.056,.312));p('table',[0,0,.653]);p('dough',[0,1.068,.712],1.041);j(0,0,0,{H:look,R:sweeps(2,-1,1.065,.132),L:l,face:'focus'});
+c(4.372,A,C(.116,1.173,2.939,0,.434,.438));p('table',[0,0,.589]);swap('dough','loaf',[0,.953,.576],1.059,.36);
+c(4.622,A,mid());pair(Y,'happy','smug',{L:r(.34,-2.133)},{H:N});fly('loaf',[-.137,1.618,.729],[.791,2.031,.092],.92,.446,0,.031,.532);
+c(5,A,C(.057,1.512,4.256));hat(m(0,0,0,{H:N,face:q('focus','grin')}),'loaf');
+c(5.39,A,C(-.08,1.37,3.683));grip(m(.187,0,0,{R:sweeps(2,-1,1.719,.36,-.488),H:look,face:'laugh'}),'loaf',.546);
+c(5.588,A,C(0,.519,2.63,.157,.311));fly('felt',[0,1.015,.046],[0,.059,.071],.89,.174,2,.026,.632);
+c(6,A,mid());pair(Y,'worry','grin',{H:look},{L:r(),R:right});for(let i of [-1,1]){p('bread',[.75+i*.189,.17,.347],1.328);p('butter',[.744+i*.189,.29,.352],.651)}done();

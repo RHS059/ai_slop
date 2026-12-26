@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.08,0:00:01.51,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:01.51,0:00:02.25,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}STOLEN THINGS
+Dialogue: 0,0:00:02.25,0:00:03.73,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}{\c&H004BD9FF&}RING{\c&H00FFFFFF&} AT NOON.
+Dialogue: 0,0:00:03.73,0:00:04.76,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}TODAY THE WHOLE
+Dialogue: 0,0:00:04.76,0:00:05.65,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}{\c&H004BD9FF&}BANK{\c&H00FFFFFF&} RANG.
+Dialogue: 0,0:00:06.26,0:00:07.03,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE {\c&H004BD9FF&}MAYOR{\c&H00FFFFFF&} SWEARS
+Dialogue: 0,0:00:07.03,0:00:08.78,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}EVERY {\c&H004BD9FF&}COIN{\c&H00FFFFFF&} IS HIS.
+Dialogue: 0,0:00:08.78,0:00:09.73,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HE BRINGS OUT
+Dialogue: 0,0:00:09.73,0:00:11.03,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE CASH DRAWERS.
+Dialogue: 0,0:00:11.03,0:00:12.41,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I PUT MY EAR
+Dialogue: 0,0:00:12.41,0:00:13.73,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}TO EACH {\c&H004BD9FF&}ONE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:14.03,0:00:14.66,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}NOTHING.
+Dialogue: 0,0:00:15.08,0:00:16.01,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THEN THE CLERK
+Dialogue: 0,0:00:16.01,0:00:16.83,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}LETS GO OF THE
+Dialogue: 0,0:00:16.83,0:00:18.21,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}VAULT{\c&H00FFFFFF&} HANDLE.
+Dialogue: 0,0:00:18.21,0:00:18.76,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THERE’S THAT
+Dialogue: 0,0:00:18.76,0:00:19.73,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}RINGING AGAIN.
+Dialogue: 0,0:00:20.08,0:00:20.95,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I GRAB IT.
+Dialogue: 0,0:00:21.28,0:00:22.38,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SILENCE.
+Dialogue: 0,0:00:22.86,0:00:24.21,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}WHEN I LET GO,
+Dialogue: 0,0:00:24.21,0:00:24.96,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THERE’S {\c&H004BD9FF&}GOLD{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.96,0:00:26.21,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}PAINT ON MY HAND
+Dialogue: 0,0:00:26.21,0:00:27.13,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}AND A FLASH
+Dialogue: 0,0:00:27.13,0:00:28.58,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}OF {\c&H004BD9FF&}BLUE{\c&H00FFFFFF&} UNDERNEATH.
+Dialogue: 0,0:00:29.08,0:00:31.01,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I RUB OFF THE PAINT.
+Dialogue: 0,0:00:31.01,0:00:31.36,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IT’S OUR
+Dialogue: 0,0:00:31.36,0:00:32.98,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SHELTER {\c&H004BD9FF&}BELL{\c&H00FFFFFF&}!
+Dialogue: 0,0:00:32.98,0:00:33.76,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE {\c&H004BD9FF&}MAYOR{\c&H00FFFFFF&} NEEDED
+Dialogue: 0,0:00:33.76,0:00:35.16,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}A HANDLE AND TOOK
+Dialogue: 0,0:00:35.16,0:00:36.13,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IT {\c&H004BD9FF&}RIGHT{\c&H00FFFFFF&} OFF
+Dialogue: 0,0:00:36.13,0:00:37.70,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE DINNER CART.
+Dialogue: 0,0:00:39.28,0:00:40.43,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}WE’RE BACK TO HOT
+Dialogue: 0,0:00:40.43,0:00:41.36,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}LUNCHES AT NOON.
+Dialogue: 0,0:00:41.36,0:00:42.18,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THE {\c&H004BD9FF&}MAYOR{\c&H00FFFFFF&}’S
+Dialogue: 0,0:00:42.18,0:00:42.78,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}BACK TO OPENING
+Dialogue: 0,0:00:42.78,0:00:43.93,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}HIS {\c&H004BD9FF&}VAULT{\c&H00FFFFFF&} WITH
+Dialogue: 0,0:00:43.93,0:00:45.33,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}A PAIR OF PLIERS.

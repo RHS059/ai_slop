@@ -1,0 +1,30 @@
+import {cut,cam,cur,door,prop,hand,socket,init,done,character,joe,friend,mayor,asset,refer,ref,at,curve,fade,mix,V,Q,E,rig,pi,half,hold,down,low,raise,point,nod,gaze,recoil,react} from './core.mjs';
+import {zero,bx,bl,cy,disc,ring,panel,sign,image,ink,loadImage,gold,red,navy,blue,cyan,cream,ice,wood,brown,white,green,orange,black,gray} from './shapes.mjs';
+import {H,B,S,T,M,A,F,J,Y,W,R,K,c,C,p,a,j,f,m,g,r,o,h,z,l,D,N,q,Z,off,up,right,left,look,lift,label,fly,pop,swap,grip,av,pair,group,reveal,art,tiny,sweeps,balance,mid,finish} from './kit.mjs';
+import {canteen,cook,dinner} from './kit.mjs';
+import {borrow,snow} from './kit.mjs';
+import {tools,grandma} from './kit.mjs';
+import {stars,sweeping} from './kit.mjs';
+init(14);
+
+grandma();borrow('sled',2,'box');borrow('lane',2);borrow('badge',2,'n2');label('six','6',.314,.252,navy,cream);
+a('cane',[cy(0,-.391,0,.028,.962,brown),cy(0,-.891,0,.036,.059,black),ring(0,.088,0,.079,.031,wood)]);
+for(let warm of [false,true])a(warm?'brick':'tile',[bx(0,0,0,1.229,.117,.443,warm?orange:'#65c8ea'),...[-1,0,1].map(i=>bx(.406*i,.061,0,.384,.024,.402,warm?'#db5924':'#adf1ff'))]);
+const pos=i=>[0,.075+.106*i,1.652-i*.428],step=(n=0)=>{for(let i=0;i<6;i++)p(i<n?'brick':'tile',pos(i))};
+c(.427,S,C(-.07,.409,1.772,.147,.303,.134));swap('tile','brick',[0,.056,.173],1,.522);socket(j(0,-.285,0,{walk:[.461,.063,.687],y:.121}),'six','thigh.R',[.176,-.491,.168]);
+reveal(1,S,J,null,'grin','focus',{H:look,L:r(.447,-.561)});
+c(1.387,T,mid(.026,1.213,5.886,.401,.247));p('lane',[0,0,.927]);p('sled',[-.155,.499,-.217],.73,[.13,0,0],[[.975,[.071,.131,2.529]]]);f(.341,-.563,0,{y:.462,ride:[[0,0,0,0],[.213,0,0,0],[1,0,-.242,1.971]],H:look,T:recoil,face:q(),L:left,R:right});
+c(2,T,mid());pair(F,'gasp','worry',{L:o},{R:right,H:look});
+const granny=()=>grip(av(W,.053,.041,'worry',{z:-.74,y:.627,scale:.867,R:[-.66,0,.128],H:look}),'cane',.849,[0,-.053,.041],[.657,0,.128]);
+c(2.482,S,mid(0,1.13,6.157,.233,.372,.462));step();granny();
+c(3,S,C(-.293,.986,2.481,.234,.246,-.175));step();granny();
+
+c(3.297,S,C(0,.608,4.724,0,.779,.72));step();granny();
+c(3.602,S,mid());pair(F,'worry','focus',{L:o},{H:N});
+c(4,T,mid(0,1.12,6.799,.706,.348));p('sled',[-.996,0,0],.861,[0,half,0],[[1,[.448,0,.046]]]);j(-1.156,0,half,{...balance,y:.11,ride:[[0,0,0,0],[1,1.444,0,.046]]});f(.173,0,half,{walk:[1.445,0,1],R:[.623,0,0],H:g(-1)});
+const climb=(t,k)=>{c(t,S,C(.149,k?1.13:.699,k?6.107:3.659,k?.581:.313,k?.443:.347,k?.547:1.011));for(let i=0;i<6;i++)swap('tile','brick',pos(i),1,.073+.149*i);
+j(.033,1.741,pi,{walk:[2.232,.047,.877,5],y:.161,face:'grin',R:right,L:left,H:look,contact:(a,k,u)=>{k.position[1]+=Math.max(0,1.647-k.position[2])*.247}})};
+climb(4.414,false);climb(5,true);
+c(5.433,S,mid(0,1.247,6.339,-.34,.364,.617));step(6);av(W,0,0,'grin',{z:-.546,walk:[2.11,.055,.957,5],R:right,L:left,y:.683,scale:.871,H:look,contact:(a,k)=>{k.position[1]-=Math.max(0,k.position[2]+.486)*.248}});
+c(5.68,S,mid());grip(j(-.748,0,.521,{R:h,H:g(),face:'shock'}),'cane',.881);av(W,.731,-.593,'grin',{R:o,L:left});
+c(6,T,mid(.272,1.031,5.865,.653,.232,.746));p('lane',[0,0,.938]);p('sled',[0,.376,.564],1.119,[.116,0,0],[[1,[0,.167,2.429]]]);for(let [who,zz] of [[W,.816],[J,-.17]])av(who,0,.04,'laugh',{...balance,z:zz,scale:.793,y:.489,ride:[[0,0,0,0],[1,0,-.223,1.865]],face:'laugh'});done();

@@ -1,0 +1,47 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.08,0:00:01.28,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:01.28,0:00:02.18,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}YOU CAN GIVE
+Dialogue: 0,0:00:02.18,0:00:02.98,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}AWAY DAYLIGHT.
+Dialogue: 0,0:00:03.30,0:00:04.18,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}GRANDMA JUST
+Dialogue: 0,0:00:04.18,0:00:04.81,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}GAVE AWAY HER
+Dialogue: 0,0:00:04.81,0:00:06.00,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}{\c&H004BD9FF&}LAST{\c&H00FFFFFF&} MINUTE.
+Dialogue: 0,0:00:06.00,0:00:06.70,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}EVERY WINTER
+Dialogue: 0,0:00:06.70,0:00:08.05,Town,,0,0,0,,{\an5\pos(511,1448)\fs62}AFTERNOON SHE STANDS
+Dialogue: 0,0:00:08.05,0:00:09.40,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}AT THE CORNER.
+Dialogue: 0,0:00:10.13,0:00:11.00,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}ONE{\c&H00FFFFFF&} TURN OF HER
+Dialogue: 0,0:00:11.00,0:00:12.45,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}DIAL AND A KID
+Dialogue: 0,0:00:12.45,0:00:13.11,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}GETS {\c&H004BD9FF&}HOME{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.11,0:00:14.63,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}BEFORE {\c&H004BD9FF&}DARK{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:15.01,0:00:15.56,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I THOUGHT
+Dialogue: 0,0:00:15.56,0:00:16.43,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE STREETLIGHTS
+Dialogue: 0,0:00:16.43,0:00:17.75,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}CAME ON FOR HER.
+Dialogue: 0,0:00:18.53,0:00:19.61,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THEN {\c&H004BD9FF&}ONE{\c&H00FFFFFF&} {\c&H004BD9FF&}NIGHT{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.61,0:00:20.85,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I STAYED BEHIND.
+Dialogue: 0,0:00:21.81,0:00:22.71,Town,,0,0,0,,{\an5\pos(511,1448)\fs64}HER WHOLE WALK {\c&H004BD9FF&}HOME{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.71,0:00:24.16,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IS PITCH {\c&H004BD9FF&}BLACK{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:24.16,0:00:26.13,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I LOOK DOWN
+Dialogue: 0,0:00:26.13,0:00:27.03,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}AT MY WRIST.
+Dialogue: 0,0:00:27.03,0:00:28.66,Town,,0,0,0,,{\an5\pos(511,1448)\fs67}I’VE ONLY GOT ENOUGH
+Dialogue: 0,0:00:28.66,0:00:29.75,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}FOR {\c&H004BD9FF&}ONE{\c&H00FFFFFF&} CORNER.
+Dialogue: 0,0:00:30.08,0:00:31.41,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I TURN MY DIAL.
+Dialogue: 0,0:00:31.96,0:00:32.51,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}AT THE NEXT
+Dialogue: 0,0:00:32.51,0:00:34.08,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}CORNER, MY FRIEND
+Dialogue: 0,0:00:34.08,0:00:35.10,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}TURNS HIS.
+Dialogue: 0,0:00:35.63,0:00:36.11,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}A KID FROM
+Dialogue: 0,0:00:36.11,0:00:37.00,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE CROSSING
+Dialogue: 0,0:00:37.00,0:00:37.80,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SPOTS US.
+Dialogue: 0,0:00:38.11,0:00:38.75,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}BY THE {\c&H004BD9FF&}TIME{\c&H00FFFFFF&}
+Dialogue: 0,0:00:38.75,0:00:39.46,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}GRANDMA GETS
+Dialogue: 0,0:00:39.46,0:00:41.05,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}TO HER {\c&H004BD9FF&}DOOR{\c&H00FFFFFF&}, EVERY
+Dialogue: 0,0:00:41.05,0:00:42.18,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}KID ON THE BLOCK
+Dialogue: 0,0:00:42.18,0:00:44.38,Town,,0,0,0,,{\an5\pos(511,1544)\fs67}IS WALKING HER {\c&H004BD9FF&}HOME{\c&H00FFFFFF&}.

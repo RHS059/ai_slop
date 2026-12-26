@@ -1,0 +1,45 @@
+{
+  "id": "T17",
+  "title": "Something Rang in the Vault",
+  "fps": 60,
+  "duration": 46,
+  "frames": 2760,
+  "beats": [
+    {
+      "start": 0,
+      "end": 6,
+      "text": "In this town, stolen things ring at noon. Today the whole bank rang.",
+      "action": "Vault hardware shakes as a clock hand hits twelve. Metallic rattle."
+    },
+    {
+      "start": 6,
+      "end": 14,
+      "text": "The mayor swears every coin is his. He brings out the cash drawers. I put my ear to each one.",
+      "action": "Track three cash bundles across the counter. Cut to silence."
+    },
+    {
+      "start": 14,
+      "end": 20,
+      "text": "Nothing. Then the clerk lets go of the vault handle. There’s that ringing again.",
+      "action": "Release the handle. Bring back the same rattling sound."
+    },
+    {
+      "start": 20,
+      "end": 29,
+      "text": "I grab it. Silence. When I let go, there’s gold paint on my hand and a flash of blue underneath.",
+      "action": "Stop the rattle on contact. Reveal blue under a flake of gold."
+    },
+    {
+      "start": 29,
+      "end": 38,
+      "text": "I rub off the paint. It’s our shelter bell! The mayor needed a handle and took it right off the dinner cart.",
+      "action": "Wipe to a blue bell with a bowl symbol. Match the same symbol on a cart."
+    },
+    {
+      "start": 38,
+      "end": 46,
+      "text": "We’re back to hot lunches at noon. The mayor’s back to opening his vault with a pair of pliers.",
+      "action": "Ring for lunch. Cut to pliers slipping off a tiny spindle."
+    }
+  ]
+}

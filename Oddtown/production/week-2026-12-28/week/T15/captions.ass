@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.08,0:00:01.23,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:01.23,0:00:02.43,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}MIRRORS SHOW YOU
+Dialogue: 0,0:00:02.43,0:00:03.78,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}{\c&H004BD9FF&}TEN{\c&H00FFFFFF&} MINUTES AHEAD.
+Dialogue: 0,0:00:04.10,0:00:04.75,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}MY REFLECTION
+Dialogue: 0,0:00:04.75,0:00:06.01,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}WAS SOAKED.
+Dialogue: 0,0:00:06.01,0:00:07.70,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I SHUT BOTH {\c&H004BD9FF&}TAPS{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:07.70,0:00:09.11,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I CHECK THE CEILING.
+Dialogue: 0,0:00:09.11,0:00:10.11,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}DRY.
+Dialogue: 0,0:00:10.11,0:00:11.26,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IN THE {\c&H004BD9FF&}MIRROR{\c&H00FFFFFF&},
+Dialogue: 0,0:00:11.26,0:00:12.26,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SOMETHING {\c&H004BD9FF&}GOLD{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.26,0:00:12.93,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SLIDES OFF
+Dialogue: 0,0:00:12.93,0:00:13.76,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}MY SHOULDER.
+Dialogue: 0,0:00:14.18,0:00:15.40,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I KNOW THAT {\c&H004BD9FF&}STAR{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:15.76,0:00:16.55,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I MADE A HUNDRED
+Dialogue: 0,0:00:16.55,0:00:16.91,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}OF THEM
+Dialogue: 0,0:00:16.91,0:00:18.11,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}FOR THE ROOF OVER
+Dialogue: 0,0:00:18.11,0:00:19.36,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE SHELTER {\c&H004BD9FF&}DOOR{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:21.06,0:00:21.96,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I RUN OVER.
+Dialogue: 0,0:00:23.33,0:00:23.90,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ALL THAT {\c&H004BD9FF&}SNOW{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.90,0:00:25.15,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HAS MELTED INTO
+Dialogue: 0,0:00:25.15,0:00:25.73,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}A GIANT PUDDLE
+Dialogue: 0,0:00:25.73,0:00:26.96,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IN THE AWNING.
+Dialogue: 0,0:00:26.96,0:00:28.53,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE DINNER LINE’S
+Dialogue: 0,0:00:28.53,0:00:29.73,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}RIGHT{\c&H00FFFFFF&} UNDER IT.
+Dialogue: 0,0:00:30.06,0:00:31.00,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I WAVE EVERYONE
+Dialogue: 0,0:00:31.00,0:00:32.58,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}BACK, GRAB THE LOW
+Dialogue: 0,0:00:32.58,0:00:33.90,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}CORNER AND PULL.
+Dialogue: 0,0:00:34.23,0:00:35.61,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}EVERY DROP COMES
+Dialogue: 0,0:00:35.61,0:00:36.88,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}DOWN MY SLEEVE.
+Dialogue: 0,0:00:37.65,0:00:38.98,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}{\c&H004BD9FF&}TEN{\c&H00FFFFFF&} MINUTES EXACTLY.
+Dialogue: 0,0:00:39.46,0:00:40.31,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}I PEEL A {\c&H004BD9FF&}GOLD{\c&H00FFFFFF&} {\c&H004BD9FF&}STAR{\c&H00FFFFFF&}
+Dialogue: 0,0:00:40.31,0:00:41.51,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}OFF MY SHOULDER.
+Dialogue: 0,0:00:42.06,0:00:42.36,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}FIRST {\c&H004BD9FF&}ONE{\c&H00FFFFFF&} I’VE
+Dialogue: 0,0:00:42.36,0:00:43.35,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}EVER EARNED.

@@ -1,0 +1,32 @@
+import {cut,cam,cur,door,prop,hand,socket,init,done,character,joe,friend,mayor,asset,refer,ref,at,curve,fade,mix,V,Q,E,rig,pi,half,hold,down,low,raise,point,nod,gaze,recoil,react} from './core.mjs';
+import {zero,bx,bl,cy,disc,ring,panel,sign,image,ink,loadImage,gold,red,navy,blue,cyan,cream,ice,wood,brown,white,green,orange,black,gray} from './shapes.mjs';
+import {H,B,S,T,M,A,F,J,Y,W,R,K,c,C,p,a,j,f,m,g,r,o,h,z,l,D,N,q,Z,off,up,right,left,look,lift,label,fly,pop,swap,grip,av,pair,group,reveal,art,tiny,sweeps,balance,mid,finish} from './kit.mjs';
+import {canteen,cook,dinner} from './kit.mjs';
+init(4);
+
+canteen();
+const knit='#073860',slab=(x,y,z,w,h,d,co=knit)=>bx(x,y,z,w,h,d,co);
+a('tail',[slab(0,-.293,0,.179,.594,.061),...[.49,.418].map(y=>slab(0,-y,0,.182,.031,.063,gold))]);
+a('wrap',[ring(0,0,0,.32,.092,knit,up),ring(0,.054,0,.32,.044,gold,up)]);
+a('strand',[slab(0,0,0,1.273,.165,.077),...[-.48,.499].map(x=>slab(x,0,0,.034,.169,.08,gold))]);
+a('post',[cy(0,.837,0,.092,1.7,navy),bl(0,1.77,0,.29,.29,.29,gold)]);
+a('horn',[cy(0,0,0,.29,.611,red,up,.103),disc(0,0,.306,.267,.024,cream),disc(0,0,.327,.135,.031,black)]);
+const tail=(b,t=.4)=>socket(b,'tail','torso',[.132,.172,.258],.105,z,[[t-.084,undefined,undefined,.105],[t+.111,undefined,[0,0,.12],.984],[t+.23,undefined,z,.933]]);
+c(.404,S,C(0,1.324,3.51,0,.294));tail(j(0,0,0,{face:q('happy','shock'),H:look,T:z}));p('table',[0,0,.751]);p('soup',[.148,.973,.364]);
+c(.73,S,mid());pair(F,'happy','grin',{H:look},{R:o});c(1,S,C(.131,1.134,1.528,0,.441,.231));tail(j(0,0,0,{H:look,T:z}));p('table',[0,0,.749]);p('soup',[.148,.971,.372]);
+c(1.47,A,mid());tail(j(-.714,.204,.45,{R:sweeps(),H:look,face:'worry'}));cook(.754,.14,-.48,{H:g(-1),R:o,face:'grin'});
+c(2,T,C(0,.57,2.23,.16,.17));j(0,0,0,{H:look,T:recoil});for(let i=0;i<4;i++)pop('wrap',[0,.215+.14*i,0],1,.126+.158*i);
+
+c(2.54,T,mid());p('post',[.63,0,.27]);j(-.62,.1,1,{face:'worry',R:sweeps(2),L:h,H:look});p('strand',[.07,1.29,.318]);pop('wrap',[.62,1.21,.28],.53,.36);
+c(3,T,mid(0,1.22,7.74));group([F,R,K,W],.05,-.121,true,.681);p('post',[.21,0,.621]);for(let i=0;i<5;i++)pop('wrap',[.217,.61+.145*i,.623],.74,.144*i);
+c(3.44,M,mid(.1,1.31,4.11,.19));grip(m(.2,0,0,{face:q('smug','cackle'),H:g(-1),L:r(.46,-2.12),R:[-1.94,0,.24]}),'horn',.76,[0,-.145,.094],[1.97,-.25,-.18]);
+c(3.7,M,C(-.11,1.43,2.22,-.07));grip(m(.14,0,0,{face:'cackle',R:[-1.94,0,.31],H:N}),'horn',.78,[0,-.13,.084],[1.98,0,0]);
+reveal(4,T,J,null,'gasp','grin',{H:g(),L:r(.63,-2.22)});
+c(4.35,T,mid());group([F,R,K],0,0,false,.883);
+c(4.72,T,mid(0,1.16,6.465));pair(F,'happy','worry',{L:h},{R:h});p('strand',[-.49,1.23,.654],1,z,[[.76,[0,1.2,.71]]]);
+c(5,M,mid());pair(Y,'grin','laugh',{L:r(.31,-2.22),H:N},{R:r(.42,-1.99),L:left,H:N});
+c(5.53,T,mid(0,1.2,7.86));group([R,F,K,W],0,0,true,.77);
+for(let i=0;i<4;i++)pop('strand',[-1.706+i*1.146,1.067,.421],.927,.02+i*.132);
+c(5.76,T,C(.16,1.16,4.43));pair(K,'grin','worry',{L:r(),H:g()},{H:look},.684);p('strand',[.12,1.29,.388],1.37);
+a('stain',[bl(0,.021,.012,.187,.124,.031,orange),bl(.03,-.06,.012,.072,.081,.024,orange)]);
+c(6,T,C(-.17,1.348,3.39,0,.111));av(K,.13,.031,q('worry','laugh',.69),{R:h,H:look});p('tail',[-.365,1.459,.76]);p('stain',[-.362,1.17,.79]);done();

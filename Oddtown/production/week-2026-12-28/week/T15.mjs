@@ -1,0 +1,33 @@
+import {cut,cam,cur,door,prop,hand,socket,init,done,character,joe,friend,mayor,asset,refer,ref,at,curve,fade,mix,V,Q,E,rig,pi,half,hold,down,low,raise,point,nod,gaze,recoil,react} from './core.mjs';
+import {zero,bx,bl,cy,disc,ring,panel,sign,image,ink,loadImage,gold,red,navy,blue,cyan,cream,ice,wood,brown,white,green,orange,black,gray} from './shapes.mjs';
+import {H,B,S,T,M,A,F,J,Y,W,R,K,c,C,p,a,j,f,m,g,r,o,h,z,l,D,N,q,Z,off,up,right,left,look,lift,label,fly,pop,swap,grip,av,pair,group,reveal,art,tiny,sweeps,balance,mid,finish} from './kit.mjs';
+import {canteen,cook,dinner} from './kit.mjs';
+import {borrow,snow} from './kit.mjs';
+import {tools,grandma} from './kit.mjs';
+import {stars,sweeping} from './kit.mjs';
+init(15);
+
+stars();canteen();
+a('mirror',[bx(0,.932,-.231,1.728,2.222,.156,gray),bx(0,1.066,-.118,1.457,1.849,.139,'#9ce9f9'),...[-1,1].map(s=>bx(.773*s,1.134,.343,.09,2.044,.125,cream)),bx(0,2.127,.339,1.651,.133,.159,cream),bx(0,.677,.339,1.649,.122,.151,cream)]);
+a('tap',[cy(0,.153,0,.051,.293,gray),bx(0,.306,.054,.293,.055,.068,blue),bx(0,.161,.147,.071,.057,.286,gray)]);
+a('water',[bl(0,0,0,.062,.117,.059,'#2ad9ff'),bl(-.009,.027,.027,.017,.033,.017,white)]);
+a('pool',[bl(0,0,0,2.115,.227,1.128,cyan)]);
+a('awning',[bx(0,0,0,2.694,.069,1.406,red),...[-2,-1,0,1,2].map(i=>bx(i*.576,.006,0,.239,.078,1.423,cream)),...[-1,1].map(s=>bx(1.296*s,-.139,0,.075,.291,.066,gold))]);
+const drip=(x,y,z,n=7,height=1.17)=>{for(let i=0;i<n;i++){let start=i*.562/n,X=x+.214*Math.sin(i*8.59);p('water',[X,y,z],tiny,[0,0,.123],[[start,undefined,undefined,tiny],[start+.04,undefined,undefined,1.11],[start+.387,[X,y-height,z+.12],undefined,.77],[start+.4,undefined,undefined,tiny]])}};
+const wet=(t,star=false,d=4.343)=>{c(t,A,C(.01,1.412,d,.035,.079));p('mirror',[0,0,-.444],1.04);j(0,0,0,{R:h,L:l,H:look,face:'gasp'});drip(-.468,1.157,.726);if(star)fly('star',[.495,1.499,.364],[.422,.377,.683],.753,.072,1,.33,.938)};
+wet(.393);
+c(.708,A,mid(.012,1.181,5.648,.225));p('mirror',[.647,0,-.59]);av(J,.646,.012,'gasp',{id:'mirrorJoe',R:h,L:l,H:look});j(-.587,.973,2.137,{L:r(),H:g()});drip(.125,1.194,.716);
+wet(1,false,3.6);
+
+c(1.318,A,C(0,1.129,3.972,.196,.36,.382));j(0,0,0,{H:look,R:l,L:l,T:recoil,face:'focus'});p('table',[0,0,.737]);for(let u of [-1,1])p('tap',[.459*u,.91,.597],1,z,[[.489,undefined,[0,u*1.56,0]]]);
+reveal(1.589,H,J,null,'worry','focus',{H:[[-.1,0,0,0],[.41,-.54,.39,0],[1,-.39,-.451,0]]});wet(2,true);
+reveal(2.48,T,J,'star','focus','shock',{H:g(-1)},1.123);
+const awning=(t,d=5.829,pull=false)=>{c(t,S,C(0,1.485,d,.074,pull?.139:.228));let end=pull?[[.413,undefined,z],[.71,[.102,1.928,-.116],[.436,.052,-.318]]]:[];p('awning',[0,2.224,-.277],1,z,end);p('pool',[0,2.342,-.243],1,z,pull?[[.38,undefined,undefined,1],[.709,[.644,1.758,.377],undefined,.381],[.913,[.818,.141,.667],undefined,tiny]]:[]);for(let i=0;i<5;i++)p('star',[(i-2)*.491,2.239,.449],.645,z,pull?[[.41,undefined,undefined,.645],[.794,[(i-2)*.491,1.693-i*.229,.519],[0,.383,.1*i]]]:[])};
+awning(3);group([K,F,R],0,0,false,.714);
+c(3.364,T,mid());j(-.679,-.681,.521,{walk:[1.938],face:'worry',H:g()});
+awning(3.699,4.72);group([R,K,F],0,0,false,.731);
+c(4,S,C(0,2.361,3.225,.135,.484));p('awning',[0,2.133,0]);p('pool',[0,2.274,0]);drip(.538,2.091,.523);
+awning(4.48,6.333);j(-.055,.511,0,{R:right,L:lift,face:'gasp',H:g()});
+awning(5,6.162,true);j(.493,.216,0,{R:r(.639,-2.32),L:r(.391,-2.585),T:recoil,H:g(-1),face:q()});drip(.762,2.046,.621,16,1.85);
+wet(5.465,true);reveal(5.729,S,J,'star','gasp','grin');
+c(6,S,C(0,1.361,3.19));let hero=j(.02,.113,0,{R:r(.342,-2.088),H:N,L:left,face:'grin'});socket(hero,'star','torso',[.203,.011,.192],.812);drip(-.527,.614,.443);done();

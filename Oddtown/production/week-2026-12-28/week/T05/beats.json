@@ -1,0 +1,45 @@
+{
+  "id": "T05",
+  "title": "A Note from My Sister",
+  "fps": 60,
+  "duration": 49,
+  "frames": 2940,
+  "beats": [
+    {
+      "start": 0,
+      "end": 6,
+      "text": "In this town, each stamp can carry one sound. My sister mailed me a whistle.",
+      "action": "Peel up a stamp. A single high whistle rings out."
+    },
+    {
+      "start": 6,
+      "end": 15,
+      "text": "I know that note. It’s the start of the tune we made up before she moved across the street.",
+      "action": "Match two open mouths to the same pitch. Show both windows."
+    },
+    {
+      "start": 15,
+      "end": 23,
+      "text": "Snow’s piled up to our doors. But the mail still flies. I whistle the next note into a stamp.",
+      "action": "Show a buried doorknob. Launch a folded envelope over the drift."
+    },
+    {
+      "start": 23,
+      "end": 31,
+      "text": "Back comes a third note. I send the fourth. She sends the fifth. We’re one note from the end.",
+      "action": "Alternate windows and envelopes to the rhythm of an original six-note phrase."
+    },
+    {
+      "start": 31,
+      "end": 38,
+      "text": "I tear open the drawer. No stamps. I look out. She’s got her ear pressed to the glass.",
+      "action": "Rattle an empty drawer. Cut to her hand cupping one ear."
+    },
+    {
+      "start": 38,
+      "end": 49,
+      "text": "So I open my window and whistle. She throws hers open too. This time we play the whole thing together.",
+      "action": "Open both windows in one wide shot. Leave room for the duet."
+    }
+  ]
+}

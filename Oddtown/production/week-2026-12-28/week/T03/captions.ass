@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.23,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:01.23,0:00:02.23,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}AN EMPTY {\c&H004BD9FF&}CHAIR{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.23,0:00:03.23,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}ROLLS TO WHOEVER’S
+Dialogue: 0,0:00:03.23,0:00:04.21,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}EATING ALONE.
+Dialogue: 0,0:00:04.63,0:00:05.43,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}TONIGHT OURS
+Dialogue: 0,0:00:05.43,0:00:06.71,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}RAN INTO A {\c&H004BD9FF&}DOOR{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:07.05,0:00:08.08,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}WE’RE ALL HERE.
+Dialogue: 0,0:00:08.08,0:00:08.76,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I COUNT EVERY
+Dialogue: 0,0:00:08.76,0:00:10.51,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}KID, EVERY PARENT,
+Dialogue: 0,0:00:10.51,0:00:11.63,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}EVEN THE {\c&H004BD9FF&}MAYOR{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:11.63,0:00:12.71,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}NOBODY’S {\c&H004BD9FF&}MISSING{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:13.26,0:00:14.28,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I PARK THE {\c&H004BD9FF&}CHAIR{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.28,0:00:15.36,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}BESIDE MY FRIEND.
+Dialogue: 0,0:00:15.93,0:00:16.40,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SQUEAK.
+Dialogue: 0,0:00:16.40,0:00:17.61,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}RIGHT{\c&H00FFFFFF&} BACK
+Dialogue: 0,0:00:17.61,0:00:18.83,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}TO THE KITCHEN.
+Dialogue: 0,0:00:19.36,0:00:20.20,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I’M ABOUT TO TIE
+Dialogue: 0,0:00:20.20,0:00:20.93,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IT DOWN WHEN
+Dialogue: 0,0:00:22.68,0:00:23.56,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I HEAR A SPOON
+Dialogue: 0,0:00:23.56,0:00:24.41,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SCRAPE THE BOTTOM
+Dialogue: 0,0:00:24.41,0:00:25.63,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}OF A BOWL.
+Dialogue: 0,0:00:26.13,0:00:27.23,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THROUGH THE HATCH
+Dialogue: 0,0:00:27.23,0:00:28.81,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I SEE OUR COOK.
+Dialogue: 0,0:00:28.81,0:00:29.31,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SHE’S EATING
+Dialogue: 0,0:00:29.31,0:00:30.33,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ON HER FEET,
+Dialogue: 0,0:00:30.33,0:00:31.20,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}WITH HER BOWL
+Dialogue: 0,0:00:31.20,0:00:32.38,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ON A FLOUR TIN.
+Dialogue: 0,0:00:34.10,0:00:34.76,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}I PULL OUT
+Dialogue: 0,0:00:34.76,0:00:36.30,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THE {\c&H004BD9FF&}CHAIR{\c&H00FFFFFF&} FOR HER
+Dialogue: 0,0:00:36.30,0:00:37.10,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}AND CARRY MY SOUP
+Dialogue: 0,0:00:37.10,0:00:38.16,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}AROUND BACK.
+Dialogue: 0,0:00:39.03,0:00:39.96,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}WE EAT TOGETHER.
+Dialogue: 0,0:00:39.96,0:00:41.13,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THE {\c&H004BD9FF&}WHEELS{\c&H00FFFFFF&}
+Dialogue: 0,0:00:41.13,0:00:42.36,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}DON’T MOVE.
