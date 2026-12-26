@@ -1,0 +1,47 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.39,Town,,0,0,0,,{\an5\pos(511,1544)\fs61}YOU’RE DOCTOR EGGMAN.
+Dialogue: 0,0:00:01.48,0:00:02.74,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}SONIC FINALLY
+Dialogue: 0,0:00:02.74,0:00:03.32,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}ASKED YOU
+Dialogue: 0,0:00:03.32,0:00:04.32,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}TO {\c&H004BD9FF&}SLOW DOWN{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:04.55,0:00:05.43,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}YOU NEARLY FLY
+Dialogue: 0,0:00:05.43,0:00:06.08,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}STRAIGHT INTO
+Dialogue: 0,0:00:06.08,0:00:06.91,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THE {\c&H004BD9FF&}OCEAN{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:07.42,0:00:08.13,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THEN YOU SEE
+Dialogue: 0,0:00:08.13,0:00:09.29,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}WHAT HE’S CARRYING.
+Dialogue: 0,0:00:10.37,0:00:11.47,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THE TORNADO’S
+Dialogue: 0,0:00:11.47,0:00:12.52,Town,,0,0,0,,{\an5\pos(511,1544)\fs62}MISSING ITS {\c&H004BD9FF&}LEFT WHEEL{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:12.58,0:00:13.48,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}SONIC’S RUNNING
+Dialogue: 0,0:00:13.48,0:00:14.56,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}DOWN THE RUNWAY,
+Dialogue: 0,0:00:14.58,0:00:15.51,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}HOLDING UP
+Dialogue: 0,0:00:15.51,0:00:16.85,Town,,0,0,0,,{\an5\pos(511,322)\fs68}THE {\c&H004BD9FF&}ENTIRE WING{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:17.03,0:00:17.83,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}AND HE’S
+Dialogue: 0,0:00:17.83,0:00:18.59,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}RUNNING OUT
+Dialogue: 0,0:00:18.59,0:00:19.61,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}OF {\c&H004BD9FF&}RUNWAY{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:20.00,0:00:20.81,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}YOU EASE OFF
+Dialogue: 0,0:00:20.81,0:00:21.59,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THE THROTTLE.
+Dialogue: 0,0:00:21.78,0:00:23.09,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}A {\c&H004BD9FF&}LITTLE MORE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:23.32,0:00:24.02,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}YOU SLIP THE
+Dialogue: 0,0:00:24.02,0:00:24.94,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}{\c&H004BD9FF&}EGG MOBILE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.94,0:00:25.59,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}RIGHT UNDER
+Dialogue: 0,0:00:25.59,0:00:26.76,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THAT {\c&H004BD9FF&}BARE AXLE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:27.70,0:00:28.69,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}SONIC FINALLY
+Dialogue: 0,0:00:28.69,0:00:29.31,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}{\c&H004BD9FF&}LETS GO{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:29.61,0:00:30.40,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}YOU PULL OFF
+Dialogue: 0,0:00:30.40,0:00:31.63,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}A {\c&H004BD9FF&}PERFECT LANDING{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:32.18,0:00:33.05,Town,,0,0,0,,{\an5\pos(511,1564)\fs68}TAILS HANDS YOU
+Dialogue: 0,0:00:33.05,0:00:33.91,Town,,0,0,0,,{\an5\pos(511,1564)\fs68}HIS {\c&H004BD9FF&}LOGBOOK{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:33.99,0:00:35.63,Town,,0,0,0,,{\an5\pos(511,1564)\fs61}YOUR VERY FIRST FLIGHT!
+Dialogue: 0,0:00:35.86,0:00:36.96,Town,,0,0,0,,{\an5\pos(511,1564)\fs68}AS THE {\c&H004BD9FF&}PILOT{\c&H00FFFFFF&}?
+Dialogue: 0,0:00:37.53,0:00:39.24,Town,,0,0,0,,{\an5\pos(511,1564)\fs68}AS {\c&H004BD9FF&}LANDING GEAR{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:39.69,0:00:40.46,Town,,0,0,0,,{\an5\pos(511,1564)\fs68}WOULD YOU SIGN
+Dialogue: 0,0:00:40.46,0:00:41.75,Town,,0,0,0,,{\an5\pos(511,1564)\fs68}THAT {\c&H004BD9FF&}LOGBOOK{\c&H00FFFFFF&}?

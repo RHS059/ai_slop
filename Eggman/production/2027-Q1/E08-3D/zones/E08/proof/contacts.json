@@ -1,0 +1,24 @@
+{
+  "fps": 60,
+  "units": "Scene units. Positive finger and saddle measurements indicate pad compression. Positive tire measurements indicate ground clearance.",
+  "rightGlove": {
+    "frames": 1204,
+    "min": 0.002160738792975847,
+    "max": 0.02062849680693568
+  },
+  "leftGloveOutsideSignal": {
+    "frames": 1025,
+    "min": 0.0021529279868377493,
+    "max": 0.02063872691105262
+  },
+  "axleAtSeat": {
+    "frames": 291,
+    "min": 0.0014999999999999458,
+    "max": 0.0015000000000000568
+  },
+  "rightTireAtTouchdown": {
+    "frames": 146,
+    "min": -0.0032890039859687636,
+    "max": 0.0007109960140312399
+  }
+}
