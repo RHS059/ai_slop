@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.02,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:01.02,0:00:01.52,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}YOU CAN
+Dialogue: 0,0:00:01.52,0:00:02.63,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}CHECK OUT {\c&H004BD9FF&}STARS{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.63,0:00:03.05,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WITH A
+Dialogue: 0,0:00:03.05,0:00:04.97,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}LIBRARY CARD{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:04.97,0:00:05.67,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}MINE’S
+Dialogue: 0,0:00:05.67,0:00:07.08,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}OVERDUE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:07.08,0:00:07.92,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}A {\c&H004BD9FF&}STRIPE{\c&H00FFFFFF&} OF
+Dialogue: 0,0:00:07.92,0:00:08.65,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}LIGHT{\c&H00FFFFFF&} RUNS
+Dialogue: 0,0:00:08.65,0:00:09.35,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}UNDER MY
+Dialogue: 0,0:00:09.35,0:00:11.77,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}SISTER’S {\c&H004BD9FF&}BED{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:11.77,0:00:13.63,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}THERE’S MY {\c&H004BD9FF&}STAR{\c&H00FFFFFF&},
+Dialogue: 0,0:00:13.63,0:00:14.30,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}LIGHTING UP
+Dialogue: 0,0:00:14.30,0:00:15.97,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}HER {\c&H004BD9FF&}BOOK{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:15.97,0:00:16.98,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}SHE’S ONE {\c&H004BD9FF&}PAGE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.98,0:00:19.68,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}FROM THE {\c&H004BD9FF&}END{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:19.68,0:00:20.37,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}SO I CARRY
+Dialogue: 0,0:00:20.37,0:00:21.67,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE {\c&H004BD9FF&}BOOK{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.67,0:00:22.47,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AND THE {\c&H004BD9FF&}STAR{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.47,0:00:24.73,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}BACK {\c&H004BD9FF&}TOGETHER{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:24.73,0:00:25.73,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE {\c&H004BD9FF&}LIBRARIAN{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.73,0:00:28.58,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}STAMPS{\c&H00FFFFFF&} MY CARD.
+Dialogue: 0,0:00:28.58,0:00:29.32,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WE FINISH
+Dialogue: 0,0:00:29.32,0:00:29.73,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ON THE
+Dialogue: 0,0:00:29.73,0:00:31.88,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}LIBRARY {\c&H004BD9FF&}STEPS{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:31.88,0:00:32.77,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE LAST {\c&H004BD9FF&}PAGE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:32.77,0:00:33.62,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}GLOWS{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.62,0:00:34.42,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ALL THE WAY
+Dialogue: 0,0:00:34.42,0:00:35.78,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}HOME{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:35.78,0:00:36.63,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WHICH {\c&H004BD9FF&}STORY{\c&H00FFFFFF&}
+Dialogue: 0,0:00:36.63,0:00:37.45,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WOULD YOU READ
+Dialogue: 0,0:00:37.45,0:00:39.00,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}BY {\c&H004BD9FF&}STARLIGHT{\c&H00FFFFFF&}?

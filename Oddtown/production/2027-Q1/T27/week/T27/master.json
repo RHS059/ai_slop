@@ -1,0 +1,19 @@
+{
+  "episode": "T27",
+  "title": "One Star Out",
+  "seconds": 39,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "capture": [
+    540,
+    960
+  ],
+  "frames": 2340,
+  "shots": 20,
+  "captions": 32,
+  "renderer": "Oddtown Three.js r180",
+  "sha256": "99a0ec6419efe323f75aed1ef6f003831410314f63cf8f3119353edb3eb472df",
+  "bytes": 32449787,
+  "file": "T27-One-Star-Out.mp4"
+}

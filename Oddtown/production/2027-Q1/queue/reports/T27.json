@@ -1,4 +1,11 @@
 {
   "id": "T27",
-  "status": "in_progress"
+  "status": "ready_for_review",
+  "master": {
+    "file": "T27-One-Star-Out.mp4",
+    "bytes": 32449787,
+    "frames": 2340,
+    "fps": 60,
+    "sha256": "99a0ec6419efe323f75aed1ef6f003831410314f63cf8f3119353edb3eb472df"
+  }
 }

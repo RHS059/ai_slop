@@ -1,0 +1,69 @@
+{
+  "id": "T27",
+  "title": "One Star Out",
+  "fps": 60,
+  "duration": 39,
+  "frames": 2340,
+  "beats": [
+    {
+      "start": 0,
+      "end": 4.9,
+      "text": "In this town, you can check out stars with a library card.",
+      "action": "A star glints above Joe’s library card in the living room."
+    },
+    {
+      "start": 4.9,
+      "end": 7,
+      "text": "Mine’s overdue.",
+      "action": "Joe reads the red overdue mark."
+    },
+    {
+      "start": 7,
+      "end": 11.6,
+      "text": "A stripe of light runs under my sister’s bed.",
+      "action": "A golden stripe draws him to a quilt. The camera slips under the edge."
+    },
+    {
+      "start": 11.6,
+      "end": 15.5,
+      "text": "There’s my star, lighting up her book.",
+      "action": "The star hovers above a book in the yellow pool of light."
+    },
+    {
+      "start": 15.5,
+      "end": 19.4,
+      "text": "She’s one page from the end.",
+      "action": "His sister keeps her finger on the last sheet."
+    },
+    {
+      "start": 19.4,
+      "end": 24.5,
+      "text": "So I carry the book and the star back together.",
+      "action": "Joe gathers the book and the star. The siblings walk into the reading room."
+    },
+    {
+      "start": 24.5,
+      "end": 28.2,
+      "text": "The librarian stamps my card.",
+      "action": "The librarian stamps the card and catches the star."
+    },
+    {
+      "start": 28.2,
+      "end": 31.7,
+      "text": "We finish on the library steps.",
+      "action": "They turn the page on the west steps."
+    },
+    {
+      "start": 31.7,
+      "end": 35.4,
+      "text": "The last page glows all the way home.",
+      "action": "The book leaves a wake of light on the walk home."
+    },
+    {
+      "start": 35.4,
+      "end": 39,
+      "text": "Which story would you read by starlight?",
+      "action": "One last glint escapes the cover."
+    }
+  ]
+}
