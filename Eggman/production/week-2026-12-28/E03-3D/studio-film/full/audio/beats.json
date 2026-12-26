@@ -1,0 +1,57 @@
+{
+  "id": "E03",
+  "title": "You Trick Knuckles Into Helping You Steal the Master Emerald",
+  "fps": 60,
+  "duration": 45,
+  "frames": 2700,
+  "beats": [
+    {
+      "start": 0,
+      "end": 4,
+      "text": "You’re Doctor Eggman. You paint a fake crack on the Master Emerald.",
+      "action": "Eggman paints a jagged line on the intact Master Emerald to make it look cracked."
+    },
+    {
+      "start": 4,
+      "end": 10,
+      "text": "You tell Knuckles the straps will hold it together. He tightens them. You hit the winch.",
+      "action": "Knuckles tightens the straps to protect the Emerald. Eggman hits the winch with his own lunch bag beside him."
+    },
+    {
+      "start": 10,
+      "end": 16,
+      "text": "You lift off. Angel Island starts sinking. That much you’d planned for.",
+      "action": "The winch lifts the Emerald clear of its pedestal. Angel Island sinks beneath Knuckles as Eggman flies away."
+    },
+    {
+      "start": 16,
+      "end": 22,
+      "text": "What you hadn’t planned for was where you parked the Egg Carrier. Right underneath.",
+      "action": "Look down past the island’s cliffs to reveal the Egg Carrier directly below."
+    },
+    {
+      "start": 22,
+      "end": 28,
+      "text": "You call for an evacuation. Every pilot’s in the hangar at your surprise victory party.",
+      "action": "Eggman calls for an evacuation. The pilots are celebrating in the Egg Carrier’s hangar."
+    },
+    {
+      "start": 28,
+      "end": 34,
+      "text": "You turn around so fast the sandwich hits you in the face.",
+      "action": "Eggman banks hard. His sandwich flies out of the lunch bag and hits him in the face."
+    },
+    {
+      "start": 34,
+      "end": 40,
+      "text": "You slam the Emerald back. The island stops inches above the Egg Carrier.",
+      "action": "The Master Emerald returns to its pedestal. Angel Island stops inches above the Egg Carrier."
+    },
+    {
+      "start": 40,
+      "end": 45,
+      "text": "Knuckles hands you a parking ticket. “You’re still in my spot.”",
+      "action": "Ticket flaps against the windshield. Reveal a tiny reserved sign far below."
+    }
+  ]
+}

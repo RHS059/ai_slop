@@ -1,0 +1,4 @@
+#!/bin/bash
+set -eu
+cd "$(dirname "$0")/../.."
+OPENBLAS_NUM_THREADS=1 blender -b --factory-startup --disable-autoexec -t 3 --python-exit-code 1 -P full/director/film.py -- "$@"

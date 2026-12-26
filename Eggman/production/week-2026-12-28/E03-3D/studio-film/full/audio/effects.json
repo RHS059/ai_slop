@@ -1,0 +1,123 @@
+[
+  {
+    "event": "paint",
+    "source": [
+      1.8,
+      2.69
+    ],
+    "original_peak": 2.4,
+    "frame": 143,
+    "time": 2.39,
+    "gain_db": 3.0
+  },
+  {
+    "event": "straps",
+    "source": [
+      7.42,
+      8.49
+    ],
+    "original_peak": 7.88,
+    "frame": 461,
+    "time": 7.69,
+    "gain_db": 2.25
+  },
+  {
+    "event": "winch",
+    "source": [
+      9.0,
+      9.9
+    ],
+    "original_peak": 9.36,
+    "frame": 562,
+    "time": 9.37,
+    "gain_db": 2.5
+  },
+  {
+    "event": "lift",
+    "source": [
+      10.78,
+      12.35
+    ],
+    "original_peak": 11.3,
+    "frame": 692,
+    "time": 11.53,
+    "gain_db": 2.0
+  },
+  {
+    "event": "carrier",
+    "source": [
+      18.53,
+      19.13
+    ],
+    "original_peak": 18.77,
+    "frame": 1126,
+    "time": 18.76,
+    "gain_db": 1.5
+  },
+  {
+    "event": "evacuation",
+    "source": [
+      22.55,
+      23.15
+    ],
+    "original_peak": 22.79,
+    "frame": 1347,
+    "time": 22.45,
+    "gain_db": 2.5
+  },
+  {
+    "event": "turn",
+    "source": [
+      29.71,
+      30.54
+    ],
+    "original_peak": 30.26,
+    "frame": 1816,
+    "time": 30.27,
+    "gain_db": 4.75
+  },
+  {
+    "event": "sandwich",
+    "source": [
+      32.2,
+      32.78
+    ],
+    "original_peak": 32.45,
+    "frame": 1855,
+    "time": 30.92,
+    "gain_db": 9.1
+  },
+  {
+    "event": "bread slap",
+    "source": [
+      9.302,
+      9.432
+    ],
+    "original_peak": 9.36,
+    "frame": 1855,
+    "time": 30.91,
+    "gain_db": 4.5
+  },
+  {
+    "event": "emerald",
+    "source": [
+      34.92,
+      35.61
+    ],
+    "original_peak": 35.19,
+    "frame": 2098,
+    "time": 34.96,
+    "gain_db": 3.0
+  },
+  {
+    "event": "ticket",
+    "source": [
+      40.45,
+      41.28
+    ],
+    "original_peak": 41.0,
+    "frame": 2480,
+    "time": 41.33,
+    "gain_db": 5.0
+  }
+]

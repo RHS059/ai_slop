@@ -1,0 +1,17 @@
+stage/
+hangar/
+scale/*.blend
+scale/cumulus.f32
+scale/radiance
+node_modules/
+*.node
+full/shot??/
+full/masters/
+full/audio/mix.wav
+full/*.mp4
+full/shot-proof.jpg
+full/verify.json
+*.pyc
+__pycache__/
+
+/E03-Knuckles-and-the-Master-Emerald.mp4
