@@ -1,0 +1,19 @@
+{
+  "episode": "T49",
+  "title": "The Floor Is Monday",
+  "seconds": 42,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "capture": [
+    540,
+    960
+  ],
+  "frames": 2520,
+  "shots": 20,
+  "captions": 33,
+  "renderer": "Oddtown Three.js r180",
+  "sha256": "f7d1efaaa4190f635c2fc3eb8e5ad20b7469841516701402747a3b8253bcd53a",
+  "bytes": 24179012,
+  "file": "T49-The-Floor-Is-Monday.mp4"
+}

@@ -1,0 +1,32 @@
+{
+  "file": "T49-The-Floor-Is-Monday.mp4",
+  "bytes": 24179012,
+  "sha256": "f7d1efaaa4190f635c2fc3eb8e5ad20b7469841516701402747a3b8253bcd53a",
+  "parts": [
+    {
+      "name": "T49-The-Floor-Is-Monday.mp4.001",
+      "bytes": 6000000,
+      "sha256": "ca1257095d71cfd4e0b9dc87a2b5615a7d199ad27015c7d844c664a29d9652aa"
+    },
+    {
+      "name": "T49-The-Floor-Is-Monday.mp4.002",
+      "bytes": 6000000,
+      "sha256": "d1742cfe070a4009a1accf08c8dc0f73936ffc997998253cde3acea3b84a4cec"
+    },
+    {
+      "name": "T49-The-Floor-Is-Monday.mp4.003",
+      "bytes": 6000000,
+      "sha256": "0d0c88afdd7d8609a2c0de330395faf714cfdbdcc573838bf5bcaaff41f1673b"
+    },
+    {
+      "name": "T49-The-Floor-Is-Monday.mp4.004",
+      "bytes": 6000000,
+      "sha256": "ccd4150e4954b13d78e4b59ae4006d2d0624978979018edb570b19688829aa9e"
+    },
+    {
+      "name": "T49-The-Floor-Is-Monday.mp4.005",
+      "bytes": 179012,
+      "sha256": "64b70daaa53db6ee6681aa36f611c3a2932ebfff779d65bd792f3571e21703a5"
+    }
+  ]
+}

@@ -1,1 +1,14 @@
-{"id":"T49","status":"in_progress"}
+{
+  "id": "T49",
+  "status": "blocked",
+  "master": {
+    "file": "T49-The-Floor-Is-Monday.mp4",
+    "bytes": 24179012,
+    "frames": 2520,
+    "fps": 60,
+    "sha256": "f7d1efaaa4190f635c2fc3eb8e5ad20b7469841516701402747a3b8253bcd53a"
+  },
+  "blockers": [
+    "youtube_daily_limit"
+  ]
+}

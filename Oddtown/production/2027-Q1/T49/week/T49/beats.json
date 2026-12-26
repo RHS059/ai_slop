@@ -1,0 +1,75 @@
+{
+  "id": "T49",
+  "title": "The Floor Is Monday",
+  "fps": 60,
+  "duration": 42,
+  "frames": 2520,
+  "beats": [
+    {
+      "start": 0,
+      "end": 6.2,
+      "text": "In this town, every Monday the floor starts our week over if we touch it.",
+      "action": "The toast pops again as Dad touches the floor."
+    },
+    {
+      "start": 6.2,
+      "end": 10.2,
+      "text": "Dad’s eaten the same breakfast four times.",
+      "action": "Four identical breakfasts flash by."
+    },
+    {
+      "start": 10.2,
+      "end": 13.6,
+      "text": "He’s reaching for the butter again.",
+      "action": "Dad reaches for the butter."
+    },
+    {
+      "start": 13.6,
+      "end": 17.6,
+      "text": "I push two rugs together in the hall.",
+      "action": "Joe nudges the edges of the two rugs together."
+    },
+    {
+      "start": 17.6,
+      "end": 21.1,
+      "text": "We shuffle onto the front one.",
+      "action": "Both step onto the rug nearest the door."
+    },
+    {
+      "start": 21.1,
+      "end": 25.5,
+      "text": "I roll up the rug behind us and push it ahead.",
+      "action": "Joe rolls the rug behind them and pushes it forward."
+    },
+    {
+      "start": 25.5,
+      "end": 29.5,
+      "text": "It unrolls all the way to the front step.",
+      "action": "Follow the leading edge to the front step."
+    },
+    {
+      "start": 29.5,
+      "end": 31.4,
+      "text": "We’re outside!",
+      "action": "The front door swings open."
+    },
+    {
+      "start": 31.4,
+      "end": 34.5,
+      "text": "Dad’s still holding the lunch he packed.",
+      "action": "Dad looks down at the lunch in his hand."
+    },
+    {
+      "start": 34.5,
+      "end": 38.1,
+      "text": "We eat it on the doorstep with our feet up.",
+      "action": "They sit on the step and raise their feet."
+    },
+    {
+      "start": 38.1,
+      "end": 42,
+      "text": "Would you go back for a fifth breakfast?",
+      "action": "Dad glances back toward the kitchen."
+    }
+  ]
+}

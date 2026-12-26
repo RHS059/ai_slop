@@ -1,0 +1,5 @@
+# Restore T49-The-Floor-Is-Monday.mp4
+
+Keep all 5 numbered pieces in this folder. From here run `python3 restore.py --verify-only` to check the pieces, total length and combined SHA-256. Run `python3 restore.py` to rebuild the MP4 in the parent directory. Use `--output-dir PATH` for another existing directory. Existing files stay intact. On Linux, `sha256sum -c SHA256SUMS` also checks the manifest, script and this guide.
+
+The master is 24,179,012 bytes with SHA-256 `f7d1efaaa4190f635c2fc3eb8e5ad20b7469841516701402747a3b8253bcd53a`.
