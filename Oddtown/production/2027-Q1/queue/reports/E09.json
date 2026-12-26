@@ -1,4 +1,11 @@
 {
   "id": "E09",
-  "status": "in_progress"
+  "status": "ready_for_review",
+  "master": {
+    "file": "E09-Someone-Knocked-on-Your-Submarine.mp4",
+    "bytes": 81625437,
+    "frames": 2700,
+    "fps": 60,
+    "sha256": "2ad2effcb2aa55e6caea259f7a2d192559156717af4553e57ba03795609a476f"
+  }
 }

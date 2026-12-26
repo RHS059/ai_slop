@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.40,Town,,0,0,0,,{\an5\pos(511,1530)\fs61}YOU’RE DOCTOR EGGMAN.
+Dialogue: 0,0:00:02.65,0:00:03.54,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}SOMEBODY JUST
+Dialogue: 0,0:00:03.54,0:00:04.09,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}{\c&H004BD9FF&}KNOCKED{\c&H00FFFFFF&} ON
+Dialogue: 0,0:00:04.09,0:00:04.95,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}YOUR {\c&H004BD9FF&}SUBMARINE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:05.70,0:00:06.56,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}YOU’RE {\c&H004BD9FF&}SIX HUNDRED{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.56,0:00:07.75,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}{\c&H004BD9FF&}FEET{\c&H00FFFFFF&} UNDERWATER.
+Dialogue: 0,0:00:08.65,0:00:09.50,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}KNUCKLES HOLDS
+Dialogue: 0,0:00:09.50,0:00:10.04,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}A {\c&H004BD9FF&}PARCEL{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.04,0:00:11.01,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}AGAINST THE GLASS.
+Dialogue: 0,0:00:11.96,0:00:13.25,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}{\c&H004BD9FF&}POSTAGE DUE.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.75,0:00:15.06,Town,,0,0,0,,{\an5\pos(511,1530)\fs66}YOU SHAKE YOUR HEAD.
+Dialogue: 0,0:00:16.30,0:00:17.13,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}THE {\c&H004BD9FF&}OCEAN{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.13,0:00:18.22,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}TAKES HIS SIDE.
+Dialogue: 0,0:00:18.62,0:00:19.83,Town,,0,0,0,,{\an5\pos(511,1508)\fs56}THAT’S YOUR GOOD {\c&H004BD9FF&}CARPET{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:19.98,0:00:21.27,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}YOU JUST {\c&H004BD9FF&}PAID IT OFF{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:22.10,0:00:23.24,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}YOU FEED A {\c&H004BD9FF&}COIN{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.24,0:00:23.75,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}INTO THE
+Dialogue: 0,0:00:23.75,0:00:24.81,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}{\c&H004BD9FF&}SAMPLE TUBE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:26.45,0:00:27.68,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}OUT GOES THE {\c&H004BD9FF&}COIN{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:27.99,0:00:29.45,Town,,0,0,0,,{\an5\pos(511,1508)\fs68}IN COMES THE {\c&H004BD9FF&}PARCEL{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:29.78,0:00:30.58,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}INSIDE IS A
+Dialogue: 0,0:00:30.58,0:00:31.69,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}{\c&H004BD9FF&}RUBBER SEAL{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:32.47,0:00:33.45,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}FOR YOUR {\c&H004BD9FF&}HATCH{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:34.35,0:00:35.22,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}THE ONE YOU
+Dialogue: 0,0:00:35.22,0:00:35.87,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}{\c&H004BD9FF&}SENT BACK{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.87,0:00:37.20,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}TO SAVE ON {\c&H004BD9FF&}SHIPPING{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:39.10,0:00:39.91,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}IT FITS
+Dialogue: 0,0:00:39.91,0:00:40.99,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}{\c&H004BD9FF&}BEAUTIFULLY{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:41.48,0:00:42.44,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}HOW MUCH IS {\c&H004BD9FF&}DRY{\c&H00FFFFFF&}
+Dialogue: 0,0:00:42.86,0:00:44.31,Town,,0,0,0,,{\an5\pos(511,1530)\fs64}{\c&H004BD9FF&}CARPET{\c&H00FFFFFF&} WORTH TO YOU?

@@ -1,0 +1,184 @@
+{
+  "frames": 2700,
+  "minimumContrast": 26.218,
+  "stillFrames": 0,
+  "captionsChecked": 30,
+  "shots": [
+    {
+      "shot": "At the helm",
+      "startFrame": 0,
+      "endExclusive": 81,
+      "minimumContrast": 46.81,
+      "maximumMovement": 6.551,
+      "changeAtCut": null
+    },
+    {
+      "shot": "Triple knock",
+      "startFrame": 81,
+      "endExclusive": 170,
+      "minimumContrast": 46.13,
+      "maximumMovement": 10.691,
+      "changeAtCut": 48.47
+    },
+    {
+      "shot": "Bathyscaphe",
+      "startFrame": 170,
+      "endExclusive": 335,
+      "minimumContrast": 26.218,
+      "maximumMovement": 3.03,
+      "changeAtCut": 41.74
+    },
+    {
+      "shot": "Depth gauge",
+      "startFrame": 335,
+      "endExclusive": 468,
+      "minimumContrast": 53.631,
+      "maximumMovement": 4.118,
+      "changeAtCut": 52.2
+    },
+    {
+      "shot": "Through the bubbles",
+      "startFrame": 468,
+      "endExclusive": 698,
+      "minimumContrast": 40.26,
+      "maximumMovement": 5.426,
+      "changeAtCut": 70.544
+    },
+    {
+      "shot": "Postage due",
+      "startFrame": 698,
+      "endExclusive": 811,
+      "minimumContrast": 46.955,
+      "maximumMovement": 5.597,
+      "changeAtCut": 58.09
+    },
+    {
+      "shot": "Refusal",
+      "startFrame": 811,
+      "endExclusive": 916,
+      "minimumContrast": 45.305,
+      "maximumMovement": 7.742,
+      "changeAtCut": 50.774
+    },
+    {
+      "shot": "The breach",
+      "startFrame": 916,
+      "endExclusive": 989,
+      "minimumContrast": 45.459,
+      "maximumMovement": 8.86,
+      "changeAtCut": 54.602
+    },
+    {
+      "shot": "Sea pressure",
+      "startFrame": 989,
+      "endExclusive": 1107,
+      "minimumContrast": 46.791,
+      "maximumMovement": 2.923,
+      "changeAtCut": 51.208
+    },
+    {
+      "shot": "Good carpet",
+      "startFrame": 1107,
+      "endExclusive": 1202,
+      "minimumContrast": 54.974,
+      "maximumMovement": 8.613,
+      "changeAtCut": 57.469
+    },
+    {
+      "shot": "Paid off",
+      "startFrame": 1202,
+      "endExclusive": 1313,
+      "minimumContrast": 48.846,
+      "maximumMovement": 4.194,
+      "changeAtCut": 53.594
+    },
+    {
+      "shot": "Last coin",
+      "startFrame": 1313,
+      "endExclusive": 1409,
+      "minimumContrast": 46.934,
+      "maximumMovement": 4.736,
+      "changeAtCut": 46.017
+    },
+    {
+      "shot": "Sample tube",
+      "startFrame": 1409,
+      "endExclusive": 1517,
+      "minimumContrast": 49.869,
+      "maximumMovement": 6.848,
+      "changeAtCut": 50.307
+    },
+    {
+      "shot": "A fair trade",
+      "startFrame": 1517,
+      "endExclusive": 1664,
+      "minimumContrast": 38.187,
+      "maximumMovement": 4.652,
+      "changeAtCut": 58.839
+    },
+    {
+      "shot": "Incoming",
+      "startFrame": 1664,
+      "endExclusive": 1774,
+      "minimumContrast": 39.468,
+      "maximumMovement": 3.471,
+      "changeAtCut": 50.552
+    },
+    {
+      "shot": "Unboxing",
+      "startFrame": 1774,
+      "endExclusive": 1928,
+      "minimumContrast": 51.217,
+      "maximumMovement": 9.908,
+      "changeAtCut": 50.191
+    },
+    {
+      "shot": "The empty groove",
+      "startFrame": 1928,
+      "endExclusive": 2043,
+      "minimumContrast": 46.526,
+      "maximumMovement": 5.272,
+      "changeAtCut": 56.087
+    },
+    {
+      "shot": "Buyer remorse",
+      "startFrame": 2043,
+      "endExclusive": 2202,
+      "minimumContrast": 48.504,
+      "maximumMovement": 4.387,
+      "changeAtCut": 51.96
+    },
+    {
+      "shot": "Seat the seal",
+      "startFrame": 2202,
+      "endExclusive": 2331,
+      "minimumContrast": 36.396,
+      "maximumMovement": 11.779,
+      "changeAtCut": 55.476
+    },
+    {
+      "shot": "Dry at last",
+      "startFrame": 2331,
+      "endExclusive": 2474,
+      "minimumContrast": 46.417,
+      "maximumMovement": 3.623,
+      "changeAtCut": 44.456
+    },
+    {
+      "shot": "The bill",
+      "startFrame": 2474,
+      "endExclusive": 2625,
+      "minimumContrast": 45.162,
+      "maximumMovement": 5.768,
+      "changeAtCut": 45.478
+    },
+    {
+      "shot": "Keep the change",
+      "startFrame": 2625,
+      "endExclusive": 2700,
+      "minimumContrast": 43.925,
+      "maximumMovement": 9.27,
+      "changeAtCut": 47.207
+    }
+  ]
+}

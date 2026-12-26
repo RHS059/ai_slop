@@ -1,0 +1,22 @@
+{
+  "codec": "H.264 High / AAC",
+  "fps": 60,
+  "frames": 2700,
+  "seconds": 45,
+  "width": 1080,
+  "height": 1920,
+  "renderer": "Three.js r180",
+  "sourceWidth": 540,
+  "sourceHeight": 960,
+  "shots": 22,
+  "minimumFrameContrast": 24.629,
+  "identicalConsecutiveThumbnails": 0,
+  "captions": 30,
+  "channels": 2,
+  "rate": 48000,
+  "lufs": -15.6,
+  "truePeak": -1.8,
+  "bytes": 81625437,
+  "sha256": "2ad2effcb2aa55e6caea259f7a2d192559156717af4553e57ba03795609a476f",
+  "mixCorrelation": 0.99982
+}
