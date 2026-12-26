@@ -1,0 +1,19 @@
+{
+  "episode": "T32",
+  "title": "Grandma Grew a Chair",
+  "seconds": 40,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "capture": [
+    540,
+    960
+  ],
+  "frames": 2400,
+  "shots": 18,
+  "captions": 30,
+  "renderer": "Oddtown Three.js r180",
+  "sha256": "846a5fca73481b72b758c8e4f146de4ebdc0294c1b0e48496e92e26d341871bb",
+  "bytes": 38055702,
+  "file": "T32-Grandma-Grew-a-Chair.mp4"
+}

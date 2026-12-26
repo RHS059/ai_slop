@@ -1,0 +1,42 @@
+{
+  "file": "T32-Grandma-Grew-a-Chair.mp4",
+  "bytes": 38055702,
+  "sha256": "846a5fca73481b72b758c8e4f146de4ebdc0294c1b0e48496e92e26d341871bb",
+  "parts": [
+    {
+      "name": "T32-Grandma-Grew-a-Chair.mp4.001",
+      "bytes": 6000000,
+      "sha256": "ea4210443a8b2a3e9f37a5ed4f87fef9b00e834668c7ba62215f1f54b4b5d185"
+    },
+    {
+      "name": "T32-Grandma-Grew-a-Chair.mp4.002",
+      "bytes": 6000000,
+      "sha256": "34f54600cf40fcc74fcfed141d57de08482e9231063deda8ffb87284f74219ab"
+    },
+    {
+      "name": "T32-Grandma-Grew-a-Chair.mp4.003",
+      "bytes": 6000000,
+      "sha256": "6c858c88b2d4675bf0f56598453b6dd50c594b7c06e242429a1b8efab3e0bcb3"
+    },
+    {
+      "name": "T32-Grandma-Grew-a-Chair.mp4.004",
+      "bytes": 6000000,
+      "sha256": "6993e0ca731416e97bba7d39976e3b5faa79cf119fd3e5cae9ee24e78294319b"
+    },
+    {
+      "name": "T32-Grandma-Grew-a-Chair.mp4.005",
+      "bytes": 6000000,
+      "sha256": "7154424d2459ab12d123f7c4d3c8d82bfa06e6989e7c804a6d868b48215ee102"
+    },
+    {
+      "name": "T32-Grandma-Grew-a-Chair.mp4.006",
+      "bytes": 6000000,
+      "sha256": "d735481cca50586c5d9eb7b8099999fb86b166d8fdf665c4dbf7ac7733075b8f"
+    },
+    {
+      "name": "T32-Grandma-Grew-a-Chair.mp4.007",
+      "bytes": 2055702,
+      "sha256": "54c271573ea75bd56851a1614c76005bbdffa88dbeb1a585687ce000564f99de"
+    }
+  ]
+}

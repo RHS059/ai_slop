@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.23,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:01.23,0:00:02.05,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}YOU CAN {\c&H004BD9FF&}PLANT{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.05,0:00:02.58,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ANYTHING
+Dialogue: 0,0:00:02.58,0:00:04.50,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WITH {\c&H004BD9FF&}LEGS{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:04.50,0:00:05.03,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}GRANDMA{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.03,0:00:08.10,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}PLANTED A {\c&H004BD9FF&}STOOL{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:08.10,0:00:08.97,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}A {\c&H004BD9FF&}CHAIR{\c&H00FFFFFF&} {\c&H004BD9FF&}TREE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.97,0:00:09.42,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}SHOT UP
+Dialogue: 0,0:00:09.42,0:00:12.40,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}BESIDE THE SHELTER.
+Dialogue: 0,0:00:12.40,0:00:13.32,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE {\c&H004BD9FF&}KIDS{\c&H00FFFFFF&} {\c&H004BD9FF&}JUMPED{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.32,0:00:13.78,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AS HIGH
+Dialogue: 0,0:00:13.78,0:00:16.00,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AS THEY COULD.
+Dialogue: 0,0:00:16.00,0:00:16.73,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THEY COULDN’T
+Dialogue: 0,0:00:16.73,0:00:17.43,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}REACH{\c&H00FFFFFF&} A SINGLE
+Dialogue: 0,0:00:17.43,0:00:19.70,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}CHAIR{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:19.70,0:00:20.52,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}SO I PLANTED
+Dialogue: 0,0:00:20.52,0:00:20.97,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}OUR LITTLE
+Dialogue: 0,0:00:20.97,0:00:23.40,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}STEPLADDER{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:23.40,0:00:24.52,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}UP IT WENT,
+Dialogue: 0,0:00:24.52,0:00:25.17,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ONE {\c&H004BD9FF&}STEP{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.17,0:00:26.90,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AT A TIME.
+Dialogue: 0,0:00:26.90,0:00:27.52,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WE PICKED
+Dialogue: 0,0:00:27.52,0:00:28.15,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ENOUGH {\c&H004BD9FF&}SEATS{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.15,0:00:31.40,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}FOR {\c&H004BD9FF&}DINNER{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:31.40,0:00:32.23,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}GRANDMA{\c&H00FFFFFF&} KEPT
+Dialogue: 0,0:00:32.23,0:00:32.82,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE {\c&H004BD9FF&}ROCKING{\c&H00FFFFFF&}
+Dialogue: 0,0:00:32.82,0:00:35.40,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}BRANCH{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:35.40,0:00:36.13,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WHAT WOULD YOU
+Dialogue: 0,0:00:36.13,0:00:36.87,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}PLANT{\c&H00FFFFFF&} BESIDE
+Dialogue: 0,0:00:36.87,0:00:40.00,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}A {\c&H004BD9FF&}CHAIR{\c&H00FFFFFF&} {\c&H004BD9FF&}TREE{\c&H00FFFFFF&}?

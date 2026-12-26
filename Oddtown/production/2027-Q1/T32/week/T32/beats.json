@@ -1,0 +1,69 @@
+{
+  "id": "T32",
+  "title": "Grandma Grew a Chair",
+  "fps": 60,
+  "duration": 40,
+  "frames": 2400,
+  "beats": [
+    {
+      "start": 0,
+      "end": 4.5,
+      "text": "In this town, you can plant anything with legs.",
+      "action": "Joe presents a tiny chair sprout, then turns it around to count the legs."
+    },
+    {
+      "start": 4.5,
+      "end": 8.1,
+      "text": "Grandma planted a stool.",
+      "action": "Grandma pushes a four-legged stool into the soil."
+    },
+    {
+      "start": 8.1,
+      "end": 12.4,
+      "text": "A chair tree shot up beside the shelter.",
+      "action": "The stool rises on a forked trunk. Chairs pop out of the leaves beside the shelter."
+    },
+    {
+      "start": 12.4,
+      "end": 16,
+      "text": "The kids jumped as high as they could.",
+      "action": "The two children take turns jumping for the first chair."
+    },
+    {
+      "start": 16,
+      "end": 19.7,
+      "text": "They couldn’t reach a single chair.",
+      "action": "Their fingers fall just short. Joe looks down and gets an idea."
+    },
+    {
+      "start": 19.7,
+      "end": 23.4,
+      "text": "So I planted our little stepladder.",
+      "action": "Joe sets a little folding ladder into the dirt."
+    },
+    {
+      "start": 23.4,
+      "end": 26.9,
+      "text": "Up it went, one step at a time.",
+      "action": "New rungs emerge from the ground in sequence with Joe at the top."
+    },
+    {
+      "start": 26.9,
+      "end": 31.4,
+      "text": "We picked enough seats for dinner.",
+      "action": "Joe picks a red chair. A row of colored chairs settles around the supper table."
+    },
+    {
+      "start": 31.4,
+      "end": 35.4,
+      "text": "Grandma kept the rocking branch.",
+      "action": "Grandma rocks in a golden chair at the end of the branch."
+    },
+    {
+      "start": 35.4,
+      "end": 40,
+      "text": "What would you plant beside a chair tree?",
+      "action": "Joe holds up the first sprout. Grandma waves from the rocker."
+    }
+  ]
+}
