@@ -1,0 +1,10 @@
+__pycache__/
+paint.so
+*.blend1
+renders/
+meshes/
+.venv/
+*.mp4
+*.wav
+E03-*.png
+E03-proof.jpg

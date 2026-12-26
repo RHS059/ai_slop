@@ -59,7 +59,7 @@ def movie():
   deck();x=41+402*s(10.31,12.62);actor('sonic',x,328-58*sin(s(10.38,12.06)*pi)+77*s(11.37,12.1),1.07,64,89,36,run=sin(t*19))
   if t>11.4:
    for i in range(6):star(50+i*19,245+.4*i*29,51+21*sin(t*9+i*7),orange if i%2 else gold)
-  tag(180,101,'ARCHIVE  /  01',light,18)
+  tag(180,405,'ARCHIVE  /  01',light,18)
  elif t<16 or 19.36<=t<22:
   deck();u=s(13.3,15.96) if t<16 else 1-s(19.36,22)
   drift(85+145*u,345+10*sin(t*6))

@@ -1,0 +1,57 @@
+{
+  "id": "E03",
+  "title": "Knuckles Helps You Steal the Emerald",
+  "fps": 60,
+  "duration": 45,
+  "frames": 2700,
+  "beats": [
+    {
+      "start": 0,
+      "end": 4,
+      "text": "You’re Dr. Eggman. Knuckles just helped you steal the Master Emerald.",
+      "action": "Open on two spiked gloves tightening a strap around the giant green gem."
+    },
+    {
+      "start": 4,
+      "end": 10,
+      "text": "He even packs a lunch. “You’ll want this when you get to the ocean.”",
+      "action": "Knuckles wedges a lunch bag beside the gem. Eggman checks it for a trick."
+    },
+    {
+      "start": 10,
+      "end": 16,
+      "text": "You lift off. Angel Island starts sinking. That much you’d planned for.",
+      "action": "Lift the gem clear of its pedestal. A cloud rises past the sinking cliff."
+    },
+    {
+      "start": 16,
+      "end": 22,
+      "text": "What you hadn’t planned for was where you parked your entire fleet.",
+      "action": "Pan straight down. Rows of Egg Mobiles float under the island’s growing shadow."
+    },
+    {
+      "start": 22,
+      "end": 28,
+      "text": "You call for an evacuation. Every pilot is at your surprise victory parade.",
+      "action": "Ring three empty cockpits. Cut to Badniks blowing party horns beneath a banner."
+    },
+    {
+      "start": 28,
+      "end": 34,
+      "text": "You turn around so fast the sandwich hits you in the face.",
+      "action": "Bank hard. The bag stays wedged as a sandwich shoots out of its open top."
+    },
+    {
+      "start": 34,
+      "end": 40,
+      "text": "You slam the Emerald back. The island stops inches above your best ship.",
+      "action": "Seat the green gem. Show daylight returning between the hull and the rocks."
+    },
+    {
+      "start": 40,
+      "end": 45,
+      "text": "Knuckles hands you a parking ticket. “You’re still in my spot.”",
+      "action": "Ticket flaps against the windshield. Reveal a tiny reserved sign far below."
+    }
+  ]
+}

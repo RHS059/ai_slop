@@ -14,8 +14,8 @@ Dialogue: 0,0:00:01.56,0:00:02.11,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}TAILS JU
 Dialogue: 0,0:00:02.11,0:00:02.68,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}PICKED UP A {\c&H004BD9FF&}SCREW{\c&H00FFFFFF&}
 Dialogue: 0,0:00:02.68,0:00:03.81,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}UNDER YOUR {\c&H004BD9FF&}MECH{\c&H00FFFFFF&}.
 Dialogue: 0,0:00:04.06,0:00:04.88,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HE HOLDS IT UP.
-Dialogue: 0,0:00:06.30,0:00:08.26,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}“YOU SURE YOU
-Dialogue: 0,0:00:08.26,0:00:09.71,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}WANT TO TAKE OFF?”
+Dialogue: 0,0:00:08.23,0:00:08.96,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}“YOU SURE YOU
+Dialogue: 0,0:00:08.96,0:00:09.81,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}WANT TO TAKE OFF?”
 Dialogue: 0,0:00:12.16,0:00:12.66,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}OF COURSE
 Dialogue: 0,0:00:12.66,0:00:13.48,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU’RE SURE.
 Dialogue: 0,0:00:13.48,0:00:14.21,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU BUILT EVERY

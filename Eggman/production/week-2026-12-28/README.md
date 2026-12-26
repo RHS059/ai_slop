@@ -2,6 +2,10 @@
 
 Seven vertical animated shorts. Each project uses 2,700 frames at 60 fps. The default export is a 45-second 1080 × 1920 H.264 file with burned-in captions. The source package excludes reference artwork, recordings and finished videos. A local render creates a silent audio track when no mix is present.
 
+## Updated E03 scene
+
+The [solid 3D edition of Knuckles Helps You Steal the Emerald](E03-3D/README.md) includes an editable Blender rig, two animated Blender shots and the full episode timeline. The original seven versions are preserved below.
+
 ## Start with a character
 
 Open a file from `editor/` in Blender 4.3.2. The eight files are self-contained neutral models with packed textures. Use Material Preview, keep the view slightly above the model, and rotate an object in Object Mode to pose its joint. The origin of each object is its pivot. The head follows the neck and the fingers follow the palm. The thin layers can disappear at a perfectly level view.
