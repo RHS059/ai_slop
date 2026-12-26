@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oddtown • Q1 studio</title>
+<style>
+@font-face{font-family:Inter;src:url(key/studio/inter.woff2)}
+:root{color-scheme:dark;background:#0e1f27;color:#f1f8f6;font:16px/1.45 Inter,system-ui,sans-serif;--gold:#ffce74;--mint:#94ead9;--night:#10232e}
+body{max-width:1490px;padding:3vw;margin:auto}a{color:var(--mint);text-decoration:none}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(36px,5vw,68px);line-height:1.1;letter-spacing:-.05em;margin:.25em 0}h2{font-size:1.62rem;letter-spacing:-.03em}h3{font-size:1.25rem;line-height:1.2}
+header{border-bottom:1px solid #36505d;padding-bottom:1.4rem}
+header>strong,small{font-size:.82rem;text-transform:uppercase;letter-spacing:.1em;color:var(--gold);font-weight:700}
+p{color:#c6dce0;line-height:1.5}nav,form,.links,section>div{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center}
+nav,section,form{margin:1.2rem 0 0}nav a,article>a,select,input{background:#233d48;border-radius:8px;padding:.62rem .92rem;font:inherit;border:1px solid transparent}
+nav a:first-child,article>a{background:var(--gold);color:var(--night);font-weight:700}
+input,select{background:#162e38;border-color:#45606a;max-width:100%;min-width:0}
+a:hover,a:focus{color:#fff;text-decoration:underline}nav a:first-child:hover,article>a:hover,nav a:first-child:focus,article>a:focus{background:#ffe3a6;color:#10232e}
+.links{font-size:.87rem;gap:.7rem 1.25rem;margin-top:1rem}
+#projects{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));margin:1rem 0 2rem}
+#projects a{display:flex;flex-direction:column;gap:.25rem;background:#213844;padding:1rem 1.2rem;border-radius:12px;border-left:4px solid var(--mint)}
+#projects b{font-size:1.1rem;color:#fff}#projects span{font-size:.88rem}
+main{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(248px,100%),1fr));margin:1rem 0}
+article{display:flex;flex-direction:column;gap:.5rem;background:#1b343e;border-radius:12px;padding:12px}
+article img{display:block;width:100%;max-width:288px;height:auto;align-self:center;border-radius:8px}
+article>a{text-align:center;margin-top:auto}article small{font-size:.72rem}details{font-size:.88rem;color:#d3dee3;margin:.35rem 0}
+details code,details p{overflow-wrap:anywhere;display:block;margin:.4rem 0}summary{color:var(--mint);cursor:pointer}
+label{display:flex;align-items:center;gap:.5rem;max-width:100%}#total{color:var(--gold);font-size:.9rem}#openCut{max-width:100%}
+#status{color:#ffbd8a}a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--mint)}
+</style>
+<header>
+<strong>In This Town &nbsp; / &nbsp; Q1 2027</strong>
+<h1>Oddtown Studio</h1>
+<p>Start with a location or open an editable cut. Save a local draft in the workbench and export its JSON to keep a copy.</p>
+<nav aria-label="Projects">
+<a href="key/studio/workbench.html?project=tour">Tour all 78 places</a>
+<a href="key/studio/workbench.html?project=townsets">Vehicles and weather</a>
+<a href="key/studio/workbench.html?project=people">Meet the new cast</a>
+<select id="openCut" aria-label="Open a story"><option value="">Open a story…</option></select>
+</nav>
+<div class="links">
+<a href="scouts/Oddtown-Locations.jpg">Location sheet</a><a href="scouts/Oddtown-On-Board.jpg">Passenger views</a>
+<a href="scouts/Oddtown-Cast.jpg">Cast sheet</a><a href="key/studio/places.json" download>Location JSON</a>
+<a href="README.md">Studio guide</a><a href="SOUND.md">Audio workflow</a>
+</div>
+</header>
+<section aria-label="New projects">
+<h2>New picture projects</h2>
+<p>These cuts open silently. T22 is a review draft awaiting narration.</p>
+<div id="projects"></div>
+</section>
+<section aria-label="Location finder">
+<h2>Find a scene</h2>
+<form onsubmit="return false"><label>Search <input type="search" id="search" placeholder="Train, bank, ferry…"></label>
+<label>Source <select id="filter"><option value="">All locations</option><option value="q1">Q1 additions</option><option>Town map</option><option>Original set</option><option>New set</option><option>Terrain variation</option></select></label>
+<output id="total" aria-live="polite"></output></form>
+<p id="status"></p>
+</section>
+<main id="list"></main>
+<script type="module">
+const byId=id=>document.getElementById(id),search=byId('search'),filter=byId('filter'),list=byId('list');
+const url='key/studio/workbench.html?', cut=byId('openCut');
+function el(tag,text,parent){const e=document.createElement(tag);e.textContent=text;parent.append(e);return e}
+async function get(file){const r=await fetch(file);if(!r.ok)throw Error('Missing '+file);return r.json()}
+async function run(){
+ const [places,stories]=await Promise.all([get('key/studio/places.json'),get('episodes.json')]);
+ const fresh=Object.keys(places).slice(63);
+ for(const s of stories){
+  const draft=s.id==='T22'?' · Draft':'';
+  cut.append(new Option(s.id+' · '+s.title+draft,s.id));
+  if(Number(s.id.slice(1))<22)continue;
+  const a=el('a','',byId('projects'));a.href=url+'project='+s.id;
+  el('small',s.id+draft,a);el('b',s.title,a);
+  el('span',s.frames/60+' s · '+s.shots+' shots · '+s.captions+' captions →',a);
+ }
+ cut.onchange=()=>{if(cut.value)location.href=url+'project='+cut.value};
+ function update(){
+  list.replaceChildren();
+  const q=search.value.toLowerCase().trim(),source=filter.value;
+  const sorted=Object.keys(places).sort((a,b)=>Number(fresh.includes(b))-Number(fresh.includes(a)));
+  for(const id of sorted){
+   const p=places[id],recent=fresh.includes(id);
+   if(source==='q1'?!recent:(source&&p.category!==source))continue;
+   if(q&&![id,id.replaceAll('_',' '),p.label,p.story,p.framing,p.category,p.role].join(' ').toLowerCase().includes(q))continue;
+   const a=el('article','',list),img=el('img','',a);
+   img.src='scouts/'+id+'.jpg';img.alt=p.label;img.width=288;img.height=512;img.loading='lazy';
+   el('small',(recent?'Q1 · ':'')+p.category+' · '+id,a);
+   el('h3',p.label,a);el('p',p.story,a);
+   const d=el('details','',a);
+   el('summary','Blocking and coordinates',d);
+   el('p',p.framing,d);el('code','place = '+JSON.stringify(id),d);
+   el('p','Source anchor ['+p.anchor.join(', ')+']. Actor x from '+p.actorZone.x.join(' to ')+', z from '+p.actorZone.z.join(' to ')+'.',d);
+   el('p','Local eye ['+p.camera.eye.join(', ')+'] toward ['+p.camera.target.join(', ')+']. Field of view '+p.camera.fov+'°.',d);
+   if(p.terrain)el('p','Elevation profile [z, y] '+JSON.stringify(p.terrain.profile),d);
+   if(p.camera.endEye){
+    el('p','End eye ['+p.camera.endEye.join(', ')+'] toward ['+p.camera.endTarget.join(', ')+'].',d);
+    for(const pos of ['start','end']){const i=el('img','',d);i.src='scouts/'+id+'-'+pos+'.jpg';i.alt=pos+' of camera move'}
+   }
+   el('a','Open in workbench →',a).href=url+'new&place='+encodeURIComponent(id);
+  }
+  byId('total').value=list.children.length+' of '+Object.keys(places).length;
+  byId('status').textContent=list.children.length?'':'No matching scenes. Try a shorter search or another source.';
+ }
+ filter.onchange=search.oninput=update;update();
+}
+run().catch(()=>byId('status').textContent='Run a local HTTP server in the complete studio folder as described in README.md.');
+</script>
+</html>
