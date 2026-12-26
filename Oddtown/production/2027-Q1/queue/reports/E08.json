@@ -1,0 +1,11 @@
+{
+  "id": "E08",
+  "status": "ready_for_review",
+  "master": {
+    "file": "E08-Sonic-Needs-You-to-Slow-Down.mp4",
+    "bytes": 76210834,
+    "sha256": "3642be4f453644ea681396f7bdb095ae0a45f46837e3d8320c08f3fcf91a903d",
+    "fps": 60,
+    "frames": 2520
+  }
+}
