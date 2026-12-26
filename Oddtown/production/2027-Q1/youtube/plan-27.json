@@ -1,0 +1,168 @@
+{
+  "channel": "Oddtown",
+  "timezone": "America/Chicago",
+  "episodes": [
+    {
+      "id": "T31",
+      "date": "2027-01-05",
+      "time": "09:00",
+      "title": "The Crust Shortcut"
+    },
+    {
+      "id": "T32",
+      "date": "2027-01-05",
+      "time": "14:00",
+      "title": "Grandma Grew a Chair"
+    },
+    {
+      "id": "T33",
+      "date": "2027-01-05",
+      "time": "19:00",
+      "title": "The Back Page Barked"
+    },
+    {
+      "id": "E12",
+      "date": "2027-01-06",
+      "time": "12:00",
+      "title": "Surge Steals Your Blackout"
+    },
+    {
+      "id": "T35",
+      "date": "2027-01-06",
+      "time": "14:00",
+      "title": "The Mayor’s Good Side"
+    },
+    {
+      "id": "T37",
+      "date": "2027-01-07",
+      "time": "09:00",
+      "title": "I Shrunk the Line"
+    },
+    {
+      "id": "E13",
+      "date": "2027-01-07",
+      "time": "12:00",
+      "title": "Shadow Hears the Squeak"
+    },
+    {
+      "id": "T40",
+      "date": "2027-01-08",
+      "time": "09:00",
+      "title": "I Woke Up on Page Six"
+    },
+    {
+      "id": "E14",
+      "date": "2027-01-08",
+      "time": "12:00",
+      "title": "Sonic Waits for the Green Light"
+    },
+    {
+      "id": "T43",
+      "date": "2027-01-09",
+      "time": "09:00",
+      "title": "The Second Finish Line"
+    },
+    {
+      "id": "E15",
+      "date": "2027-01-09",
+      "time": "12:00",
+      "title": "Knuckles Lifts the Wrong End"
+    },
+    {
+      "id": "T44",
+      "date": "2027-01-09",
+      "time": "14:00",
+      "title": "Baked Fresh Tomorrow"
+    },
+    {
+      "id": "T46",
+      "date": "2027-01-10",
+      "time": "09:00",
+      "title": "I Lost My Bounce"
+    },
+    {
+      "id": "E16",
+      "date": "2027-01-10",
+      "time": "12:00",
+      "title": "Metal Sonic’s First Sick Day"
+    },
+    {
+      "id": "T49",
+      "date": "2027-01-11",
+      "time": "09:00",
+      "title": "The Floor Is Monday"
+    },
+    {
+      "id": "T50",
+      "date": "2027-01-11",
+      "time": "14:00",
+      "title": "I Hired a Puddle"
+    },
+    {
+      "id": "T52",
+      "date": "2027-01-12",
+      "time": "09:00",
+      "title": "The Town’s Smallest Traffic Jam"
+    },
+    {
+      "id": "T54",
+      "date": "2027-01-12",
+      "time": "19:00",
+      "title": "One More Place Setting"
+    },
+    {
+      "id": "T55",
+      "date": "2027-01-13",
+      "time": "09:00",
+      "title": "My Pencil Wrote Back"
+    },
+    {
+      "id": "T58",
+      "date": "2027-01-14",
+      "time": "09:00",
+      "title": "The Loudest Haircut"
+    },
+    {
+      "id": "T59",
+      "date": "2027-01-14",
+      "time": "14:00",
+      "title": "My Lunch Has a Curfew"
+    },
+    {
+      "id": "T60",
+      "date": "2027-01-14",
+      "time": "19:00",
+      "title": "The Snow Angel Quit"
+    },
+    {
+      "id": "T63",
+      "date": "2027-01-15",
+      "time": "19:00",
+      "title": "The Empty Frame Contest"
+    },
+    {
+      "id": "T64",
+      "date": "2027-01-16",
+      "time": "09:00",
+      "title": "My Dentist Found a Pearl"
+    },
+    {
+      "id": "T66",
+      "date": "2027-01-16",
+      "time": "19:00",
+      "title": "Off the Map"
+    },
+    {
+      "id": "T67",
+      "date": "2027-01-17",
+      "time": "09:00",
+      "title": "The Great Sock Migration"
+    },
+    {
+      "id": "T70",
+      "date": "2027-01-18",
+      "time": "09:00",
+      "title": "I Borrowed Dad’s Knees"
+    }
+  ]
+}
