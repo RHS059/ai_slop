@@ -1,0 +1,8 @@
+/scenes/0[123]-*.blend
+/scenes/E03-Angel-Island-and-Egg-Carrier.blend
+/scenes/renders/
+/inputs/
+/build/
+/renders/
+*.blend1
+__pycache__/
