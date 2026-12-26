@@ -128,13 +128,18 @@ def build(source,out):
         if n['name']=='Floor.Square.path':n['translation']=[0,.003,0]
         if n['name']=='Map origin':n['translation']=[0,0,-1.2]
     pack(mod/'places/plaza.glb',g,d)
-    for file in ('attach.py','neutral.py','production.json','episodes.json','block04.mjs','block04extra.mjs','block13.mjs','stage04.json','stage13.json','recast.mjs'):
+    for file in ('neutral.py','sound.py','SOUND.md','production.json'):
+        shutil.copy2(HERE/file,out/file)
+    for file in ('attach.py','episodes.json','block04.mjs','block04extra.mjs','block13.mjs','stage04.json','stage13.json','recast.mjs'):
         if (HERE/file).is_file():shutil.copy2(HERE/file,out/file)
     for candidate in (HERE/'audio/music.wav',HERE.parent/'audio/neutral/music.wav'):
         if candidate.is_file():
             (out/'audio').mkdir(exist_ok=True)
             shutil.copy2(candidate,out/'audio/music.wav')
             break
+    if (HERE/'audio/caper.wav').is_file():
+        (out/'audio').mkdir(exist_ok=True)
+        shutil.copy2(HERE/'audio/caper.wav',out/'audio/caper.wav')
     if (HERE/'scouts').is_dir():shutil.copytree(HERE/'scouts',out/'scouts')
     for name in ('compile.mjs','block.mjs','stage.json','masters.json','release.py','render.py','scout.mjs','build.py','grade.py','places.json'):
         if (HERE/name).is_file():shutil.copy2(HERE/name,out/name)

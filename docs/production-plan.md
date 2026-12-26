@@ -14,7 +14,7 @@ Build one modular living room with a couch, doorway, and table. Set three camera
 |---|---|---|---|
 | Reference research | Scout skill | Timestamped transcript, separate visual notes, post metrics, abstract beat map | Tag gaps in speech recognition. No source dialogue, models, or voices enter the writing packet. |
 | Script and editorial | Astra director | Original premise, character goals, two cut lengths, timed beat list | New setup, escalation and ending. Hook is clear in the first shot; each beat changes the situation. |
-| Voice | Audio job | One WAV per line, measured durations, full dialogue track | Kokoro first. Try Chatterbox only if acting sounds flat. Use allowed voices; do not clone the reference creators. |
+| Voice | Audio job | One WAV per line, measured durations, full dialogue track | For all new Oddtown Shorts follow [the Sound workflow](../Oddtown/production/everyday/SOUND.md) and keep approved voices. For other projects use Kokoro first and try Chatterbox only if acting sounds flat. Use allowed voices; do not clone the reference creators. |
 | Shot planning | Astra director | Shot list with frame ranges, camera, actions, expressions, props and sound cues | Plan against actual WAV lengths. Give reaction beats time; do not cut only when the speaker changes. |
 | Blender assembly | Codex tools + Astra animation | Editable Blender scene, camera markers, per-shot preview frames, test log | No missing IDs, visual continuity, clear eyelines, no obvious clipping, and clean silhouettes in 9:16. |
 | Independent review | QA pass | Timestamped issues tagged story, motion, audio, or export | Review the first two seconds, first reversal and payoff at phone size. Send only failed work back to its owner. |

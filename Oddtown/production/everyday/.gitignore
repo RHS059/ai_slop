@@ -1,0 +1,5 @@
+# Private audio working copies
+__pycache__/
+audio/*.wav
+*.dat
+sound.json

@@ -2,9 +2,13 @@
 
 Use [the everyday studio](everyday/README.md) for new episodes. [Browse 63 location scouts](everyday/scouts/Oddtown-Locations.jpg) before writing, then select the [place](everyday/places.json) that supports each action. Establish both the crest and the destination before filming a downhill chase. Keep the district gate and key desk exclusive to key stories. Ordinary clothes and streets are the default. Add snow, holiday dressing or a calendar prop only when the plot needs it.
 
+## Sound for every new Short
+
+Follow [the Sound workflow](everyday/SOUND.md) for every new In This Town and Eggman release. Use a new audible Sound cue in each episode and keep the approved voices and score. The current mixer and mux check the source files. Use these scripts even when editing in an older studio ZIP.
+
 ## Default music
 
-Use the [drumless Oddtown theme](https://drive.google.com/file/d/1dBQpR4BlkskTcOYL-nM-rHHeSBCzvnkd/view) for all new episodes. The arrangement contains keys, pad and sub. Keep kick, snare and sleigh bells out of the default. A winter story still uses this score. Reserve the Christmas arrangement for an explicit request.
+Use the [drumless Oddtown theme](https://drive.google.com/file/d/1dBQpR4BlkskTcOYL-nM-rHHeSBCzvnkd/view) for all new In This Town episodes. The arrangement contains keys, pad and sub. Keep kick, snare and sleigh bells out of the default. A winter story still uses this score. Reserve the Christmas arrangement for an explicit request.
 
 - [Approved 49-second bed and source session](https://drive.google.com/file/d/1AUeUHMk5HskdThVV2ywmA3uRBhEO_R3_/view)
 - [Score](audio/neutral/score.py) and [stem export](audio/neutral/stems.py)

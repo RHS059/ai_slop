@@ -2,6 +2,7 @@
 from pathlib import Path
 import hashlib, json, subprocess as sp, re, argparse, wave
 import numpy as np
+import sound
 from scipy.ndimage import maximum_filter1d, gaussian_filter1d
 from scipy.signal import butter, sosfilt
 ROOT=Path(__file__).resolve().parent
@@ -49,14 +50,16 @@ def duck_music(music,v,tag,adjust):
  return mus
 
 def produce(tag,src,dst,custom=None):
- bed=custom or ROOT/CFG['source']
- if not custom and sha(bed)!=CFG['sha256']:raise ValueError('Wrong default score. Use the verified drumless 49 s music.wav.')
+ data=sound.load(tag,src)
+ preset=CFG['eggman'] if tag.startswith('E') else CFG
+ bed=custom or ROOT/preset['source']
+ if not custom:sound.checked(bed,preset['sha256'])
  dst.mkdir(exist_ok=True,parents=True)
  if (dst/'mix.wav').exists():raise FileExistsError('Choose a fresh folder for the new mix.')
  v=read(src/'Voice.flac',1);fx=read(src/'Effects.flac')
  if len(v)!=len(fx):raise ValueError('Trim or pad both stems to the picture duration.')
- audio=read(bed)
- if len(audio)<len(v):raise ValueError('Supply a longer score with --music or use the approved seamless loop for an extended edit.')
+ audio=read(bed) if not any(c['role']=='music' for c in data['cues']) else None
+ v,fx,audio=sound.apply(tag,src,data,v,fx,audio,custom)
  pad=(-len(v))%480
  if pad:
   padded=np.pad(v,((0,pad),(0,0)))
@@ -77,7 +80,7 @@ def produce(tag,src,dst,custom=None):
  lu,tp=measure(wav)
 
  if not (-16.2<=lu<=-14 and tp<=-1.5):raise ValueError('Review loudness and peak before release.')
- result=dict(id=tag,sha256=sha(wav),audio_samples=len(v),frames=round(len(v)*60/S),fps=60,music_sha256=sha(bed),lufs=lu,true_peak=tp,duck_db=3.7,fade_samples=min(40000,len(v)))
+ result=dict(id=tag,sound=sound.receipt(src,data),sha256=sha(wav),audio_samples=len(v),frames=round(len(v)*60/S),fps=60,music_sha256=sha(bed),lufs=lu,true_peak=tp,duck_db=3.7,fade_samples=min(40000,len(v)))
  (dst/'audio-ready.json').write_text(json.dumps(result,indent=2)+'\n')
  print(result)
 

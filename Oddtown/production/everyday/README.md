@@ -40,12 +40,9 @@ Use the drumless Oddtown arrangement for new cuts. Its lead, pad and sub have no
 - [Score script](https://github.com/RHS059/ai_slop/blob/main/Oddtown/production/audio/neutral/score.py) and [stem export](https://github.com/RHS059/ai_slop/blob/main/Oddtown/production/audio/neutral/stems.py)
 - [Default settings](production.json) and [episode mixer](neutral.py)
 
-The private studio ZIP includes the default score at `audio/music.wav`. For a repository build, place `music.wav` from the approved session beside the score script before building or copy it to `audio/music.wav` in the built studio afterwards. The mixer verifies the SHA-256 of the default recording. For new episodes, supply dry mono `Voice.flac` and stereo `Effects.flac` in a folder, both at 48 kHz with the same duration. Use the original dry stems for this command. For a fresh episode named T22, run this in the studio.
+## Sound for new episodes
 
-```sh
-python3 -m pip install -r requirements.txt
-python3 neutral.py T22 ./inputs/T22 ./week/T22
-```
+Follow [the shared Sound workflow](SOUND.md) before mixing each new Short. The current mixer requires the original Sound takes and a private episode manifest. The checked mux verifies the mastered audio before combining it with the picture. For older studio ZIPs use the current scripts from this checkout. Use the commands below only for rebuilding and restoring the existing cuts.
 
 ## Rebuild from version control
 

@@ -9,5 +9,10 @@
   "seasonal_music": false,
   "score_source": "https://github.com/RHS059/ai_slop/blob/main/Oddtown/production/audio/neutral/score.py",
   "stem_source": "https://github.com/RHS059/ai_slop/blob/main/Oddtown/production/audio/neutral/stems.py",
-  "session": "https://drive.google.com/file/d/1AUeUHMk5HskdThVV2ywmA3uRBhEO_R3_/view"
+  "session": "https://drive.google.com/file/d/1AUeUHMk5HskdThVV2ywmA3uRBhEO_R3_/view",
+  "eggman": {
+    "default_score": "Eggman • original caper score",
+    "source": "audio/caper.wav",
+    "sha256": "a4eb089cd47095eab6d15d1db01b0edaa56015c1d1629ef45b59d676744522b1"
+  }
 }
