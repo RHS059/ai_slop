@@ -1,1 +1,14 @@
-{"id":"E15","status":"in_progress"}
+{
+  "id": "E15",
+  "status": "blocked",
+  "master": {
+    "file": "E15-Knuckles-Lifts-the-Wrong-End.mp4",
+    "bytes": 62809261,
+    "frames": 2520,
+    "fps": 60,
+    "sha256": "2df98257a8caf7a7be3c21c06d2ea7e30ddabbc1f0344ce27e82588ccbfa8995"
+  },
+  "blockers": [
+    "youtube_daily_limit"
+  ]
+}

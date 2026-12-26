@@ -1,0 +1,10 @@
+{
+  "id": "E15",
+  "date": "2027-01-09",
+  "time": "12:00",
+  "timezone": "America/Chicago",
+  "status": "awaiting_upload",
+  "reason": "youtube_daily_limit",
+  "earliest_attempt": "2026-12-27T12:35:00-06:00",
+  "master_sha256": "2df98257a8caf7a7be3c21c06d2ea7e30ddabbc1f0344ce27e82588ccbfa8995"
+}

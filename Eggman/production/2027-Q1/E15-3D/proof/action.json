@@ -1,0 +1,200 @@
+{
+  "frames": 2520,
+  "minimumContrast": 45.73,
+  "stillFrames": 0,
+  "captionsChecked": 24,
+  "shots": [
+    {
+      "shot": "A simple favor",
+      "startFrame": 0,
+      "endExclusive": 87,
+      "minimumContrast": 57.036,
+      "maximumMovement": 4.297,
+      "changeAtCut": null
+    },
+    {
+      "shot": "Volunteer",
+      "startFrame": 87,
+      "endExclusive": 184,
+      "minimumContrast": 68.344,
+      "maximumMovement": 3.155,
+      "changeAtCut": 87.697
+    },
+    {
+      "shot": "One piano",
+      "startFrame": 184,
+      "endExclusive": 325,
+      "minimumContrast": 69.218,
+      "maximumMovement": 2.035,
+      "changeAtCut": 70.576
+    },
+    {
+      "shot": "The heavy end",
+      "startFrame": 325,
+      "endExclusive": 437,
+      "minimumContrast": 57.279,
+      "maximumMovement": 3.373,
+      "changeAtCut": 71.955
+    },
+    {
+      "shot": "Find a grip",
+      "startFrame": 437,
+      "endExclusive": 540,
+      "minimumContrast": 70.119,
+      "maximumMovement": 3.946,
+      "changeAtCut": 76.66
+    },
+    {
+      "shot": "Heave",
+      "startFrame": 540,
+      "endExclusive": 649,
+      "minimumContrast": 66.214,
+      "maximumMovement": 3.725,
+      "changeAtCut": 49.781
+    },
+    {
+      "shot": "The music room",
+      "startFrame": 649,
+      "endExclusive": 765,
+      "minimumContrast": 55.454,
+      "maximumMovement": 2.794,
+      "changeAtCut": 65.428
+    },
+    {
+      "shot": "Held high",
+      "startFrame": 765,
+      "endExclusive": 835,
+      "minimumContrast": 59.456,
+      "maximumMovement": 1.416,
+      "changeAtCut": 63.082
+    },
+    {
+      "shot": "Level keys",
+      "startFrame": 835,
+      "endExclusive": 929,
+      "minimumContrast": 68.876,
+      "maximumMovement": 2.41,
+      "changeAtCut": 65.817
+    },
+    {
+      "shot": "The gap",
+      "startFrame": 929,
+      "endExclusive": 1011,
+      "minimumContrast": 52.982,
+      "maximumMovement": 1.568,
+      "changeAtCut": 60.081
+    },
+    {
+      "shot": "Crawl",
+      "startFrame": 1011,
+      "endExclusive": 1107,
+      "minimumContrast": 63.89,
+      "maximumMovement": 5.046,
+      "changeAtCut": 55.729
+    },
+    {
+      "shot": "Find the bolts",
+      "startFrame": 1107,
+      "endExclusive": 1185,
+      "minimumContrast": 57.947,
+      "maximumMovement": 6.377,
+      "changeAtCut": 62.728
+    },
+    {
+      "shot": "The first bolt",
+      "startFrame": 1185,
+      "endExclusive": 1286,
+      "minimumContrast": 59.011,
+      "maximumMovement": 12.753,
+      "changeAtCut": 61.299
+    },
+    {
+      "shot": "Just one more",
+      "startFrame": 1286,
+      "endExclusive": 1362,
+      "minimumContrast": 60.474,
+      "maximumMovement": 6.496,
+      "changeAtCut": 76.444
+    },
+    {
+      "shot": "The last bolt",
+      "startFrame": 1362,
+      "endExclusive": 1478,
+      "minimumContrast": 49.564,
+      "maximumMovement": 15.944,
+      "changeAtCut": 63.641
+    },
+    {
+      "shot": "Free",
+      "startFrame": 1478,
+      "endExclusive": 1575,
+      "minimumContrast": 57.205,
+      "maximumMovement": 2.658,
+      "changeAtCut": 109.077
+    },
+    {
+      "shot": "One key",
+      "startFrame": 1575,
+      "endExclusive": 1669,
+      "minimumContrast": 63.182,
+      "maximumMovement": 3.369,
+      "changeAtCut": 71.5
+    },
+    {
+      "shot": "Set it down",
+      "startFrame": 1669,
+      "endExclusive": 1792,
+      "minimumContrast": 59.632,
+      "maximumMovement": 3.43,
+      "changeAtCut": 103.543
+    },
+    {
+      "shot": "The front door",
+      "startFrame": 1792,
+      "endExclusive": 1901,
+      "minimumContrast": 68.024,
+      "maximumMovement": 4.548,
+      "changeAtCut": 75.722
+    },
+    {
+      "shot": "Contact",
+      "startFrame": 1901,
+      "endExclusive": 2031,
+      "minimumContrast": 53.06,
+      "maximumMovement": 8.32,
+      "changeAtCut": 79.337
+    },
+    {
+      "shot": "Low C",
+      "startFrame": 2031,
+      "endExclusive": 2129,
+      "minimumContrast": 45.73,
+      "maximumMovement": 2.71,
+      "changeAtCut": 50.116
+    },
+    {
+      "shot": "Try again",
+      "startFrame": 2129,
+      "endExclusive": 2246,
+      "minimumContrast": 66.615,
+      "maximumMovement": 1.306,
+      "changeAtCut": 97.326
+    },
+    {
+      "shot": "A doorbell",
+      "startFrame": 2246,
+      "endExclusive": 2385,
+      "minimumContrast": 65.421,
+      "maximumMovement": 7.083,
+      "changeAtCut": 81.811
+    },
+    {
+      "shot": "Encore",
+      "startFrame": 2385,
+      "endExclusive": 2520,
+      "minimumContrast": 53.481,
+      "maximumMovement": 2.065,
+      "changeAtCut": 89.459
+    }
+  ]
+}
