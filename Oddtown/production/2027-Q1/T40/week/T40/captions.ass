@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.12,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:01.12,0:00:01.82,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}YOU {\c&H004BD9FF&}WAKE{\c&H00FFFFFF&} UP
+Dialogue: 0,0:00:01.82,0:00:02.58,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WHEREVER YOUR
+Dialogue: 0,0:00:02.58,0:00:05.47,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}BOOKMARK{\c&H00FFFFFF&} IS.
+Dialogue: 0,0:00:05.47,0:00:06.08,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}MINE WAS
+Dialogue: 0,0:00:06.08,0:00:08.48,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN A {\c&H004BD9FF&}COOKBOOK{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:08.48,0:00:09.35,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I DODGE A
+Dialogue: 0,0:00:09.35,0:00:10.18,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}ROLLING PIN{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.18,0:00:12.88,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ON {\c&H004BD9FF&}PAGE{\c&H00FFFFFF&} {\c&H004BD9FF&}SIX{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:12.88,0:00:13.23,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THERE’S
+Dialogue: 0,0:00:13.23,0:00:15.68,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}OUR {\c&H004BD9FF&}FRIDGE{\c&H00FFFFFF&}!
+Dialogue: 0,0:00:15.68,0:00:16.63,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I SLIDE MY
+Dialogue: 0,0:00:16.63,0:00:17.45,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}BOOKMARK{\c&H00FFFFFF&} INTO
+Dialogue: 0,0:00:17.45,0:00:18.27,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}A {\c&H004BD9FF&}PICTURE{\c&H00FFFFFF&} OF
+Dialogue: 0,0:00:18.27,0:00:19.08,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}HOME{\c&H00FFFFFF&} ON THE
+Dialogue: 0,0:00:19.08,0:00:19.63,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}FRIDGE{\c&H00FFFFFF&} AND
+Dialogue: 0,0:00:19.63,0:00:22.42,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}CLOSE MY {\c&H004BD9FF&}EYES{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:22.42,0:00:23.13,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I {\c&H004BD9FF&}WAKE{\c&H00FFFFFF&} UP
+Dialogue: 0,0:00:23.13,0:00:25.83,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN OUR {\c&H004BD9FF&}KITCHEN{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:25.83,0:00:26.77,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}DAD{\c&H00FFFFFF&} FLIPS
+Dialogue: 0,0:00:26.77,0:00:30.22,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}HIS {\c&H004BD9FF&}PANCAKE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:30.22,0:00:30.98,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}PAGE{\c&H00FFFFFF&} {\c&H004BD9FF&}SEVEN{\c&H00FFFFFF&}’S
+Dialogue: 0,0:00:30.98,0:00:31.48,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}STUCK TO
+Dialogue: 0,0:00:31.48,0:00:36.98,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE {\c&H004BD9FF&}BOTTOM{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:36.98,0:00:37.67,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WHAT {\c&H004BD9FF&}PAGE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:37.67,0:00:38.20,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WOULD YOU
+Dialogue: 0,0:00:38.20,0:00:40.00,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}SLEEP{\c&H00FFFFFF&} ON?

@@ -1,0 +1,19 @@
+{
+  "episode": "T40",
+  "title": "I Woke Up on Page Six",
+  "seconds": 40,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "capture": [
+    540,
+    960
+  ],
+  "frames": 2400,
+  "shots": 18,
+  "captions": 27,
+  "renderer": "Oddtown Three.js r180",
+  "sha256": "6db16fb0abd0efadc858e6a9edf494944b6ec09026464eb7f20546035cc3cfae",
+  "bytes": 19532604,
+  "file": "T40-I-Woke-Up-on-Page-Six.mp4"
+}

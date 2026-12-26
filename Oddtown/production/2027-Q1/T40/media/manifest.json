@@ -1,0 +1,27 @@
+{
+  "file": "T40-I-Woke-Up-on-Page-Six.mp4",
+  "bytes": 19532604,
+  "sha256": "6db16fb0abd0efadc858e6a9edf494944b6ec09026464eb7f20546035cc3cfae",
+  "parts": [
+    {
+      "name": "T40-I-Woke-Up-on-Page-Six.mp4.001",
+      "bytes": 6000000,
+      "sha256": "177defa8be256c488d6ac69ae360ad9302690c47c42aee3dd520fb474608fcb9"
+    },
+    {
+      "name": "T40-I-Woke-Up-on-Page-Six.mp4.002",
+      "bytes": 6000000,
+      "sha256": "0a5a331170d70ee6e86b0d26e43ad7f0360e315da4c387b2850aceaac1f054e3"
+    },
+    {
+      "name": "T40-I-Woke-Up-on-Page-Six.mp4.003",
+      "bytes": 6000000,
+      "sha256": "2ed4a7ac9dcd693a3ac208d8d7141753c01a94b3defb4f06f76fd32f4ebd8d17"
+    },
+    {
+      "name": "T40-I-Woke-Up-on-Page-Six.mp4.004",
+      "bytes": 1532604,
+      "sha256": "5cd465030698ba1f4d9ddcaa44d40e034a470423d7cb23ae3bede3e6523d9e3d"
+    }
+  ]
+}
