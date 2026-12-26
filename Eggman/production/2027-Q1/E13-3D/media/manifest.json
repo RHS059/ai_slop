@@ -1,0 +1,57 @@
+{
+  "file": "E13-Shadow-Hears-the-Squeak.mp4",
+  "bytes": 58537247,
+  "sha256": "e62aa1d51b90be6fd4358d776d8edf266478e484ec4388fbfa28728a73b0a50f",
+  "parts": [
+    {
+      "name": "E13-Shadow-Hears-the-Squeak.mp4.001",
+      "bytes": 6000000,
+      "sha256": "a095dbe85866fd9e3ea6ef85f6a0a08425602906b49adb0d62c2a5e5e4a58939"
+    },
+    {
+      "name": "E13-Shadow-Hears-the-Squeak.mp4.002",
+      "bytes": 6000000,
+      "sha256": "d13ac078b917790edd7904056c68896b038524c98b1a9762f6c195cbb21f5c67"
+    },
+    {
+      "name": "E13-Shadow-Hears-the-Squeak.mp4.003",
+      "bytes": 6000000,
+      "sha256": "84666923fe22c49e3a179e60ecb3d2e2d137e68919179348b82a5d8a354a7678"
+    },
+    {
+      "name": "E13-Shadow-Hears-the-Squeak.mp4.004",
+      "bytes": 6000000,
+      "sha256": "ba7f3f2ac8ef2cdc063b6c1d90596e6bf8000bd860d369c4ef923a1a5f361143"
+    },
+    {
+      "name": "E13-Shadow-Hears-the-Squeak.mp4.005",
+      "bytes": 6000000,
+      "sha256": "38e7144a7ef88778d873455d830453b38baa93ae78ff2273f7367b433415f5b1"
+    },
+    {
+      "name": "E13-Shadow-Hears-the-Squeak.mp4.006",
+      "bytes": 6000000,
+      "sha256": "b7effe30ac44284e53670f77baa7a28ab9c9a1df05fc8883acf14794d462aa3b"
+    },
+    {
+      "name": "E13-Shadow-Hears-the-Squeak.mp4.007",
+      "bytes": 6000000,
+      "sha256": "c0334d9ef247ad32c5adc52b2f50ebd56c0e62839a0b5f8a57bfd73a8da08bfd"
+    },
+    {
+      "name": "E13-Shadow-Hears-the-Squeak.mp4.008",
+      "bytes": 6000000,
+      "sha256": "9f0f10c943ad95bc94777f3dda712d13dd8d4d56160ec18613588907c71c0ffb"
+    },
+    {
+      "name": "E13-Shadow-Hears-the-Squeak.mp4.009",
+      "bytes": 6000000,
+      "sha256": "949dbe0e7d51f4168cc070f38c21abe65ee4bbc578726dd2d1f6c395742861a0"
+    },
+    {
+      "name": "E13-Shadow-Hears-the-Squeak.mp4.010",
+      "bytes": 4537247,
+      "sha256": "91beffa5cba36d0ccc183325ac36b8fcca8287d3810d329aa8c9f3675c7ef577"
+    }
+  ]
+}

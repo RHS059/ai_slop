@@ -1,0 +1,35 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.40,Town,,0,0,0,,{\an5\pos(511,1530)\fs61}YOU’RE DOCTOR EGGMAN.
+Dialogue: 0,0:00:01.57,0:00:02.41,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}{\c&H004BD9FF&}SHADOW{\c&H00FFFFFF&} FOUND
+Dialogue: 0,0:00:02.41,0:00:03.81,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}THE ONE {\c&H004BD9FF&}NOISY STEP{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.81,0:00:04.89,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}IN YOUR {\c&H004BD9FF&}SECRET{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.89,0:00:05.41,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}{\c&H004BD9FF&}ENTRANCE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:06.30,0:00:06.90,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}HE WALKS {\c&H004BD9FF&}UP{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.90,0:00:07.54,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}AND {\c&H004BD9FF&}DOWN{\c&H00FFFFFF&} IT.
+Dialogue: 0,0:00:09.69,0:00:11.05,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}YOU {\c&H004BD9FF&}OIL{\c&H00FFFFFF&} THE HINGES.
+Dialogue: 0,0:00:12.73,0:00:14.17,Town,,0,0,0,,{\an5\pos(511,1530)\fs59}YOU PUT A {\c&H004BD9FF&}NEW BOARD{\c&H00FFFFFF&} IN.
+Dialogue: 0,0:00:15.57,0:00:16.66,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}YOU TAKE THE {\c&H004BD9FF&}WHOLE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.66,0:00:17.41,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}STAIRCASE {\c&H004BD9FF&}APART{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:19.72,0:00:20.51,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}{\c&H004BD9FF&}SHADOW{\c&H00FFFFFF&} STEPS
+Dialogue: 0,0:00:20.51,0:00:21.64,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}ONTO THE {\c&H004BD9FF&}CONCRETE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:23.10,0:00:23.90,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}THE {\c&H004BD9FF&}SQUEAK{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.90,0:00:24.78,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}FOLLOWS HIM.
+Dialogue: 0,0:00:25.65,0:00:26.66,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}YOU PEEL A TINY
+Dialogue: 0,0:00:26.66,0:00:27.29,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}{\c&H004BD9FF&}RUBBER DUCK{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.29,0:00:28.13,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}OFF HIS {\c&H004BD9FF&}HEEL{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:29.94,0:00:30.65,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}HE SETS IT
+Dialogue: 0,0:00:30.65,0:00:31.74,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}ON THE {\c&H004BD9FF&}BARE FLOOR{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:33.08,0:00:34.36,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}AND STEPS ON IT
+Dialogue: 0,0:00:34.36,0:00:34.81,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}{\c&H004BD9FF&}AGAIN{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:35.58,0:00:36.44,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}WOULD YOU GIVE THE
+Dialogue: 0,0:00:36.44,0:00:37.34,Town,,0,0,0,,{\an5\pos(511,1530)\fs63}{\c&H004BD9FF&}DUCK{\c&H00FFFFFF&} BACK TO SHADOW?

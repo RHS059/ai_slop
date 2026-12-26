@@ -1,1 +1,14 @@
-{"id":"E13","status":"in_progress"}
+{
+  "id": "E13",
+  "status": "blocked",
+  "master": {
+    "file": "E13-Shadow-Hears-the-Squeak.mp4",
+    "bytes": 58537247,
+    "frames": 2340,
+    "fps": 60,
+    "sha256": "e62aa1d51b90be6fd4358d776d8edf266478e484ec4388fbfa28728a73b0a50f"
+  },
+  "blockers": [
+    "youtube_daily_limit"
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "frames": 2340,
+  "minimumContrast": 40.48,
+  "stillFrames": 0,
+  "captionsChecked": 24,
+  "shots": [
+    {
+      "shot": "Vibration",
+      "startFrame": 0,
+      "endExclusive": 89,
+      "minimumContrast": 52.634,
+      "maximumMovement": 16.972,
+      "changeAtCut": null
+    },
+    {
+      "shot": "The intruder",
+      "startFrame": 89,
+      "endExclusive": 186,
+      "minimumContrast": 56.076,
+      "maximumMovement": 6.596,
+      "changeAtCut": 56.43
+    },
+    {
+      "shot": "Secret entrance",
+      "startFrame": 186,
+      "endExclusive": 273,
+      "minimumContrast": 48.287,
+      "maximumMovement": 2.693,
+      "changeAtCut": 49.817
+    },
+    {
+      "shot": "The culprit",
+      "startFrame": 273,
+      "endExclusive": 367,
+      "minimumContrast": 54.99,
+      "maximumMovement": 14.632,
+      "changeAtCut": 55.504
+    },
+    {
+      "shot": "Up",
+      "startFrame": 367,
+      "endExclusive": 454,
+      "minimumContrast": 48.002,
+      "maximumMovement": 4.237,
+      "changeAtCut": 49.256
+    },
+    {
+      "shot": "And down",
+      "startFrame": 454,
+      "endExclusive": 560,
+      "minimumContrast": 49.111,
+      "maximumMovement": 6.082,
+      "changeAtCut": 46.476
+    },
+    {
+      "shot": "Routine maintenance",
+      "startFrame": 560,
+      "endExclusive": 625,
+      "minimumContrast": 46.982,
+      "maximumMovement": 14.74,
+      "changeAtCut": 50.07
+    },
+    {
+      "shot": "One drop",
+      "startFrame": 625,
+      "endExclusive": 758,
+      "minimumContrast": 43.022,
+      "maximumMovement": 5.311,
+      "changeAtCut": 49.46
+    },
+    {
+      "shot": "Replacement",
+      "startFrame": 758,
+      "endExclusive": 859,
+      "minimumContrast": 42.659,
+      "maximumMovement": 7.704,
+      "changeAtCut": 34.838
+    },
+    {
+      "shot": "Test",
+      "startFrame": 859,
+      "endExclusive": 932,
+      "minimumContrast": 50.765,
+      "maximumMovement": 5.024,
+      "changeAtCut": 31.899
+    },
+    {
+      "shot": "Railing",
+      "startFrame": 932,
+      "endExclusive": 1037,
+      "minimumContrast": 49.022,
+      "maximumMovement": 2.513,
+      "changeAtCut": 48.37
+    },
+    {
+      "shot": "Dismantle",
+      "startFrame": 1037,
+      "endExclusive": 1167,
+      "minimumContrast": 40.48,
+      "maximumMovement": 2.524,
+      "changeAtCut": 26.036
+    },
+    {
+      "shot": "The landing",
+      "startFrame": 1167,
+      "endExclusive": 1283,
+      "minimumContrast": 50.59,
+      "maximumMovement": 4.02,
+      "changeAtCut": 36.312
+    },
+    {
+      "shot": "Concrete",
+      "startFrame": 1283,
+      "endExclusive": 1370,
+      "minimumContrast": 56.6,
+      "maximumMovement": 5.265,
+      "changeAtCut": 46.008
+    },
+    {
+      "shot": "You heard it",
+      "startFrame": 1370,
+      "endExclusive": 1448,
+      "minimumContrast": 53.152,
+      "maximumMovement": 7.851,
+      "changeAtCut": 62.626
+    },
+    {
+      "shot": "Trace the sound",
+      "startFrame": 1448,
+      "endExclusive": 1536,
+      "minimumContrast": 56.934,
+      "maximumMovement": 10.279,
+      "changeAtCut": 47.46
+    },
+    {
+      "shot": "Lift the heel",
+      "startFrame": 1536,
+      "endExclusive": 1633,
+      "minimumContrast": 63.781,
+      "maximumMovement": 4.992,
+      "changeAtCut": 59.146
+    },
+    {
+      "shot": "Peel",
+      "startFrame": 1633,
+      "endExclusive": 1706,
+      "minimumContrast": 60.155,
+      "maximumMovement": 10.798,
+      "changeAtCut": 66.392
+    },
+    {
+      "shot": "A duck",
+      "startFrame": 1706,
+      "endExclusive": 1791,
+      "minimumContrast": 51.275,
+      "maximumMovement": 5.32,
+      "changeAtCut": 41.527
+    },
+    {
+      "shot": "Hand off",
+      "startFrame": 1791,
+      "endExclusive": 1877,
+      "minimumContrast": 47.997,
+      "maximumMovement": 6.496,
+      "changeAtCut": 31.535
+    },
+    {
+      "shot": "Deliberate placement",
+      "startFrame": 1877,
+      "endExclusive": 1978,
+      "minimumContrast": 50.595,
+      "maximumMovement": 3.9,
+      "changeAtCut": 33.317
+    },
+    {
+      "shot": "He knows",
+      "startFrame": 1978,
+      "endExclusive": 2057,
+      "minimumContrast": 58.423,
+      "maximumMovement": 6.363,
+      "changeAtCut": 47.754
+    },
+    {
+      "shot": "Again",
+      "startFrame": 2057,
+      "endExclusive": 2153,
+      "minimumContrast": 62.294,
+      "maximumMovement": 15.233,
+      "changeAtCut": 63.977
+    },
+    {
+      "shot": "Whose duck",
+      "startFrame": 2153,
+      "endExclusive": 2340,
+      "minimumContrast": 50.551,
+      "maximumMovement": 2.319,
+      "changeAtCut": 60.178
+    }
+  ]
+}
