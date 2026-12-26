@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oddtown | Location scouts</title>
+<style>
+:root{color-scheme:dark;background:#132229;color:#ebf8f5;font:16px/1.47 system-ui,sans-serif}body{padding:3vw;max-width:1510px;margin:auto}h1{font-size:clamp(32px,4.5vw,66px);margin:.35em 0 0;line-height:1.1;letter-spacing:-.05em}h2{font-size:1.24rem;line-height:1.15;margin:6px 0 0}header{font-size:14px;text-transform:uppercase;letter-spacing:.15em;color:#fed177;font-weight:750}p{margin:.58rem 0}a{color:#77e5cb}nav,form{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center}nav{margin:1.5rem 0}nav a,article a:last-child,select,input{background:#243b44;border-radius:7px;padding:9px 14px;text-decoration:none;font:inherit;border:1px solid transparent}a:hover,a:focus{color:#fed177}nav a:first-child{background:#fed177;color:#15262c;font-weight:700}select,input{border-color:#536c73}form label{display:flex;gap:9px;align-items:center;flex-wrap:wrap}main{display:grid;gap:1.15rem;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));margin:1.3rem 0}article{padding:14px;border-radius:14px;background:#1c3139;display:flex;flex-direction:column;gap:6px}article img{display:block;width:100%;max-width:288px;height:auto;margin:auto;border-radius:8px}article a:last-child{display:block;font-weight:700;text-align:center;margin-top:auto}small,details{font-size:.87rem;color:#c2d5da}small{margin-top:5px}details{margin-bottom:1em}details p,code{overflow-wrap:anywhere}summary{cursor:pointer;color:#77e5cb}#total{color:#fed177}
+</style>
+<header>Oddtown &nbsp; / &nbsp; Production studio</header>
+<h1>Find the scene</h1>
+<p>Choose where the action happens before writing the beat. Open any scout with its actor, camera and lighting already placed.</p>
+<nav>
+ <a href="key/studio/workbench.html?project=tour">Watch the location tour</a>
+ <a href="key/studio/workbench.html?project=T01">T01 · Newspaper</a>
+ <a href="key/studio/workbench.html?project=T02">T02 · Ten-step tax</a>
+ <a href="key/studio/workbench.html?project=T03">T03 · Chair</a>
+ <a href="key/studio/places.json" download>JSON</a>
+ <a href="scouts/Oddtown-Locations.jpg">Contact sheet</a>
+</nav>
+<form onsubmit="return false"><label>Search <input id="search" type="search" placeholder="e.g. meal, bank, chase"></label>
+<label>Source <select id="filter"><option value="">All locations</option><option>Town map</option><option>Original set</option><option>New set</option><option>Terrain variation</option></select></label><output id="total"></output></form>
+<main id="list"></main>
+<script type="module">
+const byId=id=>document.getElementById(id),search=byId('search'),filter=byId('filter'),list=byId('list');
+const places=await fetch('./key/studio/places.json').then(r=>r.json());
+function el(tag,text,parent){const elem=document.createElement(tag);elem.textContent=text;parent.append(elem);return elem}
+function update(){
+ list.replaceChildren();
+ const query=search.value.toLowerCase().trim();
+ for(const [id,p] of Object.entries(places)){
+  if(filter.value&&p.category!==filter.value)continue;
+  if(query&&![id,p.label,p.story,p.framing,p.category].join(' ').toLowerCase().includes(query))continue;
+  const a=el('article','',list),img=el('img','',a);
+  img.src='scouts/'+id+'.jpg';img.alt=p.label;img.width=288;img.height=512;
+  el('small',p.category+' · '+(p.source==='new'?'authored':p.source+'.glb'),a);
+  el('h2',p.label,a);el('p',p.story,a);
+  const d=el('details','',a);
+  el('summary','Blocking and coordinates',d);
+  el('p',p.framing,d);el('code','place = '+JSON.stringify(id),d);
+  el('p','Source anchor ['+p.anchor.join(', ')+']. Actor x from '+p.actorZone.x.join(' to ')+', z from '+p.actorZone.z.join(' to ')+'.',d);
+  el('p','Local eye ['+p.camera.eye.join(', ')+'] toward ['+p.camera.target.join(', ')+']. Field of view '+p.camera.fov+'°.',d);
+  if(p.terrain)el('p','Elevation profile [z, y] '+JSON.stringify(p.terrain.profile),d);
+  if(p.camera.endEye){
+   el('p','End eye ['+p.camera.endEye.join(', ')+'] toward ['+p.camera.endTarget.join(', ')+'].',d);
+   for(const pos of ['start','end']){const i=el('img','',d);i.src='scouts/'+id+'-'+pos+'.jpg';i.alt=pos+' of camera move'}
+  }
+  const link=el('a','Open in workbench →',a);link.href='key/studio/workbench.html?new&place='+encodeURIComponent(id);
+ }
+ byId('total').value=list.children.length+' of '+Object.keys(places).length;
+}
+filter.onchange=search.oninput=update;update();
+</script>
+</html>

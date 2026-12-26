@@ -1,0 +1,45 @@
+{
+  "id": "T01",
+  "title": "Tomorrow I Go Missing",
+  "fps": 60,
+  "duration": 44,
+  "frames": 2640,
+  "beats": [
+    {
+      "start": 0,
+      "end": 6,
+      "text": "In this town, we get tomorrow’s paper. Today I’m on the missing page.",
+      "action": "Snap open on MISSING. The vault wheel is visible behind Joe in his photo."
+    },
+    {
+      "start": 6,
+      "end": 12,
+      "text": "It even says when I disappear. Eight tomorrow morning. My best friend grabs my hand.",
+      "action": "Zoom to 8 AM. Cut to his friend stepping in to grab his hand."
+    },
+    {
+      "start": 12,
+      "end": 19,
+      "text": "He teaches me a secret knock. Two taps, wait, one more. We practice all night.",
+      "action": "Match knuckles across a wall. Tap twice, pause, tap once."
+    },
+    {
+      "start": 19,
+      "end": 28,
+      "text": "Next morning at seven fifty-nine, a gust blows my paper into the bank. I grab it just as the vault slams shut.",
+      "action": "Chase the page into the vault. Plant both boots. Steel slam."
+    },
+    {
+      "start": 28,
+      "end": 35,
+      "text": "I scream. Nobody hears. Then I spot the metal wheel. Two taps. Wait. One more.",
+      "action": "Hold close on Joe’s fist. Repeat the rhythm through the wheel."
+    },
+    {
+      "start": 35,
+      "end": 44,
+      "text": "Two taps come back. My friend found me! At eight oh one, I fix the headline myself.",
+      "action": "Friend points. Clerk opens the vault. Joe crosses out MISSING and writes FOUND."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "T01": [
+    "press",
+    "press",
+    "press",
+    "press",
+    "press",
+    "press",
+    "bluehouse",
+    "bluehouse",
+    "bluehouse",
+    "bank_front",
+    "bank_vault",
+    "bank_vault",
+    "bank_vault",
+    "bank_vault",
+    "bank_vault",
+    "bank_vault",
+    "bank_vault",
+    "bank_vault",
+    "bank_vault",
+    "press",
+    "press"
+  ],
+  "T02": [
+    "mansion",
+    "mansion",
+    {
+      "stage": "downhill",
+      "dynamicCamera": true,
+      "camera": {
+        "eye": [
+          1.02,
+          2.41,
+          4.6
+        ],
+        "target": [
+          -0.64,
+          1.11,
+          -0.48
+        ],
+        "fov": 48,
+        "endEye": [
+          1.36,
+          4.1,
+          -6.85
+        ],
+        "endTarget": [
+          -0.04,
+          -3.83,
+          -21.4
+        ],
+        "endFov": 43
+      }
+    },
+    "mansion",
+    "mansion",
+    "mansion",
+    "hill",
+    "hill",
+    {
+      "stage": "downhill",
+      "camera": {
+        "eye": [
+          0.39,
+          3.08,
+          4.86
+        ],
+        "target": [
+          -0.09,
+          0.58,
+          -0.82
+        ],
+        "fov": 55
+      }
+    },
+    "hill",
+    {
+      "stage": "hill",
+      "camera": {
+        "eye": [
+          1.14,
+          3.16,
+          6.17
+        ],
+        "target": [
+          0,
+          0.52,
+          1.46
+        ],
+        "fov": 40
+      }
+    },
+    "hill",
+    {
+      "stage": "hill",
+      "camera": {
+        "eye": [
+          2.86,
+          2.42,
+          5.53
+        ],
+        "target": [
+          -0.05,
+          0.86,
+          1.28
+        ],
+        "fov": 46
+      }
+    },
+    "hill",
+    "hill",
+    "hill",
+    "mansion",
+    "park"
+  ],
+  "T03": [
+    "porch",
+    "porch",
+    "canteen",
+    "canteen",
+    "canteen",
+    "porch",
+    "porch",
+    "porch",
+    "porch",
+    "kitchen",
+    "kitchen",
+    "kitchen",
+    "porch",
+    "kitchen",
+    "kitchen"
+  ]
+}

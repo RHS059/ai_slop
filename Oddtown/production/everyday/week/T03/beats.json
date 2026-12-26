@@ -1,0 +1,45 @@
+{
+  "id": "T03",
+  "title": "A Chair for One",
+  "fps": 60,
+  "duration": 43,
+  "frames": 2580,
+  "beats": [
+    {
+      "start": 0,
+      "end": 7,
+      "text": "In this town, an empty chair rolls to whoever’s eating alone. Tonight ours ran into a door.",
+      "action": "Chair tears away from the table and bumps a kitchen door."
+    },
+    {
+      "start": 7,
+      "end": 13,
+      "text": "We’re all here. I count every kid, every parent, even the mayor. Nobody’s missing.",
+      "action": "Pan across a full table. Joe counts the diners."
+    },
+    {
+      "start": 13,
+      "end": 19,
+      "text": "I park the chair beside my friend. Squeak. Right back to the kitchen.",
+      "action": "Brake the wheels. Let the chair roll back on its own."
+    },
+    {
+      "start": 19,
+      "end": 26,
+      "text": "I’m about to tie it down when I hear a spoon scrape the bottom of a bowl.",
+      "action": "Tighten on the rope. Drop the room noise for one scrape."
+    },
+    {
+      "start": 26,
+      "end": 34,
+      "text": "Through the hatch I see our cook. She’s eating on her feet, with her bowl on a flour tin.",
+      "action": "Reveal the cook’s bowl first. Tilt to her tired face."
+    },
+    {
+      "start": 34,
+      "end": 43,
+      "text": "I pull out the chair for her and carry my soup around back. We eat together. The wheels don’t move.",
+      "action": "Seat the cook. Joe joins her on the tin. End on still wheels."
+    }
+  ]
+}

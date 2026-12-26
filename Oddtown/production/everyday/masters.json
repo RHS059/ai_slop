@@ -1,0 +1,68 @@
+{
+  "version": "Everyday • neutral music",
+  "episodes": {
+    "T01": {
+      "file": "T01-Neutral.mp4",
+      "mix_sha256": "22a2c12e22930bf3c1df0989a49a7e64a39deed89575bace43196cb6e8ed2740",
+      "sha256": "4c519694371e0980c1f531f751e2b550fb9f075e0cbd6e659d12a0f8ba103938",
+      "bytes": 63981708,
+      "fps": 60,
+      "width": 1080,
+      "height": 1920,
+      "runtime": 44.0,
+      "captions": 39,
+      "video_packet_proof": {
+        "sha256": "7e3aaf5cac348b57ed4e1e924a17994d53030618aef559e178c388cef6ebe874",
+        "frames": 2640,
+        "hashes": 2640
+      },
+      "verified_video_stream_copy": true,
+      "audio_correlation": 0.999583,
+      "lufs": -15.2,
+      "true_peak": -1.8,
+      "timeline_sha256": "104b8b45b1302485873f6c066eb8eaf6518c71f87ab90a501bbdd85949beeb51"
+    },
+    "T02": {
+      "file": "T02-Neutral.mp4",
+      "mix_sha256": "fd988a3e5ef699a389869f32164ff830e3dd099c526c1f88b1f7425db5b0e066",
+      "sha256": "8625f646a1d91a50cb1f7527ce234898036b230cb68bde5b9cfc9d9582d845b9",
+      "bytes": 61009829,
+      "fps": 60,
+      "width": 1080,
+      "height": 1920,
+      "runtime": 43.0,
+      "captions": 36,
+      "video_packet_proof": {
+        "sha256": "a0eaebf981084de93f19f6bb76c158953bd552d9ddc03af332be0b653fe2129e",
+        "frames": 2580,
+        "hashes": 2580
+      },
+      "verified_video_stream_copy": true,
+      "audio_correlation": 0.999589,
+      "lufs": -15.1,
+      "true_peak": -1.4,
+      "timeline_sha256": "e5a7d0b9926e20b44b449eaf8e55dad4bc64ed9d649dc7e3c9565b0fb30e92e5"
+    },
+    "T03": {
+      "file": "T03-Neutral.mp4",
+      "mix_sha256": "305e5fc1241ee39a302913f2e9f8892122dbd440f087bfcb5af61607569bf4e6",
+      "sha256": "0cb68622b2d91970bf45a7583467c0c48408cb558844aee55b40ecf3be811217",
+      "bytes": 44934784,
+      "fps": 60,
+      "width": 1080,
+      "height": 1920,
+      "runtime": 43.0,
+      "captions": 34,
+      "video_packet_proof": {
+        "sha256": "0aea7c5089911d2018aa15702feb3024a5f948fd6b42f22239033260eba77f2d",
+        "frames": 2580,
+        "hashes": 2580
+      },
+      "verified_video_stream_copy": true,
+      "audio_correlation": 0.999569,
+      "lufs": -15.2,
+      "true_peak": -1.7,
+      "timeline_sha256": "e0b1a332d9fbea73a01e8e6c5a61498fccf6d59b0c848ae48e6b1074b7a89b4b"
+    }
+  }
+}

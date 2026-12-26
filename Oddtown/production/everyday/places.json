@@ -1,0 +1,1109 @@
+{
+ "maple_lane": {
+  "label": "Maple Lane",
+  "source": "town",
+  "category": "Town map",
+  "anchor": [
+   1.45,
+   0,
+   -5.8
+  ],
+  "actorZone": {
+   "x": [
+    -1.7,
+    1.68
+   ],
+   "z": [
+    -0.88,
+    1.17
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": -8.77,
+  "camera": {
+   "eye": [
+    -0.838,
+    1.8251,
+    5.4344
+   ],
+   "target": [
+    0,
+    1.34,
+    0
+   ],
+   "fov": 41
+  },
+  "story": "A doorstep discovery, neighborhood visit or misdelivered letter",
+  "framing": "Look north past the path toward the blue house."
+ },
+ "fountain": {
+  "label": "Fountain court",
+  "source": "town",
+  "category": "Town map",
+  "anchor": [
+   -3.27,
+   0,
+   -2.35
+  ],
+  "actorZone": {
+   "x": [
+    -1.48,
+    1.42
+   ],
+   "z": [
+    -0.48,
+    1.43
+   ]
+  },
+  "actor": [
+   0.431,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": 10.03,
+  "camera": {
+   "eye": [
+    0.8415,
+    3.1107,
+    4.5494
+   ],
+   "target": [
+    0,
+    1.01,
+    -0.21
+   ],
+   "fov": 45
+  },
+  "story": "A missing coin, wishes or a rendezvous",
+  "framing": "Leave the basin to frame left. The bench and trees crossing it are cleared.",
+  "omit": "^Benches\\.|^Tree\\."
+ },
+ "park": {
+  "label": "East park bench",
+  "source": "town",
+  "category": "Town map",
+  "anchor": [
+   3.52,
+   0,
+   -1.14
+  ],
+  "actorZone": {
+   "x": [
+    -1.5,
+    1.18
+   ],
+   "z": [
+    -0.79,
+    1.5
+   ]
+  },
+  "actor": [
+   -0.14,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": -41.94,
+  "camera": {
+   "eye": [
+    -3.3909,
+    2.4097,
+    3.7739
+   ],
+   "target": [
+    0,
+    1.06,
+    0
+   ],
+   "fov": 46
+  },
+  "story": "Sharing lunch, waiting or a private conversation",
+  "framing": "From the west, frame the bench and the tree, looking east."
+ },
+ "orchard": {
+  "label": "Hillside grove",
+  "source": "town",
+  "category": "Town map",
+  "anchor": [
+   -11.5,
+   -0.007,
+   -6.8
+  ],
+  "actorZone": {
+   "x": [
+    -1.7,
+    1.3
+   ],
+   "z": [
+    -1.29,
+    1.4
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": 6.3,
+  "camera": {
+   "eye": [
+    0.6067,
+    1.7435,
+    5.4932
+   ],
+   "target": [
+    0,
+    1.55,
+    0
+   ],
+   "fov": 42
+  },
+  "story": "Hide-and-seek, a runaway pet or a trail into the trees",
+  "framing": "From the edge of the lawn, leave sky above the crown. Intruding hills are cleared.",
+  "omit": "^Hills\\."
+ },
+ "clock_walk": {
+  "label": "Clock walk",
+  "source": "town",
+  "category": "Town map",
+  "anchor": [
+   -0.34,
+   0,
+   3.5
+  ],
+  "actorZone": {
+   "x": [
+    -2.1,
+    2.13
+   ],
+   "z": [
+    -1.27,
+    0.7
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": -1.26,
+  "camera": {
+   "eye": [
+    -0.1475,
+    1.3868,
+    6.7037
+   ],
+   "target": [
+    0,
+    1.83,
+    0
+   ],
+   "fov": 45
+  },
+  "story": "A town gathering, countdown, race or parade",
+  "framing": "Aim up Main Street. Leave headroom for the clock tower."
+ },
+ "sunset_row": {
+  "label": "Sunset Row",
+  "source": "town",
+  "category": "Town map",
+  "anchor": [
+   -2.15,
+   0,
+   -5.88
+  ],
+  "actorZone": {
+   "x": [
+    -1.37,
+    1.56
+   ],
+   "z": [
+    -1,
+    1.31
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 17,
+  "facingDegrees": 50.99,
+  "camera": {
+   "eye": [
+    4.1357,
+    1.8948,
+    3.3499
+   ],
+   "target": [
+    0,
+    1.35,
+    0
+   ],
+   "fov": 42
+  },
+  "story": "Shared chores, a street argument or a neighbor watching from a window",
+  "framing": "Look west along the row of houses. Move the fountain and bench out of the sightline.",
+  "omit": "^Fountain\\.|^Benches\\."
+ },
+ "ridge": {
+  "label": "Clock tower terrace",
+  "source": "town",
+  "category": "Town map",
+  "anchor": [
+   0,
+   4.143,
+   -16.695
+  ],
+  "actorZone": {
+   "x": [
+    -0.7,
+    0.7
+   ],
+   "z": [
+    -0.13,
+    0.134
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": 6.25,
+  "camera": {
+   "eye": [
+    0.5867,
+    2.3883,
+    5.3617
+   ],
+   "target": [
+    0,
+    1.54,
+    0
+   ],
+   "fov": 51
+  },
+  "story": "A mayor addressing the town, lookouts or a deadline",
+  "framing": "Keep actors on the middle step under the white columns. Front cottage removed for the camera.",
+  "omit": "^BackgroundHouse5\\."
+ },
+ "upper_row": {
+  "label": "Back lane",
+  "source": "town",
+  "category": "Town map",
+  "anchor": [
+   6.64,
+   -0.007,
+   -12.58
+  ],
+  "actorZone": {
+   "x": [
+    -1.51,
+    1.46
+   ],
+   "z": [
+    -0.42,
+    0.66
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": 79.47,
+  "camera": {
+   "eye": [
+    5.2572,
+    1.9273,
+    0.9773
+   ],
+   "target": [
+    0,
+    1.25,
+    0
+   ],
+   "fov": 45
+  },
+  "story": "A back door, lost parcel or a quiet shortcut",
+  "framing": "Look diagonally down the narrow lane toward the rose house.",
+  "omit": "^Hills\\."
+ },
+ "meadow": {
+  "label": "East meadow",
+  "source": "town",
+  "category": "Town map",
+  "anchor": [
+   9.2,
+   -0.007,
+   -1.22
+  ],
+  "actorZone": {
+   "x": [
+    -1.52,
+    1.74
+   ],
+   "z": [
+    -0.65,
+    2.05
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": -8.02,
+  "camera": {
+   "eye": [
+    -0.7966,
+    1.9483,
+    5.6528
+   ],
+   "target": [
+    0,
+    1.26,
+    0
+   ],
+   "fov": 43
+  },
+  "story": "An outdoor game, playing catch or a picnic",
+  "framing": "Look across the open grass toward the tree line and past the east end of town."
+ },
+ "steps": {
+  "label": "West steps",
+  "source": "town",
+  "category": "Town map",
+  "anchor": [
+   -7.71,
+   -0.007,
+   -5.28
+  ],
+  "actorZone": {
+   "x": [
+    -0.79,
+    0.53
+   ],
+   "z": [
+    -0.97,
+    0.84
+   ]
+  },
+  "actor": [
+   -0.36,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": 14.04,
+  "camera": {
+   "eye": [
+    1.233,
+    1.7026,
+    4.9315
+   ],
+   "target": [
+    0,
+    1.29,
+    0
+   ],
+   "fov": 44
+  },
+  "story": "A knock at the end house, neighbors looking out or a porch visitor",
+  "framing": "Face the cream cottage side on and keep both steps in view.",
+  "omit": "^Tree\\.|^Hills\\."
+ },
+ "hall": {
+  "label": "Reading room",
+  "source": "hall",
+  "category": "Original set",
+  "anchor": [
+   0,
+   0,
+   -0.7
+  ],
+  "actorZone": {
+   "x": [
+    -1.45,
+    1.46
+   ],
+   "z": [
+    -0.68,
+    1.25
+   ]
+  },
+  "actor": [
+   0.32,
+   0.011,
+   0
+  ],
+  "ground": 0.011,
+  "indoor": true,
+  "hour": 12,
+  "facingDegrees": 17.19,
+  "camera": {
+   "eye": [
+    1.5825,
+    1.5804,
+    5.1159
+   ],
+   "target": [
+    0,
+    1.35,
+    0
+   ],
+   "fov": 44
+  },
+  "story": "A borrowed book, forgotten promise or missing record",
+  "framing": "Keep a shelf behind the speaker. The unrelated key desk, counter and signs are cleared."
+ },
+ "bluehouse": {
+  "label": "Blue house",
+  "source": "bluehouse",
+  "category": "Original set",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -1.62,
+    1.44
+   ],
+   "z": [
+    -0.58,
+    1.5
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": 11.23,
+  "camera": {
+   "eye": [
+    1.0621,
+    1.6608,
+    5.3494
+   ],
+   "target": [
+    0,
+    1.24,
+    0
+   ],
+   "fov": 43
+  },
+  "story": "Home, family or a doorstep visit",
+  "framing": "Include the front step and leave room for a visitor."
+ },
+ "mansion": {
+  "label": "Mayor’s house",
+  "source": "mansion",
+  "category": "Original set",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -1.41,
+    1.44
+   ],
+   "z": [
+    -0.69,
+    1.5
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": -0.57,
+  "camera": {
+   "eye": [
+    -0.0676,
+    1.7507,
+    6.7642
+   ],
+   "target": [
+    0,
+    1.48,
+    0
+   ],
+   "fov": 44
+  },
+  "story": "A decree, an appeal to the mayor or an official visit",
+  "framing": "Shoot toward the front entrance beneath the columns."
+ },
+ "shelter": {
+  "label": "Town shelter",
+  "source": "shelter",
+  "category": "Original set",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -1.6,
+    1.68
+   ],
+   "z": [
+    -1.58,
+    1.4
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 19,
+  "facingDegrees": 1.89,
+  "camera": {
+   "eye": [
+    0.1971,
+    1.719,
+    5.9707
+   ],
+   "target": [
+    0,
+    1.45,
+    0
+   ],
+   "fov": 43
+  },
+  "story": "Someone seeking refuge or a rescue after dark",
+  "framing": "Keep the wet cobbles in the foreground. The iron gates, fencing and beacons are cleared."
+ },
+ "bank_vault": {
+  "label": "Bank vault",
+  "source": "bank_vault",
+  "category": "Original set",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -1.42,
+    1.42
+   ],
+   "z": [
+    -0.47,
+    1.3
+   ]
+  },
+  "actor": [
+   0.74,
+   0,
+   0
+  ],
+  "ground": 0,
+  "indoor": true,
+  "hour": 12,
+  "facingDegrees": 4.87,
+  "camera": {
+   "eye": [
+    0.4685,
+    1.6847,
+    5.498
+   ],
+   "target": [
+    0,
+    1.32,
+    0
+   ],
+   "fov": 43
+  },
+  "story": "A deposit, stolen gold or a vault break-in",
+  "framing": "Hold the wheel above the actor and leave the hinge clear."
+ },
+ "press": {
+  "label": "Newsstand",
+  "source": "new",
+  "category": "New set",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -1.57,
+    1.57
+   ],
+   "z": [
+    -0.73,
+    1.48
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": -13.24,
+  "camera": {
+   "eye": [
+    -1.2841,
+    1.8294,
+    5.4595
+   ],
+   "target": [
+    0,
+    1.47,
+    0
+   ],
+   "fov": 45
+  },
+  "story": "A newspaper headline, a street rumor or a public notice",
+  "framing": "Show the awning and printed papers with room for a reader."
+ },
+ "bank_front": {
+  "label": "Bank entrance",
+  "source": "new",
+  "category": "New set",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -1.43,
+    1.43
+   ],
+   "z": [
+    -1,
+    1.47
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": 2.29,
+  "camera": {
+   "eye": [
+    0.2407,
+    2.0247,
+    6.0149
+   ],
+   "target": [
+    0,
+    1.53,
+    0
+   ],
+   "fov": 44
+  },
+  "story": "A bank run, closing time, deposit or a queue",
+  "framing": "Center the bank sign above the two columns."
+ },
+ "hill": {
+  "label": "Hillside street",
+  "source": "new",
+  "category": "Terrain variation",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -1.09,
+    1.09
+   ],
+   "z": [
+    -0.8,
+    1.64
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": -12.03,
+  "camera": {
+   "eye": [
+    -1.2095,
+    2.7846,
+    5.6747
+   ],
+   "target": [
+    0,
+    1.56,
+    0
+   ],
+   "fov": 44
+  },
+  "story": "Gravity, a runaway box or a race between blocks",
+  "framing": "Establish the hill behind the low end of the street. Use the grade in terrain for moving props.",
+  "terrain": {
+   "grade": 0.12566,
+   "direction": "-z uphill",
+   "profile": [
+    [
+     -12.55,
+     1.913
+    ],
+    [
+     -1.26,
+     0.494
+    ],
+    [
+     -0.8,
+     0.006
+    ],
+    [
+     5.6,
+     0.006
+    ]
+   ],
+   "description": "New street with sloped road, upper villas and a level street at the foot. Use a connector ramp between the two levels."
+  }
+ },
+ "canteen": {
+  "label": "Community dining hall",
+  "source": "new",
+  "category": "New set",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -1.78,
+    1.78
+   ],
+   "z": [
+    -1.41,
+    1.82
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": true,
+  "hour": 12,
+  "facingDegrees": 19.48,
+  "camera": {
+   "eye": [
+    2.0529,
+    1.7392,
+    5.8034
+   ],
+   "target": [
+    0,
+    1.32,
+    0
+   ],
+   "fov": 45
+  },
+  "story": "Lunch, seating disputes or sharing food",
+  "framing": "Frame the dining tables between the pendant lights."
+ },
+ "porch": {
+  "label": "Kitchen entrance",
+  "source": "new",
+  "category": "New set",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -1.45,
+    1.45
+   ],
+   "z": [
+    -0.42,
+    1.49
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": true,
+  "hour": 12,
+  "facingDegrees": -6.59,
+  "camera": {
+   "eye": [
+    -0.6362,
+    1.977,
+    5.5078
+   ],
+   "target": [
+    0,
+    1.19,
+    0
+   ],
+   "fov": 44
+  },
+  "story": "A rolling chair, a delivery or someone at the threshold",
+  "framing": "Place the optional door at local z −0.832. Keep a clear approach."
+ },
+ "kitchen": {
+  "label": "Canteen kitchen",
+  "source": "new",
+  "category": "New set",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -1.62,
+    1.67
+   ],
+   "z": [
+    -0.76,
+    1.34
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": true,
+  "hour": 12,
+  "facingDegrees": 13.75,
+  "camera": {
+   "eye": [
+    1.3802,
+    1.884,
+    5.64
+   ],
+   "target": [
+    0,
+    1.36,
+    0
+   ],
+   "fov": 44
+  },
+  "story": "A cook, soup, a stool or a meal prepared in secret",
+  "framing": "Show the hanging pans and stove. Keep the foreground clear for food props."
+ },
+ "downhill": {
+  "label": "Joe’s downhill street",
+  "source": "new",
+  "category": "Terrain variation",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -1.29,
+    1.29
+   ],
+   "z": [
+    0,
+    1.37
+   ]
+  },
+  "actor": [
+   -0.44,
+   0.005,
+   0
+  ],
+  "ground": 0.005,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": 0.0,
+  "camera": {
+   "eye": [
+    1.02,
+    2.41,
+    4.6
+   ],
+   "target": [
+    -0.64,
+    1.11,
+    -0.48
+   ],
+   "fov": 48,
+   "endEye": [
+    1.36,
+    4.1,
+    -6.85
+   ],
+   "endTarget": [
+    -0.04,
+    -3.83,
+    -21.4
+   ],
+   "endFov": 43
+  },
+  "story": "A runaway object, a chase, or a shortcut home",
+  "framing": "Follow the fall line from the crest to the marked blue house. The street and home are a new set.",
+  "terrain": {
+   "grade": 0.335,
+   "direction": "-z downhill",
+   "profile": [
+    [
+     -25.27,
+     -6.03
+    ],
+    [
+     -18,
+     -6.03
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     6.8,
+     0
+    ]
+   ],
+   "destination": [
+    0,
+    -6.03,
+    -25.27
+   ]
+  }
+ },
+ "rise": {
+  "label": "Main Street climb",
+  "source": "town",
+  "category": "Terrain variation",
+  "anchor": [
+   0,
+   0,
+   3.5
+  ],
+  "actorZone": {
+   "x": [
+    -2.13,
+    2.16
+   ],
+   "z": [
+    -2,
+    0.69
+   ]
+  },
+  "actor": [
+   0.32,
+   0.222021,
+   0
+  ],
+  "ground": 0.222021,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": -44.12,
+  "camera": {
+   "eye": [
+    -4.4125,
+    1.1169,
+    4.5506
+   ],
+   "target": [
+    0,
+    1.25,
+    0
+   ],
+   "fov": 49,
+   "endEye": [
+    -3.625,
+    4.9,
+    6.42
+   ],
+   "endTarget": [
+    1.65,
+    2.83,
+    -7.4
+   ],
+   "endFov": 42
+  },
+  "story": "A steep climb to the original north block or a race back down the main hill",
+  "framing": "Begin at plaza level. Rise with the street to reveal the raised block. Paving, original house doors, lamps and the clock tower move with the grade.",
+  "omit": "^Tree\\.|^Fountain\\.|^Benches\\.|^Hills\\.",
+  "terrain": {
+   "north": -7.4,
+   "south": 4.25,
+   "rise": 3.34,
+   "direction": "-z uphill",
+   "profile": [
+    [
+     -10.9,
+     3.34
+    ],
+    [
+     0.75,
+     0
+    ]
+   ]
+  }
+ }
+}

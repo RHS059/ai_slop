@@ -1,0 +1,45 @@
+{
+  "id": "T02",
+  "title": "The Ten-Step Tax",
+  "fps": 60,
+  "duration": 43,
+  "frames": 2580,
+  "beats": [
+    {
+      "start": 0,
+      "end": 8,
+      "text": "In this town, you pay a coin every ten steps. I live at the bottom of a hill.",
+      "action": "A boot lands on ten. A coin jumps into the mayor’s till."
+    },
+    {
+      "start": 8,
+      "end": 15,
+      "text": "The mayor put meters on our boots. When it hits ten again, that’s my lunch money gone.",
+      "action": "Cut to the counter resetting, then one last coin in Joe’s hand."
+    },
+    {
+      "start": 15,
+      "end": 21,
+      "text": "I try giant steps. One. Two. My house still looks like a postage stamp.",
+      "action": "Wide downhill view. Stretch two strides. Stop on planted feet."
+    },
+    {
+      "start": 21,
+      "end": 28,
+      "text": "Then my friend drops an empty box. It slides halfway down the hill by itself.",
+      "action": "Follow the box. Joe’s eyes track it. Cardboard skids on asphalt."
+    },
+    {
+      "start": 28,
+      "end": 35,
+      "text": "I climb in. He shoves. The meter stays on two. The mayor takes off after me.",
+      "action": "Lock boots above the road. Cut to the mayor’s meter racing up."
+    },
+    {
+      "start": 35,
+      "end": 43,
+      "text": "Nine. Ten. His coin flies all the way back up the hill. I spend mine on a sandwich.",
+      "action": "Coin zips uphill. Match a round coin to a sandwich and crunch."
+    }
+  ]
+}
