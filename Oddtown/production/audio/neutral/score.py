@@ -1,4 +1,4 @@
-"""Mix the supplied stereo lead with a new bass, pad, kick and snare.
+"""Mix the supplied stereo lead with an accompanying bass and pad.
 Run in this folder using Python 3 with numpy, scipy, and ffmpeg.
 """
 import os, sys, hashlib
@@ -79,44 +79,19 @@ def bass():
         q=tone*gate*(.76+.24*np.exp(-t*1.6))*(.95 if i%2 else 1.02)
         add(v,i*beat*2,np.tanh(1.23*q))
     return mono(gain(v,-21.9))
-def drums():
-    kick=np.zeros((N,2))
-    snare=np.zeros_like(kick)
-    t=np.arange(round(.58*S))/S
-    kshape=ramp(t,0,.0006)*(1-ramp(t,.40,.57))
-    sshape=ramp(t,0,.0006)*(1-ramp(t,.33,.51))
-    # A two-component bass drum and a damped paper snare. Nothing off beat.
-    for i in range(16):
-        phase=2*pi*(47.8*t+2.15*(1-np.exp(-t/.023))+.20*(1-np.exp(-t/.0023)))
-        click=smooth(rng.standard_normal(len(t)),[540,3200],2,'bandpass')
-        beater=1.1*click*np.exp(-t/.0042)
-        shell=(np.sin(phase)+.21*np.sin(2*phase-.19))*np.exp(-t/.123)
-        hit=np.tanh(1.55*(shell+beater))*kshape
-        add(kick,i*beat*2,mono(hit*db(-7.1)/np.max(abs(hit))*(1 if i%2==0 else .96)))
-        phase=2*pi*(175*t+1.07*(1-np.exp(-t/.018)))
-        body=(np.sin(phase)+.53*np.sin(1.64*phase)*np.exp(-t/.047))*np.exp(-t/.054)
-        wire=smooth(rng.standard_normal(len(t)),[850,5500],2,'bandpass')
-        wire2=smooth(rng.standard_normal(len(t)),[630,3000],2,'bandpass')
-        wire=wire*np.exp(-t/.073)*1.37+wire2*np.exp(-t/.11)*.6
-        hit=np.tanh((.69*body+wire)*1.32)*sshape
-        x=mono(hit)+.057*np.column_stack([np.roll(hit,357),np.roll(hit,582)])
-        add(snare,(2*i+1)*beat+285,x*db(-13.2)/np.max(abs(x))*(.92 if i%2==0 else 1))
-    return kick,snare
-
 def build():
     global rng
     rng=np.random.default_rng(293)
     keys,pad,sub=lead(),chords(),bass()
-    kick,snare=drums()
     t=np.arange(N)/S
     phase=t%(2*beat/S)
     pocket=mono(np.exp(-phase/.105)*(1-ramp(phase,.26,.44)))
-    # Half-time change in pad and bass volume leaves room for each kick.
-    return keys,pad,sub,kick,snare,pocket
+    # Retain the recorded bass and pad dynamics from the previous version.
+    return keys,pad,sub,pocket
 
 def sum_loop(stems):
-    keys,pad,sub,kick,snare,pocket=stems
-    return keys+pad*(1-.17*pocket)+sub*(1-.46*pocket)+kick+snare
+    keys,pad,sub,pocket=stems
+    return keys+pad*(1-.17*pocket)+sub*(1-.46*pocket)
 
 def mix(stems,seconds,fade=True):
     if not 41<=seconds<=49:raise ValueError('Choose a length from 41–49 seconds.')
@@ -125,11 +100,11 @@ def mix(stems,seconds,fade=True):
     for at in range(0,n,N):
         size=min(n-at,N)
         t=(at+np.arange(size)[:,None])/S
-        keys,pad,sub,kick,snare,pocket=(x[:size] for x in stems)
-        drums_in=ramp(t,bar/S,4*bar/S)
+        keys,pad,sub,pocket=(x[:size] for x in stems)
+        envelope_amount=ramp(t,bar/S,4*bar/S)
         pad_in=.26+.74*ramp(t,.0,1.92)
         bass_in=.16+.84*ramp(t,.0,3.36)
-        x=keys+pad*pad_in*(1-.17*pocket*drums_in)+sub*bass_in*(1-.46*pocket*drums_in)+(kick+snare)*drums_in
+        x=keys+pad*pad_in*(1-.17*pocket*envelope_amount)+sub*bass_in*(1-.46*pocket*envelope_amount)
         out[at:at+size]=x*ramp(t,0,.012)*(1-ramp(t,seconds-1.21,seconds-.02) if fade else 1)
     return out
 
@@ -142,11 +117,11 @@ if __name__=='__main__':
     stems=build()
     if len(sys.argv)>1:
         length=float(sys.argv[1])
-        write(f'Oddtown-Theme-{length:g}s.wav',master(mix(stems,length)))
+        write(f'Oddtown-Theme-Drumless-{length:g}s.wav',master(mix(stems,length)))
     else:
-        for name,x in zip(['Keys','Pad','Sub','Kick','Snare'],stems):
+        for name,x in zip(['Keys','Pad','Sub'],stems):
             print(name,round(level(x),2),np.max(abs(x)))
-        for name,x in [('Oddtown-Theme-Loop',sum_loop(stems)),('Oddtown-Theme-45s',mix(stems,45)),('music',mix(stems,49,False))]:
+        for name,x in [('Oddtown-Theme-Drumless-Loop',sum_loop(stems)),('Oddtown-Theme-Drumless-45s',mix(stems,45)),('music',mix(stems,49,False))]:
             y=master(x)
             print(name,round(level(y),2),np.max(abs(y)))
             write(name+'.wav',y)

@@ -19,7 +19,7 @@ def encode(path, pcm):
 def export(parts, label):
     root = Path("stems") / label
     root.mkdir(exist_ok=True, parents=True)
-    sr, target = wavfile.read("Oddtown-Theme-" + label + ".wav")
+    sr, target = wavfile.read("Oddtown-Theme-Drumless-" + label + ".wav")
     assert sr == S and target.dtype == np.int16
     expected = target.astype(np.int32) * 256
     combine = sum_loop if label == "Loop" else lambda tracks: mix(tracks, 45)
@@ -28,11 +28,11 @@ def export(parts, label):
     np.divide(master(raw), raw, out=dynamics, where=np.abs(raw) > 0.001)
     del raw
     # Apply shared mastering gain to each track. Assign the few remaining
-    # rounding bits to Keys so the five decoded files sum exactly at unity.
+    # rounding bits to Keys so the three decoded files sum exactly at unity.
     rest = expected.copy()
     silence = np.zeros_like(parts[0])
-    for i, name in enumerate(["Pad", "Sub", "Kick", "Snare"], start=1):
-        tracks = [silence] * 5 + [parts[5]]
+    for i, name in enumerate(["Pad", "Sub"], start=1):
+        tracks = [silence] * 3 + [parts[3]]
         tracks[i] = parts[i]
         pcm = np.rint(combine(tracks) * dynamics * 2**23).astype(np.int32)
         result = encode(root / (name + ".flac"), pcm)
