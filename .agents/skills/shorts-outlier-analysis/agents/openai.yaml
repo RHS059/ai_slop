@@ -1,0 +1,14 @@
+interface:
+  display_name: Shorts Outlier Analysis
+  short_description: Rank breakout Shorts and plan original stories
+  default_prompt: Use $shorts-outlier-analysis to score the latest 30 Shorts per channel,
+    identify repeatable ideas and propose original Oddtown stories.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
