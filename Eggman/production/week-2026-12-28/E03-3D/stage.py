@@ -36,6 +36,10 @@ def camera(target,span,yaw=0,el=7,focal=825,bg=0xff619dda,tilt=0):
  global frame,m,parent
  m=D.view(W,H,yaw+audit,el+(4 if audit else 0),tilt,span,target);m[2]*=H/span
  parent=np.eye(4);frame=D.Frame(W,H,S=1,bg=bg,focal=focal*H/960,depth_scale=1)
+ frame.metres=span/(100*H)
+def clouds(z):
+ from atmosphere import sky
+ sky(frame,m,z)
 def push(geo,p=(0,0,0),r=0):
  frame.add(geo,m@parent@tf(p,r))
 @lru_cache(2048)

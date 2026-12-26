@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")"
-if [[ ! -e paint.so || ! -e meshes/knuckles.npz || ! -e meshes/model.npz || ! -e meshes/props.npz ]]; then
+if [[ ! -e paint.so || paint.cpp -nt paint.so || atmosphere.hpp -nt paint.so || ! -e meshes/knuckles.npz || ! -e meshes/model.npz || ! -e meshes/props.npz ]]; then
   bash build.sh
 fi
 python3 run.py E03 0 2700 "${WORKERS:-4}"

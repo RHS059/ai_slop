@@ -100,6 +100,10 @@ def sun(label,strength,tint,dir):
 sun('Key',2.35,(1,.952,.87),(-.61,-1,1.1))
 sun('Bounce',1.19,(.72,.837,1),(.8,-.65,.44))
 sun('Edge',1.7,(.86,.94,1),(.6,.83,1.04))
+if info.get('sea') is not None:
+    sys.path.insert(0,str(Path(__file__).resolve().parent))
+    from blender_sky import install
+    install(scene,mat,info['sea'])
 scene['Source frame']=int(frames[0]);scene['Frame step']=int(frames[1]-frames[0]) if len(frames)>1 else 0
 scene.frame_set(1)
 for area in bpy.context.screen.areas:
@@ -109,14 +113,15 @@ for area in bpy.context.screen.areas:
         view.shading.type='MATERIAL'
         view.shading.use_scene_lights=True;view.shading.use_scene_world=True
 notes=bpy.data.texts.new('START HERE')
-notes.write('The outfit, shoes, gloves, pupils and head are actual meshes. Rotate joints in Object Mode. Child joints follow their parent. Change the palette in vertex paint mode. The episode renderer uses the source meshes in the models folder and its own lights. Edits made here affect only the Blender copy.')
+notes.write('The outfit, shoes, gloves, pupils and head are actual meshes. Rotate joints in Object Mode. Child joints follow their parent. Change the palette in vertex paint mode. The cloud banks are linked ellipsoidal volumes. The World settings control the sun glow and horizon. The episode renderer uses its own geometry scripts and lighting. Edits made here affect only the Blender copy.')
 bpy.context.view_layer.update()
 bpy.ops.wm.save_as_mainfile(filepath=str(dest),compress=True)
 bpy.ops.wm.open_mainfile(filepath=str(dest),load_ui=False)
 scene=bpy.context.scene
 assert scene.camera and scene.camera.data.type=='PERSP'
 for ob in scene.objects:
-    if ob.type!='MESH':continue
+    if ob.type!='MESH' or ob.name.startswith('Cloud.'):continue
+    if ob.name=='Cloud':continue
     assert len(ob.data.polygons) and ob.data.color_attributes['Paint'].domain=='CORNER'
     assert min(ob.dimensions)>0 or ob.name.startswith('Clouds'),ob.name
 print(len(scene.objects),'editable objects',sum(len(me.polygons) for me in bpy.data.meshes),'unique triangles',scene.frame_end,'frames',len(bpy.data.actions),'animated nodes')

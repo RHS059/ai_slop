@@ -19,7 +19,11 @@ class Capture:
             for name in ['stage',code.lower()]:
                 script=src/(name+'.py')
                 exec(compile(script.read_text(),str(script),'exec'),self.stage)
-            self.stage['bake']=lambda key,build:build()
+            def frozen_environment(key,build):
+                previous=self.stage['t'];self.stage['t']=0.
+                try:build()
+                finally:self.stage['t']=previous
+            self.stage['bake']=frozen_environment
             for key in ['clouds','sea','platform','gem','lunch','island','cage','dock']:
                 if key in self.stage:self.wrap(key)
         self.rigs={}
@@ -106,7 +110,7 @@ class Capture:
             self.frames[f]=np.asarray(self.tracks,dtype='f')
         D.rig=rig;D.Frame=view
     def write(self,directory,dest):
-        manifest=dict(objects=self.objects,frames=list(self.frames.keys()),fps=60,width=self.width,height=self.height,lens=self.lens,bg=self.bg,shader=[])
+        manifest=dict(objects=self.objects,frames=list(self.frames.keys()),fps=60,width=self.width,height=self.height,lens=self.lens,bg=self.bg,sea=getattr(self,'sea',None),shader=[])
         np.save(directory/'track.npy',np.stack(list(self.frames.values())))
         for index,(v,f,c,n,smooth,cull) in enumerate(self.assets):
             np.savez(directory/f'{index}.npz',v=v,f=f,c=c,n=n)

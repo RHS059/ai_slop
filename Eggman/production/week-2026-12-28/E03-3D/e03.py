@@ -1,27 +1,67 @@
-@lru_cache(12)
-def oceanGeo(size,step):
+@lru_cache(4)
+def oceanGeo(step):
+ # Water grid grows smoothly toward the horizon, preserving small ripples
+ # beneath the fleet. Outer vertices sit within a pixel of infinity.
  v=[];f=[];palette=[]
- for i in range(size+1):
-  for j in range(size+1):
-   x=(i-size*.5)*step;y=(j-size*.5)*step
-   z=step*(.053*sin(.51*i+1.94*j)+.075*cos(1.29*i-.93*j))
-   v.append((x,y,z))
-   u=i*(size+1)+j
-   if i<size and j<size:
-    f.extend([(u,u+size+1,u+1),(u+size+1,u+size+2,u+1)])
-    color=[0xff1cb3ce,0xff299fc6,0xff259abe,0xff37c0d4,0xff1d91b3,0xff1f9fd5]
-    for h in [1,2]:palette.append(color[round(10*cos(i*2.7+j*1.61+h))%6])
+ xy=[step*.52*i for i in range(1,21)]
+ while xy[-1]<1_400_000:xy.append(xy[-1]*1.18)
+ xy=[-q for q in reversed(xy)]+[0]+xy
+ n=len(xy)
+ for i,x in enumerate(xy):
+  for j,y in enumerate(xy):
+   u=i*n+j
+   p=x+min(28,6+abs(x)*.009)*cos(i*1.7+j*2.12)
+   q=y+min(28,6+abs(y)*.009)*sin(i*1.64+j*2.36)
+   z=1.62*sin(p*.016+q*.041)+1.16*cos(q*.065-p*.012)+.51*sin((p+q)*.07)
+   v.append((p,q,z))
+   if i and j:
+    if (i+j)%2:f.extend([(u-n-1,u-1,u-n),(u-n,u-1,u)])
+    else:f.extend([(u-n-1,u-1,u),(u-n-1,u,u-n)])
+    for h in range(2):
+     l=.65*sin(x*.03-y*.047)+.53*cos(i*3.17+j*6.98+h*1.08)+.41*sin(3*j+h*.81)
+     d=min(1,hypot(x,y)/2700.)
+     k=1.-.68*d
+     palette.append(0xff000000 | round(24+9*d+7*k*l)<<16 | round(177-28*d+15*k*l)<<8 | round(192+10*d+12*k*l))
  return D.geom(v,f,palette)
+@lru_cache(32)
+def headland(seed):
+ rng=random.Random(seed);n=17
+ v=[];f=[];cs=[]
+ bank=[0xff6596ac,0xff699ca8,0xff568e9e,0xff6498a5]
+ forest=[0xff5ba697,0xff609e92,0xff579488,0xff509787]
+ for i,(r,h,c) in enumerate([(1.08,-.08,bank),(.98,.14,bank),(.78,.53,bank),(.67,.62,forest),(.32,.91,forest)]):
+  for j in range(n):
+   a=tau*j/n;r0=r*rng.uniform(.85,1.15);w=h*rng.uniform(.8,1.1)
+   v.append((r0*cos(a)+.12*h,r0*sin(a)+.13*h,w))
+   if i:
+    u=i*n+j;b=i*n+(j+1)%n
+    f.extend([(u-n,b-n,u),(b-n,b,u)]);cs.extend([rng.choice(c),rng.choice(c)])
+ v.append((.13,.15,1))
+ for j in range(n):
+  f.append((4*n+j,4*n+(j+1)%n,5*n));cs.append(rng.choice(forest))
+ return D.geom(v,f,cs)
+def coast(z):
+ for i,(a,d,r,h) in enumerate([(-36,5400,550,270),(-31,4500,245,155),(-23,6200,445,245),(-15,5400,152,67),(-2,7150,740,370),(2,6400,287,176),(6,6070,153,77),(18,5210,248,148),(23,6060,525,264),(28,7100,438,245),(40,4100,460,227)]):
+  x=d*sin(radians(a));y=d*cos(radians(a))
+  mat=tf((x,y,z),a);mat[:3,:3]*=(r,r*.62,h)
+  frame.add(headland(i),m@parent@mat)
 def sea(z=-256,step=61):
- push(oceanGeo(54,step),(step*.41*sin(t),step*.36*cos(t),z))
- for j in range(30):
+ clouds(z)
+ coast(z)
+ push(oceanGeo(step),(0,0,z))
+ for j in range(24):
   x,y=(j*237)%1081-567,(j*473)%1087-391
-  ball((x+4*cos(t*3+j),y,z+6),(step*.3,2,1),light,n=7)
-def clouds(z=100):
- for j in range(6):
-  a=pi*j/5;x=760*cos(a)+6*t;y=760*sin(a);h=z+151*sin(11*j)
-  for i in range(4):
-   ball((x+i*39-59,y,h+(21 if i==2 else 0)),(53,56,[23,43,40,20][i]),white,n=10)
+  ball((x,y,z+2.4),(5+(j%5)*2.11,.8,.47),0xff70e0ec,n=6)
+def orbit(target,span,yaw,el,focal,bg):
+ # A short lateral dolly with gentle convergence on the active subject.
+ # In the overhead fleet angle retain some sky above the true horizon.
+ shots=((0,2.11,11),(2.11,4,-8),(4,5.13,-4),(5.13,6.41,4),(6.41,8.13,-8),(8.13,10,6),(10,11.88,7),
+        (11.88,14.28,14),(14.28,16,-7),(16,18.88,-13),(18.88,22,11),(22,24.58,9),(24.58,26.52,8),
+        (26.52,28,-5),(28,30.36,-13),(30.36,31.78,5),(31.78,34,-6),(34,36,-8),(36,38.2,6),(38.2,40,-5),
+        (40,41.33,-5),(41.33,42.76,4),(42.76,45.1,6))
+ start,stop,travel=next(x for x in shots if t<x[1])
+ p=(t-start)/(stop-start);p=.5*(p+S(start,stop))-.5
+ camera(target,span*(1-.054*p),yaw+travel*p,el+p*1.4,focal,bg)
 @lru_cache(16)
 def leaf(green):
  v=[(0,0,0),(34,-15,10),(32,0,17),(34,15,10),(66,-9,1),(66,0,6),(66,9,1),(89,0,-19)]
@@ -99,17 +139,17 @@ def lunch(p,rot=0,z=1):
   box((0,-1,43),(46,26,6),0xfff2b066)
   star((0,-13,28),8,red,(0,12,0));text((0,-11.9,13),'LUNCH',6.95,0xff54212a)
 def dock():
- sea(-248);clouds(83);island();platform()
+ sea(-248);island();platform()
 def movie():
  if t<4:
-  camera((0,-17,134),242,-10 if t<2.11 else 21,7 if t<2.11 else 13,1040,0xff61c2fa)
+  orbit((0,-17,134),242,-10 if t<2.11 else 21,7 if t<2.11 else 13,1040,0xff61c2fa)
   bake("shrine",dock)
   u=A(0,1.18,2.42,3.88)
   arm=(49+4*u,42,-44,0)
   actor('knuckles',(0,24,6),0,arm,arm,9+5*u,4+4*u,look=9*sin(2*t))
   gem((0,-34,62.6),2.05,.11+.89*S(.16,2.09))
  elif t<6.41:
-  camera((0,-14,124),295,12 if t<5.13 else -20,8 if t<5.13 else 13,991,0xff61c2fa)
+  orbit((0,-14,124),295,12 if t<5.13 else -20,8 if t<5.13 else 13,991,0xff61c2fa)
   bake("shrine",dock)
   u=S(4.16,5.29);v=S(5.47,6.23)
   g=actor('knuckles',(-12,24,6),0,(45,42,-24,0),(82-21*u+34*v,38,-12+18*v,19),8+4*u,6+3*u,look=-9+18*sin(3*t))
@@ -119,7 +159,7 @@ def movie():
   lunch(pos,-9+9*u)
 
  elif t<10:
-  camera((-5,-29,167),369,-18 if t<8.13 else 18,9,1130,0xff65c6ff)
+  orbit((-5,-29,167),369,-18 if t<8.13 else 18,9,1130,0xff65c6ff)
   bake('inspect',dock)
   gem((27,-31,62.6),2.12)
   g=actor('model',(0,38,6),-9,51,(72,29,-19,0),9+4*A(6.6,7.47,8.64,9.42),19,look=33*S(8.42,9.63))
@@ -127,7 +167,7 @@ def movie():
   grip=g('Hand.R',(0,-2,-13))
   lunch((grip[0],grip[1]-7,grip[2]-61),(-5,7*sin(t*4),4))
  elif t<11.88 or 34<=t<36:
-  camera((0,-26,162),376,29 if t<16 else -23,11 if t<16 else 6,1110,0xff67caff)
+  orbit((0,-26,162),376,29 if t<16 else -23,11 if t<16 else 6,1110,0xff67caff)
   bake('lift',dock)
   u=S(10.12,11.87) if t<16 else 1-S(34.03,34.96)
   z=62.6+254*u
@@ -140,27 +180,27 @@ def movie():
     d=(t-34.93)*1.44;a=tau*i/13
     ball((90*d*cos(a),-24+90*d*sin(a),67+116*d*(1-d)),3.8*(1-d),sun,n=8)
  elif t<14.28:
-  camera((0,0,-30),912,14,12,1010,0xff62b4ff)
-  bake('island',lambda:(sea(-484,100),clouds(153)))
+  orbit((0,0,-30),912,14,12,1010,0xff62b4ff)
+  bake('island',lambda:(sea(-484,100)))
   u=S(11.71,14.36)
   with place((0,0,92-212*u)):
    island()
    platform();actor('knuckles',(-14,56,6),-7,47+49*u,9,nod=-9+24*u,look=-15+44*u)
  elif t<16:
-  camera((0,-6,186),358,-17,11,1060,0xff6fc2ff)
-  bake('grin',lambda:(sea(-211),clouds(192),actor('V',(0,0,0))))
+  orbit((0,-6,186),358,-17,11,1060,0xff6fc2ff)
+  bake('grin',lambda:(sea(-211),actor('V',(0,0,0))))
   pilot(nod=9*sin(7*t),look=-11+26*S(14.69,15.83))
  elif t<22:
-  camera((0,0,107),932,24 if t<18.88 else -7,18 if t<18.88 else 27,1100,0xff7dcfff)
-  bake('fleet',lambda:(sea(-43),clouds(92)))
+  orbit((0,0,107),932,24 if t<18.88 else -7,12 if t<18.88 else 20,1100,0xff7dcfff)
+  bake('fleet',lambda:(sea(-43)))
   for j in range(3):
    for i in range(3):
     position=((i-1)*141,(j-1)*153,4+6*sin(t*4+i-j))
     with place(position,-10,.43):drone()
   with place((0,0,598-243*S(16.11,22.14))):island();platform();actor('knuckles',(-14,56,6),11,12,53,look=17*sin(t*4))
  elif t<24.58:
-  camera((0,-7,161),412,-24,22,1100,0xff68c7ff)
-  bake('calling',lambda:(sea(-86),clouds(108),actor('V',(0,0,0))))
+  orbit((0,-7,161),412,-24,22,1100,0xff68c7ff)
+  bake('calling',lambda:(sea(-86),actor('V',(0,0,0))))
   beep=abs(sin((t-22)*3.71))
   for i in [-1,1]:
    for j in range(3):ring((i*85,17,166),7+j*6+beep*3,1.64,red if beep>.38 else gold,rot=(90,0,0))
@@ -237,42 +277,42 @@ def sign(x,y):
 
 def endscene():
  if t<28:
-  camera((0,42,133),458,-16 if t<26.52 else 19,9,925,0xff53cffa)
-  bake('party',lambda:(sea(-304),clouds(141),island(),banner()))
+  orbit((0,42,133),458,-16 if t<26.52 else 19,9,925,0xff53cffa)
+  bake('party',lambda:(sea(-304),island(),banner()))
   for i in range(3):partybot(-76+76*i,0,i,1+9*(i==1))
   for i in range(64):
    x=i*83%352-176;y=i*41%191-120;z=294-(i*13+136*t)%292
    box((x,y,z),(4.1,1.3,8.1),[orange,cyan,gold,mint,red][i%5],(t*81+i*37,t*150,i*83))
  elif t<30.36:
-  camera((2,-12,148),534,20,11,892,0xff68c7ff)
-  bake('flight',lambda:(sea(-146),clouds(118)))
+  orbit((2,-12,148),534,20,11,892,0xff68c7ff)
+  bake('flight',lambda:(sea(-146)))
   u=S(28.28,30.2);a=sin(u*pi)
   with place((-20+46*u,44-34*a,5+52*a),(-5*a,21*a,54-98*u)):
    actor('V',(0,0,0));pilot(bend=4*a,tilt=-8*a,look=-34*a)
    lunch((-65,-9,143),11,.67)
    if t>29.62:sandwich((-62+35*S(29.62,30.36),-5-53*S(29.62,30.36),166+54*S(29.62,30.36)),(32,t*140,19))
  elif t<34:
-  camera((0,-25,202),193,-11 if t<31.78 else 13,1,1140,0xff64ccff)
-  bake('face',lambda:(sea(-322),clouds(242),actor('V',(0,0,0))))
+  orbit((0,-25,202),193,-11 if t<31.78 else 13,1,1140,0xff64ccff)
+  bake('face',lambda:(sea(-322),actor('V',(0,0,0))))
   u=S(30.36,30.87);fall=S(32.14,33.43)
   g=pilot(nod=-8*A(30.77,31.07,31.79,32.54),look=10*sin(4*t)*S(32.46,33.42))
   x,y,z=g('Nose')
   sandwich((x-59*(1-u),y-20-42*(1-u)-fall*20,z+21*(1-u)-93*fall),(87*u-17*fall,31*(1-u),-14+12*u))
  elif t<40:
-  camera((1,0,222),447,-18 if t<38.2 else 16,3,1050,0xff65caff)
-  bake('ship',lambda:(sea(-16),clouds(164),actor('V',(0,0,0))))
+  orbit((1,0,222),447,-18 if t<38.2 else 16,3,1050,0xff65caff)
+  bake('ship',lambda:(sea(-16),actor('V',(0,0,0))))
   # Closest approach leaves a visible gap above the seat back.
   z=K(36,493,37.42,424,38.26,429,40,492)
   with place((0,0,z)):island()
  elif t<42.76:
-  camera((0,-20,122),291,-9 if t<41.33 else 11,7,1000,0xff67ccff)
-  bake('parking',lambda:(sea(-290),clouds(164),island()))
+  orbit((0,-20,122),291,-9 if t<41.33 else 11,7,1000,0xff67ccff)
+  bake('parking',lambda:(sea(-290),island()))
   u=S(40.16,41.33)
   g=actor('knuckles',(-20,12,0),6,(58+38*u,33,-11,0),17,nod=11*(1-u),look=-17+21*sin(3*t))
   x,y,z=g('Hand.L',(0,0,-22));ticket((x+3,y-17,z-28),(8*(1-u),8*sin(7*t),-11+11*u))
  else:
-  camera((3,-7,145),459,8,7,1120,0xff68ccff)
-  bake('reserved',lambda:(sea(-242),clouds(117),island(),sign(45,-27)))
+  orbit((3,-7,145),459,8,7,1120,0xff68ccff)
+  bake('reserved',lambda:(sea(-242),island(),sign(45,-27)))
   g=actor('model',(-54,24,0),23,18,(57,35,-49,-18),5,nod=12*S(43.11,44.42),look=-11+48*S(42.87,44.12))
   x,y,z=g('Hand.R',(0,0,-14));ticket((x,y-9,z-25),(2,-7,17))
 

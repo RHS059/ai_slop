@@ -134,3 +134,4 @@ extern "C" void resolve(int w,int h,int S,float focal,uint32_t *rgb,const float 
   dst[i*w/S+j]=0xff000000u|(chan(c.x)<<16)|(chan(c.y)<<8)|chan(c.z);
  }
 }
+#include "atmosphere.hpp"

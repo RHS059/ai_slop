@@ -11,7 +11,9 @@ I,P,F=ct.c_int,ct.c_void_p,ct.c_float
 lib.normals.argtypes=[I,P,I,P,P]
 lib.draw.argtypes=[I,P,P,I,P,P,P,P,I,I,F,P,P,P,P,I,I]
 lib.resolve.argtypes=[I,I,I,F,P,P,P,P,P,F]
-for op in [lib.normals,lib.draw,lib.resolve]:op.restype=None
+lib.sky.argtypes=[I,I,F,P,P,P,I,P]
+lib.mist.argtypes=[I,I,I,F,P,P,F]
+for op in [lib.normals,lib.draw,lib.resolve,lib.sky,lib.mist]:op.restype=None
 def rot(x=0,y=0,z=0):
  x,y,z=map(radians,(x,y,z))
  return np.array([[cos(z),-sin(z),0],[sin(z),cos(z),0],[0,0,1]])@np.array([[cos(x),0,sin(x)],[0,1,0],[-sin(x),0,cos(x)]])@np.array([[1,0,0],[0,cos(y),-sin(y)],[0,sin(y),cos(y)]])
@@ -90,6 +92,8 @@ class Frame:
  def resolve(self):
   dst=np.empty((self.h//self.S,self.w//self.S),'u4')
   lib.resolve(self.w,self.h,self.S,self.focal,*self.ptr,self.map_ptr,dst.ctypes.data,self.exposure)
+  if getattr(self,'metres',None):
+   lib.mist(self.w,self.h,self.S,self.focal,self.depth.ctypes.data,dst.ctypes.data,self.metres/self.S)
   return dst
  def image(self):
   a=self.resolve()

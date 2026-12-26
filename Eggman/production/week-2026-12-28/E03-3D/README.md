@@ -14,6 +14,12 @@ The three Blender 4.3.2 projects in [scenes/](scenes/) contain solid triangle me
 
 In Object Mode, rotate a joint around its own origin. Child parts follow the parent. Select **Head** to turn the head, **Hand.R** to move the right glove or **Pupil.L** to shift the left pupil. The `Paint` color attribute holds the material swatches. Camera view gives the original framing. Orbit in Material Preview to inspect contact from the other side.
 
+## Change sky and distance
+
+Both animated scenes use a moving perspective camera. In Blender, open **Cloud banks • world space** to select a near, middle or far cloud volume. Each uses a linked sphere mesh with a shader that integrates light over a viewing ray through the ellipsoid. Move or scale an object to reshape the sky. The World shader controls the elevation gradient and directional solar glow. The ocean and headlands share a distance haze node in the paint material.
+
+The episode renderer uses the same cloud placements from [atmosphere.py](atmosphere.py). [atmosphere.hpp](atmosphere.hpp) computes world directions, cloud optical thickness, edge turbulence and marine haze. The distant sky has no camera-facing geometry. The Blender copies use their own shaders and lights, so cloud edges and colors will differ slightly.
+
 ## Rebuild the whole episode
 
 The full 2,700-frame timeline lives in [e03.py](e03.py). The two animated Blender scenes cover its opening 6.42 seconds. They are independent editing copies. Changes in Blender stay in the saved scene. To change the episode render, edit the timing and positions in Python.
