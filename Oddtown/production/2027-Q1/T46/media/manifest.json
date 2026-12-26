@@ -1,0 +1,22 @@
+{
+  "file": "T46-I-Lost-My-Bounce.mp4",
+  "bytes": 17012168,
+  "sha256": "6a18aa2342fb294de7329a9f17c3896d989c5f0f7ea8e59360e1b646018556e7",
+  "parts": [
+    {
+      "name": "T46-I-Lost-My-Bounce.mp4.001",
+      "bytes": 6000000,
+      "sha256": "4c63744f484ddd4355788d5dfebf32d905db826cb7105a2956d6c7184190bf94"
+    },
+    {
+      "name": "T46-I-Lost-My-Bounce.mp4.002",
+      "bytes": 6000000,
+      "sha256": "7c60a8deb70b7a73b59e551e995f65fd7bda21f4850a47df34eec535f2fc0992"
+    },
+    {
+      "name": "T46-I-Lost-My-Bounce.mp4.003",
+      "bytes": 5012168,
+      "sha256": "87c6d63c995ec6fa0b78bd7be6a4a8ed30fcedd1a704acfe60d74b7a0d38459d"
+    }
+  ]
+}

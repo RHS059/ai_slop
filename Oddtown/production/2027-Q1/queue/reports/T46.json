@@ -1,1 +1,14 @@
-{"id":"T46","status":"in_progress"}
+{
+  "id": "T46",
+  "status": "blocked",
+  "master": {
+    "file": "T46-I-Lost-My-Bounce.mp4",
+    "bytes": 17012168,
+    "frames": 2400,
+    "fps": 60,
+    "sha256": "6a18aa2342fb294de7329a9f17c3896d989c5f0f7ea8e59360e1b646018556e7"
+  },
+  "blockers": [
+    "youtube_daily_limit"
+  ]
+}
