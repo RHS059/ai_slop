@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.93,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:00.93,0:00:01.68,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}YOU BUY {\c&H004BD9FF&}WEATHER{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.68,0:00:03.05,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}BY THE {\c&H004BD9FF&}CUP{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:04.20,0:00:05.02,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}I ORDERED
+Dialogue: 0,0:00:05.02,0:00:05.92,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}A LITTLE {\c&H004BD9FF&}RAIN{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.92,0:00:07.12,Town,,0,0,0,,{\an5\pos(511,1540)\fs61}FOR MY TOMATOES.
+Dialogue: 0,0:00:07.83,0:00:09.05,Town,,0,0,0,,{\an5\pos(511,1540)\fs61}ON THE WAY HOME,
+Dialogue: 0,0:00:09.05,0:00:09.70,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}I {\c&H004BD9FF&}SPILLED{\c&H00FFFFFF&} MINE
+Dialogue: 0,0:00:09.70,0:00:11.17,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}IN THE {\c&H004BD9FF&}LIBRARY{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:11.95,0:00:12.52,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}THE {\c&H004BD9FF&}CLOUD{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.52,0:00:13.02,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}FLOATED UP TO
+Dialogue: 0,0:00:13.02,0:00:13.78,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}THE {\c&H004BD9FF&}GEOGRAPHY{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.78,0:00:14.97,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}SHELF
+Dialogue: 0,0:00:14.97,0:00:15.98,Town,,0,0,0,,{\an5\pos(511,1540)\fs61}AND TURNED {\c&H004BD9FF&}GRAY{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:16.87,0:00:17.60,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}PRIYA GRABBED
+Dialogue: 0,0:00:17.60,0:00:18.25,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}AN {\c&H004BD9FF&}ATLAS{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:18.25,0:00:18.88,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}QUICK!
+Dialogue: 0,0:00:18.88,0:00:19.42,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}FIND SOMEWHERE
+Dialogue: 0,0:00:19.42,0:00:20.77,Town,,0,0,0,,{\an5\pos(511,1540)\fs61}THAT NEEDS {\c&H004BD9FF&}RAIN{\c&H00FFFFFF&}!
+Dialogue: 0,0:00:21.43,0:00:22.02,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}I TIPPED
+Dialogue: 0,0:00:22.02,0:00:22.67,Town,,0,0,0,,{\an5\pos(511,1540)\fs61}THE {\c&H004BD9FF&}CLOUD{\c&H00FFFFFF&} TOWARD
+Dialogue: 0,0:00:22.67,0:00:23.28,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}THE {\c&H004BD9FF&}ATLANTIC{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.28,0:00:24.08,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}OCEAN.
+Dialogue: 0,0:00:25.12,0:00:25.70,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}EVERY BOOK
+Dialogue: 0,0:00:25.70,0:00:26.50,Town,,0,0,0,,{\an5\pos(511,1540)\fs61}STAYED PERFECTLY
+Dialogue: 0,0:00:26.50,0:00:27.27,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}DRY.
+Dialogue: 0,0:00:27.27,0:00:28.05,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}WELL, EXCEPT
+Dialogue: 0,0:00:28.05,0:00:28.98,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}THE {\c&H004BD9FF&}ATLAS{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:29.42,0:00:30.08,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}THEN WE HEARD
+Dialogue: 0,0:00:30.08,0:00:31.53,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}A TINY HORN.
+Dialogue: 0,0:00:31.53,0:00:32.75,Town,,0,0,0,,{\an5\pos(511,1540)\fs61}THE {\c&H004BD9FF&}BOATS{\c&H00FFFFFF&} MOVED!
+Dialogue: 0,0:00:33.68,0:00:34.53,Town,,0,0,0,,{\an5\pos(511,1540)\fs61}THEY’D BEEN STUCK
+Dialogue: 0,0:00:34.53,0:00:35.83,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}ON PAGE {\c&H004BD9FF&}TWELVE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.83,0:00:36.67,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}FOR A HUNDRED
+Dialogue: 0,0:00:36.67,0:00:37.58,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}{\c&H004BD9FF&}YEARS{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:38.10,0:00:39.10,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}WHERE WOULD YOU
+Dialogue: 0,0:00:39.10,0:00:40.62,Town,,0,0,0,,{\an5\pos(511,1540)\fs68}POUR YOUR {\c&H004BD9FF&}RAIN{\c&H00FFFFFF&}?

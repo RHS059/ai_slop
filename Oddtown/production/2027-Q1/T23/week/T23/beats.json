@@ -1,0 +1,79 @@
+{
+  "id": "T23",
+  "title": "I Ordered a Little Rain",
+  "fps": 60,
+  "duration": 41,
+  "frames": 2460,
+  "beats": [
+    {
+      "start": 0,
+      "end": 4.2,
+      "place": "weather20",
+      "text": "In this town, you buy weather by the cup.",
+      "action": "A striped cup catches a tiny cloud at the forecast counter."
+    },
+    {
+      "start": 4.2,
+      "end": 7.8,
+      "place": "weather20",
+      "text": "I ordered a little rain for my tomatoes.",
+      "action": "Joe reaches toward the cup as it starts to wobble."
+    },
+    {
+      "start": 7.8,
+      "end": 11.8,
+      "place": "hall",
+      "text": "On the way home, I spilled mine in the library.",
+      "action": "Joe walks into the reading room. The cup tips and the storm slips over its rim."
+    },
+    {
+      "start": 11.8,
+      "end": 16.7,
+      "place": "hall",
+      "text": "The cloud floated up to the geography shelf and turned gray.",
+      "action": "The cloud climbs and swells over the books. Joe looks up."
+    },
+    {
+      "start": 16.7,
+      "end": 21.1,
+      "place": "hall",
+      "text": "Priya grabbed an atlas. Quick! Find somewhere that needs rain!",
+      "action": "Priya lifts an open atlas. Joe points to the map."
+    },
+    {
+      "start": 21.1,
+      "end": 25,
+      "place": "hall",
+      "text": "I tipped the cloud toward the Atlantic Ocean.",
+      "action": "Joe tilts the storm. The camera follows a drop into the page."
+    },
+    {
+      "start": 25,
+      "end": 29.2,
+      "place": "hall",
+      "text": "Every book stayed perfectly dry. Well, except the atlas.",
+      "action": "Water fills only the blue coast. The rest of the shelf stays dry."
+    },
+    {
+      "start": 29.2,
+      "end": 33.5,
+      "place": "hall",
+      "text": "Then we heard a tiny horn. The boats moved!",
+      "action": "A miniature ferry lifts from the printed water and turns."
+    },
+    {
+      "start": 33.5,
+      "end": 37.8,
+      "place": "hall",
+      "text": "They’d been stuck on page twelve for a hundred years.",
+      "action": "Two sailboats follow the ferry across the page. Priya holds the atlas up to Joe."
+    },
+    {
+      "start": 37.8,
+      "end": 41,
+      "place": "hall",
+      "text": "Where would you pour your rain?",
+      "action": "A wave carries the ferry past Joe’s cup."
+    }
+  ]
+}
