@@ -1,1 +1,14 @@
-{"id":"T55","status":"in_progress"}
+{
+  "id": "T55",
+  "status": "blocked",
+  "master": {
+    "file": "T55-My-Pencil-Wrote-Back.mp4",
+    "bytes": 13335982,
+    "frames": 2340,
+    "fps": 60,
+    "sha256": "632a0c0adba3a887dbd60eb4e766bb19a208361f211091fe9ab786dcc5e6a11c"
+  },
+  "blockers": [
+    "youtube_daily_limit"
+  ]
+}

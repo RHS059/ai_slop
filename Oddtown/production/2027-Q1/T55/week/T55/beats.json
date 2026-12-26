@@ -1,0 +1,75 @@
+{
+  "id": "T55",
+  "title": "My Pencil Wrote Back",
+  "fps": 60,
+  "duration": 39,
+  "frames": 2340,
+  "beats": [
+    {
+      "start": 0,
+      "end": 5.4,
+      "text": "In this town, the first thing you write each day gets an answer.",
+      "action": "Look down at the open exercise book in the reading room."
+    },
+    {
+      "start": 5.4,
+      "end": 8.3,
+      "text": "I write, “I hate math.”",
+      "action": "Follow the pencil as it writes the first sentence."
+    },
+    {
+      "start": 8.3,
+      "end": 12.8,
+      "text": "Four words run backwards up the margin.",
+      "action": "Travel backward up the margin with the four fresh words."
+    },
+    {
+      "start": 12.8,
+      "end": 15.7,
+      "text": "“Math hates you too.”",
+      "action": "Hold the whole reply in frame."
+    },
+    {
+      "start": 15.7,
+      "end": 19.3,
+      "text": "I rub them out and write, “Why?”",
+      "action": "Brush away the reply and write the question."
+    },
+    {
+      "start": 19.3,
+      "end": 23.6,
+      "text": "“You always leave my answers blank.”",
+      "action": "Tilt down from the pencil to the new answer."
+    },
+    {
+      "start": 23.6,
+      "end": 27.1,
+      "text": "I look down the page. Every single one.",
+      "action": "Pan over the empty spaces on the page."
+    },
+    {
+      "start": 27.1,
+      "end": 31.3,
+      "text": "So I give the first problem an honest try.",
+      "action": "Watch the pencil work through the first problem."
+    },
+    {
+      "start": 31.3,
+      "end": 34,
+      "text": "Math draws me a star.",
+      "action": "A small star appears beside the answer."
+    },
+    {
+      "start": 34,
+      "end": 36.2,
+      "text": "I draw one back.",
+      "action": "Draw a second star alongside it."
+    },
+    {
+      "start": 36.2,
+      "end": 39,
+      "text": "What would you ask math?",
+      "action": "Leave both stars visible under the closing question."
+    }
+  ]
+}

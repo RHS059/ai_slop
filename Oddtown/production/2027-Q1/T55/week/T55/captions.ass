@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.98,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:00.98,0:00:01.83,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE FIRST THING
+Dialogue: 0,0:00:01.83,0:00:02.65,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}YOU {\c&H004BD9FF&}WRITE{\c&H00FFFFFF&} EACH
+Dialogue: 0,0:00:02.65,0:00:03.17,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}DAY GETS AN
+Dialogue: 0,0:00:03.17,0:00:05.40,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}ANSWER{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:05.40,0:00:06.48,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I {\c&H004BD9FF&}WRITE{\c&H00FFFFFF&},
+Dialogue: 0,0:00:06.48,0:00:08.30,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}“I {\c&H004BD9FF&}HATE{\c&H00FFFFFF&} {\c&H004BD9FF&}MATH{\c&H00FFFFFF&}.”
+Dialogue: 0,0:00:08.30,0:00:09.55,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}FOUR {\c&H004BD9FF&}WORDS{\c&H00FFFFFF&} RUN
+Dialogue: 0,0:00:09.55,0:00:10.20,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}BACKWARDS UP THE
+Dialogue: 0,0:00:10.20,0:00:12.80,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}MARGIN{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:12.80,0:00:14.00,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}“{\c&H004BD9FF&}MATH{\c&H00FFFFFF&} {\c&H004BD9FF&}HATES{\c&H00FFFFFF&} YOU
+Dialogue: 0,0:00:14.00,0:00:15.70,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}TOO.”
+Dialogue: 0,0:00:15.70,0:00:17.13,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I RUB THEM OUT
+Dialogue: 0,0:00:17.13,0:00:18.00,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AND {\c&H004BD9FF&}WRITE{\c&H00FFFFFF&},
+Dialogue: 0,0:00:18.00,0:00:19.30,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}“{\c&H004BD9FF&}WHY{\c&H00FFFFFF&}?”
+Dialogue: 0,0:00:19.30,0:00:20.12,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}“YOU ALWAYS
+Dialogue: 0,0:00:20.12,0:00:20.95,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}LEAVE MY {\c&H004BD9FF&}ANSWERS{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.95,0:00:23.60,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}BLANK{\c&H00FFFFFF&}.”
+Dialogue: 0,0:00:23.60,0:00:24.93,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I LOOK DOWN THE
+Dialogue: 0,0:00:24.93,0:00:25.33,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}PAGE.
+Dialogue: 0,0:00:25.33,0:00:26.02,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}EVERY SINGLE
+Dialogue: 0,0:00:26.02,0:00:27.10,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}ONE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:27.10,0:00:28.28,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}SO I GIVE THE
+Dialogue: 0,0:00:28.28,0:00:29.03,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}FIRST {\c&H004BD9FF&}PROBLEM{\c&H00FFFFFF&} AN
+Dialogue: 0,0:00:29.03,0:00:31.30,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}HONEST {\c&H004BD9FF&}TRY{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:31.30,0:00:32.48,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}MATH{\c&H00FFFFFF&} DRAWS ME A
+Dialogue: 0,0:00:32.48,0:00:34.00,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}STAR{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:34.00,0:00:36.20,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}I DRAW {\c&H004BD9FF&}ONE{\c&H00FFFFFF&} BACK.
+Dialogue: 0,0:00:36.20,0:00:37.03,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WHAT WOULD YOU
+Dialogue: 0,0:00:37.03,0:00:39.00,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ASK {\c&H004BD9FF&}MATH{\c&H00FFFFFF&}?

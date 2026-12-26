@@ -1,0 +1,22 @@
+{
+  "file": "T55-My-Pencil-Wrote-Back.mp4",
+  "bytes": 13335982,
+  "sha256": "632a0c0adba3a887dbd60eb4e766bb19a208361f211091fe9ab786dcc5e6a11c",
+  "parts": [
+    {
+      "name": "T55-My-Pencil-Wrote-Back.mp4.001",
+      "bytes": 6000000,
+      "sha256": "d909a83c955bfed6adb53b274ada0b8e7a29cc5e0dee52a7af4fe44888b4b3fb"
+    },
+    {
+      "name": "T55-My-Pencil-Wrote-Back.mp4.002",
+      "bytes": 6000000,
+      "sha256": "240f92983b2cdd4ccc48a9d73675cc7b218ce9450aeedcb080192e5d2751a711"
+    },
+    {
+      "name": "T55-My-Pencil-Wrote-Back.mp4.003",
+      "bytes": 1335982,
+      "sha256": "85b22cdbaf3b0ec3f71110e622cf786093c92d5a0311d5b4691530e91fd86ccb"
+    }
+  ]
+}
