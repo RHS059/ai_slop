@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.22,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN THIS {\c&H004BD9FF&}TOWN{\c&H00FFFFFF&},
+Dialogue: 0,0:00:01.22,0:00:02.12,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}YOUR {\c&H004BD9FF&}REPORT CARD{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.12,0:00:02.73,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}GRADES{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.73,0:00:04.48,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}EVERYTHING.
+Dialogue: 0,0:00:04.48,0:00:05.52,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I JUST {\c&H004BD9FF&}FAILED{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.52,0:00:07.10,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}RECESS{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:07.10,0:00:07.97,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}EVERY TIME
+Dialogue: 0,0:00:07.97,0:00:09.43,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I WIN AT {\c&H004BD9FF&}TAG{\c&H00FFFFFF&},
+Dialogue: 0,0:00:09.43,0:00:10.07,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}MY {\c&H004BD9FF&}SCORE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.07,0:00:10.98,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}GOES {\c&H004BD9FF&}DOWN{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:10.98,0:00:12.87,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}I CATCH EVERYBODY.
+Dialogue: 0,0:00:12.87,0:00:14.30,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}EVEN THE {\c&H004BD9FF&}COACH{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:14.30,0:00:15.10,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WELL,
+Dialogue: 0,0:00:15.10,0:00:16.58,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}ALMOST EVERYBODY.
+Dialogue: 0,0:00:16.58,0:00:17.48,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE NEW {\c&H004BD9FF&}KID{\c&H00FFFFFF&}’S
+Dialogue: 0,0:00:17.48,0:00:18.65,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ON {\c&H004BD9FF&}A{\c&H00FFFFFF&} {\c&H004BD9FF&}BENCH{\c&H00FFFFFF&},
+Dialogue: 0,0:00:18.65,0:00:19.42,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}DRAWING{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.42,0:00:20.60,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ALL BY HIMSELF.
+Dialogue: 0,0:00:20.60,0:00:21.55,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}SO I SIT {\c&H004BD9FF&}DOWN{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.55,0:00:23.02,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}NEXT TO HIM
+Dialogue: 0,0:00:23.02,0:00:23.62,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AND ASK
+Dialogue: 0,0:00:23.62,0:00:24.88,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}FOR {\c&H004BD9FF&}A{\c&H00FFFFFF&} {\c&H004BD9FF&}PENCIL{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:24.88,0:00:25.48,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}HE DRAWS
+Dialogue: 0,0:00:25.48,0:00:26.45,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}A{\c&H00FFFFFF&} {\c&H004BD9FF&}STARTING LINE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.45,0:00:27.03,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}RIGHT ACROSS
+Dialogue: 0,0:00:27.03,0:00:28.40,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE {\c&H004BD9FF&}GRASS{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:28.40,0:00:30.02,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THEN HE {\c&H004BD9FF&}TAGS{\c&H00FFFFFF&} ME
+Dialogue: 0,0:00:30.02,0:00:31.90,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AND TAKES {\c&H004BD9FF&}OFF{\c&H00FFFFFF&}!
+Dialogue: 0,0:00:31.90,0:00:32.73,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WE BOTH
+Dialogue: 0,0:00:32.73,0:00:34.73,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}GET AN {\c&H004BD9FF&}A{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:34.73,0:00:35.88,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}MY {\c&H004BD9FF&}SANDWICH{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.88,0:00:37.98,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}STILL NEEDS {\c&H004BD9FF&}WORK{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:37.98,0:00:38.83,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WHAT WOULD YOU
+Dialogue: 0,0:00:38.83,0:00:41.00,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}GET AN {\c&H004BD9FF&}A{\c&H00FFFFFF&} IN?

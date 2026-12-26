@@ -1,0 +1,57 @@
+{
+  "file": "T28-I-Failed-Recess.mp4",
+  "bytes": 54674218,
+  "sha256": "e93cbce7b31f3b88a5e0bed95bf2b9ab4b3dd27fe3d6d459a9cd565d3df3cf9b",
+  "parts": [
+    {
+      "name": "T28-I-Failed-Recess.mp4.001",
+      "bytes": 6000000,
+      "sha256": "e6e4fcd98dbfe617591fe1db619670325d19a70a842317f05abda93f57e308de"
+    },
+    {
+      "name": "T28-I-Failed-Recess.mp4.002",
+      "bytes": 6000000,
+      "sha256": "6c52e339710363f0c28e098a128dfd2cf6f70d5d454063f5d365f28686e2f643"
+    },
+    {
+      "name": "T28-I-Failed-Recess.mp4.003",
+      "bytes": 6000000,
+      "sha256": "0a021fb7b57ffc02cc87ba78f3c6ff779a107f146697fe1e2e70c377ba181db4"
+    },
+    {
+      "name": "T28-I-Failed-Recess.mp4.004",
+      "bytes": 6000000,
+      "sha256": "3c0cf5cf0ac093f27b4bf8390e08ab2b6b9fe55c609a20fff217a534f36f18b4"
+    },
+    {
+      "name": "T28-I-Failed-Recess.mp4.005",
+      "bytes": 6000000,
+      "sha256": "77fbfaded988fcfeb0bc14ffc081fa199dafe49393b5feca963f896ca6ade3dd"
+    },
+    {
+      "name": "T28-I-Failed-Recess.mp4.006",
+      "bytes": 6000000,
+      "sha256": "2992ce11079ba90a9b9cc7234e1047a74620f556360c8c2e431e6808bfbfedb2"
+    },
+    {
+      "name": "T28-I-Failed-Recess.mp4.007",
+      "bytes": 6000000,
+      "sha256": "1905de2957340447ca698a418a1a493045d771cf15b62b4f29809e650415874c"
+    },
+    {
+      "name": "T28-I-Failed-Recess.mp4.008",
+      "bytes": 6000000,
+      "sha256": "843c6db70d42570474e71ec55e47772bb05e69cb3378ee799e1e0a1c3cd5767d"
+    },
+    {
+      "name": "T28-I-Failed-Recess.mp4.009",
+      "bytes": 6000000,
+      "sha256": "bbaa5d054ac53d8bf736b1b2b72193b065e25f0924fdb491b3bab5c75c93008d"
+    },
+    {
+      "name": "T28-I-Failed-Recess.mp4.010",
+      "bytes": 674218,
+      "sha256": "d6082e8b2898b6900d9ea9b0904c9467841d2a9401f75f6e39f02ad4bb02173f"
+    }
+  ]
+}

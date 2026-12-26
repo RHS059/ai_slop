@@ -1,1 +1,11 @@
-{"id":"T28","status":"in_progress"}
+{
+  "id": "T28",
+  "status": "ready_for_review",
+  "master": {
+    "file": "T28-I-Failed-Recess.mp4",
+    "bytes": 54674218,
+    "frames": 2460,
+    "fps": 60,
+    "sha256": "e93cbce7b31f3b88a5e0bed95bf2b9ab4b3dd27fe3d6d459a9cd565d3df3cf9b"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "episode": "T28",
+  "title": "I Failed Recess",
+  "seconds": 41,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "capture": [
+    540,
+    960
+  ],
+  "frames": 2460,
+  "shots": 24,
+  "captions": 34,
+  "renderer": "Oddtown Three.js r180",
+  "sha256": "e93cbce7b31f3b88a5e0bed95bf2b9ab4b3dd27fe3d6d459a9cd565d3df3cf9b",
+  "bytes": 54674218,
+  "file": "T28-I-Failed-Recess.mp4"
+}

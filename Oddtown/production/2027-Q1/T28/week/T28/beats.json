@@ -1,0 +1,81 @@
+{
+  "id": "T28",
+  "title": "I Failed Recess",
+  "fps": 60,
+  "duration": 41,
+  "frames": 2460,
+  "beats": [
+    {
+      "start": 0,
+      "end": 4.6,
+      "text": "In this town, your report card grades everything.",
+      "action": "Joe’s shirt pocket flicks open over the meadow. The report card pops up."
+    },
+    {
+      "start": 4.6,
+      "end": 7.1,
+      "text": "I just failed recess.",
+      "action": "Close on the red F. His smile collapses."
+    },
+    {
+      "start": 7.1,
+      "end": 10.9,
+      "text": "Every time I win at tag, my score goes down.",
+      "action": "Flash back to the tag that dropped his grade."
+    },
+    {
+      "start": 10.9,
+      "end": 14.3,
+      "text": "I catch everybody. Even the coach.",
+      "action": "The coach gets tagged and staggers to a stop."
+    },
+    {
+      "start": 14.3,
+      "end": 16.5,
+      "text": "Well, almost everybody.",
+      "action": "Joe spots somebody off the field."
+    },
+    {
+      "start": 16.5,
+      "end": 20.6,
+      "text": "The new kid’s on a bench, drawing all by himself.",
+      "action": "Bo sketches two runners, sitting at the far end of the park bench."
+    },
+    {
+      "start": 20.6,
+      "end": 24.8,
+      "text": "So I sit down next to him and ask for a pencil.",
+      "action": "Joe joins him and opens a hand."
+    },
+    {
+      "start": 24.8,
+      "end": 28.4,
+      "text": "He draws a starting line right across the grass.",
+      "action": "The camera pans with the pencil out of the sketch and into the grass."
+    },
+    {
+      "start": 28.4,
+      "end": 31.5,
+      "text": "Then he tags me and takes off!",
+      "action": "Bo springs forward and tags Joe, then dashes away."
+    },
+    {
+      "start": 31.5,
+      "end": 34.3,
+      "text": "We both get an A.",
+      "action": "The runners’ pockets flash matching green grades."
+    },
+    {
+      "start": 34.3,
+      "end": 37.4,
+      "text": "My sandwich still needs work.",
+      "action": "A wobbly lunch gets its own report card."
+    },
+    {
+      "start": 37.4,
+      "end": 41,
+      "text": "What would you get an A in?",
+      "action": "Bo catches the tomato. Joe raises a half to share."
+    }
+  ]
+}
