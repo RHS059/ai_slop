@@ -1,0 +1,47 @@
+{
+  "file": "T23-I-Ordered-a-Little-Rain.mp4",
+  "bytes": 43144224,
+  "sha256": "b0f0129354565a476a5f69359d08383e0f017c6e7b60e73b6aa4115b72461d5e",
+  "parts": [
+    {
+      "name": "T23-I-Ordered-a-Little-Rain.mp4.001",
+      "bytes": 6000000,
+      "sha256": "d9e559fdbdcda765043a1155ed362bc4f94d7ffc75de8b5375ab409e256f3dec"
+    },
+    {
+      "name": "T23-I-Ordered-a-Little-Rain.mp4.002",
+      "bytes": 6000000,
+      "sha256": "0c65b157ba1552436bc6251ab706f83aed83a37fa6cde90f0f9a48a78257f9b9"
+    },
+    {
+      "name": "T23-I-Ordered-a-Little-Rain.mp4.003",
+      "bytes": 6000000,
+      "sha256": "7e1615c05c0b45a84786e8fd64343eebe433146c734f97f84c212a6e559e3dfc"
+    },
+    {
+      "name": "T23-I-Ordered-a-Little-Rain.mp4.004",
+      "bytes": 6000000,
+      "sha256": "86af753a9008370868c01ab4254809657233d3574eab9a2266f04a97319836ea"
+    },
+    {
+      "name": "T23-I-Ordered-a-Little-Rain.mp4.005",
+      "bytes": 6000000,
+      "sha256": "84b0a3bd612ba773096ecf983afc5c9c333de8799362b4bf1ba0b921591fa336"
+    },
+    {
+      "name": "T23-I-Ordered-a-Little-Rain.mp4.006",
+      "bytes": 6000000,
+      "sha256": "e9c66735426c140729d718e22d65f38a1e6e96064b42a981e29d5ffb5f390195"
+    },
+    {
+      "name": "T23-I-Ordered-a-Little-Rain.mp4.007",
+      "bytes": 6000000,
+      "sha256": "ee4b37a891335348f12a98b374f423d86f11bf3bf224f2fdc64d6d2f95d334a7"
+    },
+    {
+      "name": "T23-I-Ordered-a-Little-Rain.mp4.008",
+      "bytes": 1144224,
+      "sha256": "44244f31d70a0b2c60ee602982107b4955735e41cc3f2e80727c7df4e9bb5933"
+    }
+  ]
+}
