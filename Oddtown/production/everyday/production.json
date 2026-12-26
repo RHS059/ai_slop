@@ -1,0 +1,13 @@
+{
+  "default_score": "Oddtown • neutral, no drums",
+  "source": "audio/music.wav",
+  "sha256": "5af04305f9a0de46b21736ff0586a5189caeb67f99e13001e8039f537056aca3",
+  "instrumentation": ["Keys", "Pad", "Sub"],
+  "sample_rate": 48000,
+  "channels": 2,
+  "seasonal_dressing": false,
+  "seasonal_music": false,
+  "score_source": "https://github.com/RHS059/ai_slop/blob/main/Oddtown/production/audio/neutral/score.py",
+  "stem_source": "https://github.com/RHS059/ai_slop/blob/main/Oddtown/production/audio/neutral/stems.py",
+  "session": "https://drive.google.com/file/d/1AUeUHMk5HskdThVV2ywmA3uRBhEO_R3_/view"
+}

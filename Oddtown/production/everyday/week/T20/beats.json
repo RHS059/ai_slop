@@ -1,0 +1,45 @@
+{
+  "id": "T20",
+  "title": "One Pancake for the Whole Town",
+  "fps": 60,
+  "duration": 44,
+  "frames": 2640,
+  "beats": [
+    {
+      "start": 0,
+      "end": 6,
+      "text": "In this town, breakfast falls from the sky. Today they predicted one pancake.",
+      "action": "Flip the weather board to a single pancake. A fork clinks."
+    },
+    {
+      "start": 6,
+      "end": 14,
+      "text": "One pancake for everybody? The mayor runs out with his best china and stands right in the middle of town.",
+      "action": "Push toward a tiny plate held under empty sky."
+    },
+    {
+      "start": 14,
+      "end": 20,
+      "text": "Then it gets dark. Really dark. A yellow block floats past the clock tower.",
+      "action": "Sweep a round shadow over the square. Track the yellow block."
+    },
+    {
+      "start": 20,
+      "end": 28,
+      "text": "That’s butter. It’s the size of a car! I tell everyone to push the picnic tables together.",
+      "action": "Reveal the wrapper. Move tables into a grid in two cuts."
+    },
+    {
+      "start": 28,
+      "end": 38,
+      "text": "The pancake lands from the bank steps to the mayor’s front gate. We cut him a piece exactly the size of his plate.",
+      "action": "Soft landing. Cut from a giant circle to the little matching plate."
+    },
+    {
+      "start": 38,
+      "end": 44,
+      "text": "Then the weather report comes back on. Everybody inside. We’re expecting one drop of syrup.",
+      "action": "A single amber drop fills the sky. Empty the square before it lands."
+    }
+  ]
+}

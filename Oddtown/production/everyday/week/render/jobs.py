@@ -73,7 +73,7 @@ class Title:
   assert abs(float(au['duration'])-self.dur)<.025 and au['codec_type']=='audio'
   sig=self.sig();stage=self.work/'mux.mp4'
   start=time.time();status('CAPTION',self.file,cc.count('Dialogue:'))
-  run('ffmpeg','-v','error','-nostdin','-threads','2','-filter_threads','2','-i',self.silent,'-i',self.a,'-vf',f'scale=1080:1920:flags=lanczos:in_color_matrix=bt601:out_color_matrix=bt709,setsar=1,format=yuv420p,ass={self.cc}','-c:v','libx264','-threads','4','-preset','superfast','-crf','17','-maxrate',f'{min(14500,int(755000/self.dur))}k','-bufsize','16M','-g','120','-color_primaries','bt709','-colorspace','bt709','-color_trc','bt709','-c:a','aac','-ar','48000','-ac','2','-b:a','192k','-movflags','+faststart','-metadata','title='+self.beats['title'],'-metadata','artist=Oddtown','-y',stage,timeout=480)
+  run('ffmpeg','-v','error','-nostdin','-threads','2','-filter_threads','2','-i',self.silent,'-i',self.a,'-vf',f'scale=1080:1920:flags=lanczos:in_color_matrix=bt601:out_color_matrix=bt709,setsar=1,format=yuv420p,ass={self.cc}','-c:v','libx264','-threads','4','-preset','superfast','-crf','17','-maxrate',f'{min(14500,int(755000/self.dur))}k','-bufsize','16M','-g','120','-color_primaries','bt709','-colorspace','bt709','-color_trc','bt709','-c:a','aac','-ar','48000','-ac','2','-b:a','256k','-movflags','+faststart','-metadata','title='+self.beats['title'],'-metadata','artist=Oddtown','-y',stage,timeout=480)
   assert self.valid(stage,True)
   assert stage.stat().st_size < 104857600
   assert sig==Title(self.n).sig(),'Inputs changed during mux'

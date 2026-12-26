@@ -77,6 +77,7 @@ def build(source,out):
     shutil.copytree(source/'week/fonts',week/'fonts')
     for f in ('core.mjs','shapes.mjs','kit.mjs'):shutil.copy2(source/'week'/f,week/f)
     for f in ('package.json','requirements.txt'):shutil.copy2(source/f,out/f)
+    (out/'requirements.txt').write_text('numpy>=1.24,<3\nscipy>=1.10,<2\n')
     (mod/'week').mkdir()
     (mod/'places').mkdir()
     places=read(HERE/'places.json')
@@ -107,20 +108,33 @@ def build(source,out):
     save(root/'asset-catalog.json',{'assets':base['assets'],'assetKinds':base['assetKinds'],'places':places})
     save(root/'places.json',places)
     configure(out,places)
-    # Only these three have replacement timelines. Do not copy the other cuts.
-    for item in ('render/jobs.py','press/portrait.jpg'):
+    # Preserve the archived winter timelines as recompilation inputs.
+    for item in ('render/jobs.py','press/portrait.jpg','banner/mayor.jpg'):
         (week/item).parent.mkdir(parents=True,exist_ok=True)
         shutil.copy2(HERE/'week'/item,week/item)
-    for tag in ('T01','T02','T03'):
+    for tag in (f'T{i:02}' for i in range(1,22)):
         (week/tag).mkdir()
         for item in ('beats.json','captions.json','captions.ass'):
             shutil.copy2(HERE/'week'/tag/item,week/tag/item)
         folder=out/'raw'/tag
         folder.mkdir(parents=True)
         shutil.copy2(source/'week'/tag/'project.json',folder)
-        for f in (source/'key/studio/models/week').glob(tag+'_*.glb'):
-            if not re.search('townBadge|hallBadge|_missing[.]|_box[.]|_lane[.]|_found[.]',f.name):
-                shutil.copy2(f,mod/'week')
+        for key,file in read(folder/'project.json')['assets'].items():
+            if not file.startswith('./models/week/') or re.search('_townBadge|_hallBadge|winter_',key):continue
+            if not (root/file).is_file():shutil.copy2(source/'key/studio'/file,root/file)
+    # Level the square above the grass and put the camera just north of its original scout.
+    g,d=unpack(mod/'places/clock_walk.glb')
+    for n in g['nodes']:
+        if n['name']=='Floor.Square.path':n['translation']=[0,.003,0]
+        if n['name']=='Map origin':n['translation']=[0,0,-1.2]
+    pack(mod/'places/plaza.glb',g,d)
+    for file in ('attach.py','neutral.py','production.json','episodes.json','block04.mjs','block04extra.mjs','block13.mjs','stage04.json','stage13.json','recast.mjs'):
+        if (HERE/file).is_file():shutil.copy2(HERE/file,out/file)
+    for candidate in (HERE/'audio/music.wav',HERE.parent/'audio/neutral/music.wav'):
+        if candidate.is_file():
+            (out/'audio').mkdir(exist_ok=True)
+            shutil.copy2(candidate,out/'audio/music.wav')
+            break
     if (HERE/'scouts').is_dir():shutil.copytree(HERE/'scouts',out/'scouts')
     for name in ('compile.mjs','block.mjs','stage.json','masters.json','release.py','render.py','scout.mjs','build.py','grade.py','places.json'):
         if (HERE/name).is_file():shutil.copy2(HERE/name,out/name)
@@ -181,7 +195,7 @@ const key=(a,f)=>""")
         text=text.replace("title:'Animation Workbench',","title:'Oddtown',christmas:false,")
         text=text.replace("if(['town','bluehouse','mansion'].includes(s.stage))", "if(['bluehouse','mansion'].includes(s.stage))")
         text=text.replace("if(p.christmas)christmasDressing=createChristmasDressing(stageNode,{assetId:s.stage,", "if(p.christmas)christmasDressing=createChristmasDressing(stageNode,{assetId:base.places?.[s.stage]?.source||s.stage,")
-        named="{tour:'../../week/T99/project.json',T01:'../../week/T01/project.json',T02:'../../week/T02/project.json',T03:'../../week/T03/project.json'}"
+        named=json.dumps({'tour':'../../week/T99/project.json',**{f'T{i:02}':f'../../week/T{i:02}/project.json' for i in range(1,22)}})
         text=re.sub(r'const namedProjectFiles=.*?;', "const namedProjectFiles=Object.freeze("+named+");",text)
         text=text.replace("if(namedProjectFiles[namedProject]||loadedDraft)","if(namedProjectFiles[namedProject]||loadedDraft||query.has('place'))")
         text=text.replace("const demo=()=>", "const chosen=new URLSearchParams(location.search).get('place');const initial=Object.hasOwn(base.places,chosen)?chosen:'clock_walk';const locationSpec=base.places[initial];\nconst demo=()=>")
@@ -190,9 +204,41 @@ const key=(a,f)=>""")
         text=text.replace("storageKey='shorts-studio-workbench-v1'","storageKey='oddtown-everyday-v1'")
         path.write_text(text)
     htmlfile=root/'workbench.html'
-    htmlfile.write_text(re.sub(r'<optgroup label="Stories">.*?</optgroup>', '<optgroup label="Locations"><option value="tour">Location tour</option><option value="T01">T01 · Tomorrow I Go Missing</option><option value="T02">T02 · The Ten-Step Tax</option><option value="T03">T03 · A Chair for One</option></optgroup>',htmlfile.read_text(),flags=re.S))
+    import html
+    options='<optgroup label="Locations"><option value="tour">Location tour</option></optgroup><optgroup label="Stories">'
+    for i in range(1,22):
+        tag=f'T{i:02}';title=html.escape(read(HERE/'week'/tag/'beats.json')['title'])
+        options+=f'<option value="{tag}">{tag} · {title}</option>'
+    htmlfile.write_text(re.sub(r'<optgroup label="Stories">.*?</optgroup>',options+'</optgroup>',htmlfile.read_text(),flags=re.S))
     change(htmlfile,'<b>Shorts Studio</b>','<a href="../../index.html" style="color:inherit">Scouts</a>')
+    playback(root)
     change(root/'drafts-v20.js',"'shorts-studio-local'","'oddtown-everyday'")
+
+
+def playback(root):
+    load="   p=validate(await res.json());"
+    change(root/'workbench-v20.js',load,load+r"""
+   if(/^T\d\d$/.test(namedProject)){
+     const sound='./audio/'+namedProject+'.m4a';
+     if(await fetch(sound,{method:'HEAD'}).then(r=>r.ok).catch(()=>false))p.audioSource=sound;
+   }""")
+    silent='  if(!source)return []'
+    change(root/'encode-v20.js',silent,silent+r"""
+  if(/^\.\/audio\/T\d{2}\.m4a$/.test(source)){
+    const [music,index]=await Promise.all([fetch(source),fetch(source.replace(/\.m4a$/,'.json'))])
+    if(!music.ok||!index.ok)throw Error('Episode mix unavailable. Attach the approved audio or uncheck Audio.')
+    const bytes=new Uint8Array(await music.arrayBuffer()),packets=await index.json()
+    const samples=Math.round((end-start)*48000/fps),length=Math.ceil(samples/1024)
+    if(length>packets.length)throw Error('Mix shorter than the selected cut.')
+    const offset=Math.min(packets.length-length,Math.round(start*48000/fps/1024))
+    return packets.slice(offset,offset+length).map(([i,n],k)=>{
+      if(i<0||n<=0||i+n>bytes.length)throw Error('Invalid AAC packet.')
+      const t=Math.round(k*1024*1e6/48000)
+      return {data:bytes.subarray(i,i+n),t,d:Math.round(1e6*Math.min(samples,(k+1)*1024)/48000)-t}
+    })
+  }""")
+    change(root/'workbench-v20.js','./encode-v20.js?v=21','./encode-v20.js?v=22')
+    change(root/'workbench.html','./workbench-v20.js?v=21','./workbench-v20.js?v=22')
 
 if __name__=='__main__':
     if len(sys.argv)!=3:raise SystemExit('python3 build.py WEEK_SOURCE NEW_DIRECTORY')

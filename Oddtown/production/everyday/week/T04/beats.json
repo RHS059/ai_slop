@@ -1,0 +1,45 @@
+{
+  "id": "T04",
+  "title": "Please Stop Liking My Scarf",
+  "fps": 60,
+  "duration": 43,
+  "frames": 2580,
+  "beats": [
+    {
+      "start": 0,
+      "end": 7,
+      "text": "In this town, every compliment makes your scarf a foot longer. Mine just landed in my soup.",
+      "action": "A kid says “Nice scarf!” A new stripe drops into soup."
+    },
+    {
+      "start": 7,
+      "end": 14,
+      "text": "I wring it out. The cook loves the color. Now it’s wrapped around my ankles.",
+      "action": "Squeeze out orange drops. Whip down to the tangled boots."
+    },
+    {
+      "start": 14,
+      "end": 21,
+      "text": "I tie the end to a post. A whole class walks past. They love the stripes.",
+      "action": "Loop the fringe over a post. Cut to five kids applauding."
+    },
+    {
+      "start": 21,
+      "end": 27,
+      "text": "Now the mayor wants to tell everyone how nice I look. On a loudspeaker.",
+      "action": "Tilt up to the speaker. Let it squeal. Joe eyes the cold kids."
+    },
+    {
+      "start": 27,
+      "end": 36,
+      "text": "Wait. Half these kids are shivering. I pass the loose end down the line and give the mayor a thumbs up.",
+      "action": "Track the handoff. Show shivering kids taking a section each."
+    },
+    {
+      "start": 36,
+      "end": 43,
+      "text": "One big cheer later, the whole class shares my scarf. Sorry, buddy. You got the soupy end.",
+      "action": "Pull back along the stripes. Last kid sniffs the wool and grins."
+    }
+  ]
+}

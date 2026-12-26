@@ -13,22 +13,22 @@ for(const s of shot){
  if(s.camera.endEye){save(s.start,'-start');save(s.end-1,'-end')}
 }
 GlobalFonts.registerFromPath('week/fonts/BarlowCondensed_700Bold.ttf','Barlow');
-const width=1512,height=2086,c=createCanvas(width,height),ctx=c.getContext('2d');
+const width=2000,height=128+Math.ceil((shot.length+1)/8)*492,c=createCanvas(width,height),ctx=c.getContext('2d');
 const ink=(text,x,y,size,color='#ffffff',w=width-60)=>{ctx.font=size+'px Barlow';ctx.fillStyle=color;ctx.fillText(text,x,y,w)};
 ctx.fillStyle='#10222b';ctx.fillRect(0,0,width,height);
 ink('ODDTOWN   /   LOCATION SCOUTS',32,62,47);
-ink('23 places    •    T01 – T03    /    Everyday studio',971,59,30,'#ffcc72',502);
+ink(shot.length+' places    •    T01 – T21    /    Everyday studio',1458,59,30,'#ffcc72',502);
 const colors={'Town map':'#93e3c7','Original set':'#d1baff','New set':'#ffcd7d','Terrain variation':'#f8a796'};
 let i=0;
 for(const [id,p] of Object.entries(data)){
- const x=32+(i%6)*244,y=96+Math.floor(i/6)*492;
+ const x=32+(i%8)*244,y=96+Math.floor(i/8)*492;
  const img=await loadImage(root+id+'.jpg');
  ctx.drawImage(img,x,y,225,400);
  ink(p.label,x,y+430,26,'#f2f4f3',224);
  ink(id+' · '+(id==='rise'?'regraded map':p.source==='new'?'new set':p.category.toLowerCase()),x,y+458,21,colors[p.category],223);
  i++;
 }
-const x=1252;
-ink('GEOGRAPHY',x,1630,32,'#ffcc72');
-for(const [i,line] of ['Town map','Views in town.glb','Original set','Existing standalone GLBs','New set','Added architecture','Regraded map','Original blocks raised','', 'See places.json for', 'lighting, camera paths', 'and safe actor ranges.'].entries())ink(line,x,1675+30*i,i<8&&i%2===0?24:21,i<8&&i%2===0?'#93e3c7':'#f2f4f3',224);
-fs.writeFileSync(root+'Oddtown-Locations.jpg',c.toBuffer('image/jpeg',94));
+const x=32+(i%8)*244,y=96+Math.floor(i/8)*492;
+ink('GEOGRAPHY',x,y+58,32,'#ffcc72');
+for(const [i,line] of ['Town map','Views in town.glb','Original set','Existing standalone GLBs','New set','Added architecture','Regraded map','Original blocks raised','', 'See places.json for', 'lighting, camera paths', 'and safe actor ranges.'].entries())ink(line,x,y+103+30*i,i<8&&i%2===0?24:21,i<8&&i%2===0?'#93e3c7':'#f2f4f3',224);
+fs.writeFileSync(root+'Oddtown-Locations.jpg',c.toBuffer('image/jpeg',89));

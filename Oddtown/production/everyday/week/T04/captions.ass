@@ -1,0 +1,47 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.20,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:01.20,0:00:02.28,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}EVERY COMPLIMENT
+Dialogue: 0,0:00:02.28,0:00:03.31,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}MAKES YOUR {\c&H004BD9FF&}SCARF{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.31,0:00:04.58,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}A {\c&H004BD9FF&}FOOT{\c&H00FFFFFF&} LONGER.
+Dialogue: 0,0:00:04.58,0:00:05.70,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}MINE JUST LANDED
+Dialogue: 0,0:00:05.70,0:00:07.03,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}IN MY SOUP.
+Dialogue: 0,0:00:07.03,0:00:08.68,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I WRING IT OUT.
+Dialogue: 0,0:00:08.68,0:00:09.78,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE COOK LOVES
+Dialogue: 0,0:00:09.78,0:00:11.21,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE COLOR.
+Dialogue: 0,0:00:11.21,0:00:12.26,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}NOW IT’S WRAPPED
+Dialogue: 0,0:00:12.26,0:00:13.71,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}AROUND MY ANKLES.
+Dialogue: 0,0:00:14.05,0:00:15.23,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I TIE THE END
+Dialogue: 0,0:00:15.23,0:00:16.36,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}TO A POST.
+Dialogue: 0,0:00:16.63,0:00:17.71,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}A WHOLE CLASS
+Dialogue: 0,0:00:17.71,0:00:18.86,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}WALKS PAST.
+Dialogue: 0,0:00:18.86,0:00:19.60,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THEY LOVE
+Dialogue: 0,0:00:19.60,0:00:20.73,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE STRIPES.
+Dialogue: 0,0:00:21.01,0:00:21.76,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}NOW THE {\c&H004BD9FF&}MAYOR{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.76,0:00:22.90,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}WANTS TO TELL
+Dialogue: 0,0:00:22.90,0:00:23.68,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}EVERYONE HOW
+Dialogue: 0,0:00:23.68,0:00:25.01,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}NICE I LOOK.
+Dialogue: 0,0:00:25.40,0:00:26.76,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ON A LOUDSPEAKER.
+Dialogue: 0,0:00:27.28,0:00:27.86,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}WAIT.
+Dialogue: 0,0:00:28.23,0:00:29.33,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HALF THESE {\c&H004BD9FF&}KIDS{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.33,0:00:30.51,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ARE SHIVERING.
+Dialogue: 0,0:00:30.51,0:00:32.03,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I PASS THE LOOSE
+Dialogue: 0,0:00:32.03,0:00:33.38,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}END DOWN THE LINE
+Dialogue: 0,0:00:33.38,0:00:34.23,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}AND GIVE THE {\c&H004BD9FF&}MAYOR{\c&H00FFFFFF&}
+Dialogue: 0,0:00:34.23,0:00:35.53,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}A THUMBS UP.
+Dialogue: 0,0:00:36.18,0:00:36.68,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}{\c&H004BD9FF&}ONE{\c&H00FFFFFF&} BIG {\c&H004BD9FF&}CHEER{\c&H00FFFFFF&}
+Dialogue: 0,0:00:36.68,0:00:38.13,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}LATER, THE WHOLE
+Dialogue: 0,0:00:38.13,0:00:38.51,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}CLASS SHARES
+Dialogue: 0,0:00:38.51,0:00:39.16,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}MY {\c&H004BD9FF&}SCARF{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:39.16,0:00:40.56,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}SORRY, BUDDY.
+Dialogue: 0,0:00:40.56,0:00:40.98,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}YOU GOT
+Dialogue: 0,0:00:40.98,0:00:42.28,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THE SOUPY END.

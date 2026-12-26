@@ -1,5 +1,6 @@
 """Preview, render and verify the restaged Oddtown shorts from the distribution root.
 
+python3 release.py T04 direct  # one-pass EGL, captions and 256k AAC from week/T04/mix.wav
 python3 release.py T01 preview
 python3 release.py T01 picture
 python3 release.py T01 finish --audio /path/to/approved.m4a
@@ -67,9 +68,9 @@ def picture(t,tag):
 def audio_packets(path):
     return sp.check_output(['ffmpeg','-v','error','-i',path,'-map','0:a:0','-c:a','copy','-f','hash','-hash','sha256','-']).decode().split('=')[-1].strip()
 
-def finish(t,tag,audio):
+def finish(t,tag,audio,direct=False):
     if audio:t.a=Path(audio).resolve()
-    assert t.valid(t.silent),'Render the picture first'
+    if not direct:assert t.valid(t.silent),'Render the picture first'
     assert t.a.is_file(),f'Missing soundtrack {t.a}'
     track=next(s for s in meta(t.a) if s['codec_type']=='audio')
     assert int(track['sample_rate'])==48000 and int(track['channels'])==2
@@ -79,10 +80,19 @@ def finish(t,tag,audio):
     sig=t.sig()
     stage=t.work/'mux.mp4'
     status('CAPTION',t.file,t.cc.read_text().count('Dialogue:'),'audio',track['codec_name'])
-    run(*FF,'-threads','2','-filter_threads','2','-i',t.silent,'-i',t.a,'-map','0:v:0','-map','1:a:0',
-        '-vf',FINAL+str(t.cc),'-c:v','libx264','-threads','3','-preset','superfast','-crf','17',
-        '-maxrate','14500k','-bufsize','16M','-g','120','-color_primaries','bt709','-colorspace','bt709','-color_trc','bt709',
-        *aopts,'-movflags','+faststart','-metadata','title='+t.beats['title'],'-metadata','artist=Oddtown',stage)
+    vf=(GRADE+',' if direct else '')+FINAL+str(t.cc)
+    opts=['-i',t.a,'-map','0:v:0','-map','1:a:0','-vf',vf,
+          '-c:v','libx264','-threads','2' if direct else '3','-preset','superfast','-crf','17',
+          '-maxrate','14500k','-bufsize','16M','-g','120','-color_primaries','bt709','-colorspace','bt709','-color_trc','bt709',
+          *aopts,'-movflags','+faststart','-metadata','title='+t.beats['title'],'-metadata','artist=Oddtown',stage]
+    if direct:
+        start=time.monotonic()
+        pipe(t,tag,'all',opts,'direct-'+t.gsig[:14])
+        elapsed=time.monotonic()-start
+        status('DIRECT',tag,'frames',t.num,round(elapsed,1),'seconds',round(t.num/elapsed,2),'fps')
+        (t.work/'picture.json').write_text(json.dumps(dict(frames=t.num,seconds=round(elapsed,2),fps=round(t.num/elapsed,3),signature=t.gsig)))
+    else:
+        run(*FF,'-threads','2','-filter_threads','2','-i',t.silent,*opts)
     assert t.valid(stage,True) and stage.stat().st_size<100*1024**2
     assert current(tag).gsig==t.gsig and sig==t.sig()
     if copy:assert audio_packets(t.a)==audio_packets(stage),'AAC packet mismatch'
@@ -92,7 +102,7 @@ def finish(t,tag,audio):
     assert a['codec_name']=='aac' and a['channels']==2
     result=dict(signature=sig,sha256=checksum(t.name),bytes=t.name.stat().st_size,file=t.file,
                 fps=60,width=1080,height=1920,sourceWidth=540,sourceHeight=960,renderer='Oddtown Three.js r180',
-                audio_mode='AAC stream copy' if copy else 'AAC from revised mix',audio_packets_sha256=audio_packets(t.name),
+                mix_sha256=checksum(t.a),render_mode='direct' if direct else 'staged',audio_mode='AAC stream copy' if copy else 'AAC from revised mix',audio_packets_sha256=audio_packets(t.name),
                 project_sha256=checksum(t.d/'project.json'),captions_sha256=checksum(t.cc),picture_signature=t.gsig)
     t.fin.write_text(json.dumps(result,indent=2))
     t.check()
@@ -101,11 +111,12 @@ def finish(t,tag,audio):
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('episode',choices=['T01','T02','T03'])
-    parser.add_argument('task',choices=['preview','picture','finish','all'])
+    parser.add_argument('episode',choices=[f'T{i:02}' for i in range(1,22)])
+    parser.add_argument('task',choices=['preview','picture','finish','all','direct'])
     parser.add_argument('--audio',help='Approved AAC in an MP4 or M4A, or a duration-matched 48 kHz stereo WAV')
     opt=parser.parse_args()
     title=current(opt.episode)
+    if opt.task=='direct':finish(title,opt.episode,opt.audio,True)
     if opt.task=='preview':preview(title,opt.episode)
     if opt.task in ('picture','all'):picture(title,opt.episode)
     if opt.task in ('finish','all'):finish(title,opt.episode,opt.audio)

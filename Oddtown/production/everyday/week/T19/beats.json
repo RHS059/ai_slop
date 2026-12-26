@@ -1,0 +1,45 @@
+{
+  "id": "T19",
+  "title": "Where Did Number Four Go?",
+  "fps": 60,
+  "duration": 41,
+  "frames": 2460,
+  "beats": [
+    {
+      "start": 0,
+      "end": 6,
+      "text": "In this town, houses follow their welcome mats every Sunday. Mine never showed up.",
+      "action": "Three houses slide after striped mats. Joe’s mat sits alone."
+    },
+    {
+      "start": 6,
+      "end": 13,
+      "text": "I check the number. Four. Right mat, right street. I can still smell Dad’s toast.",
+      "action": "Tilt from the four on the mat to a thin curl of smoke."
+    },
+    {
+      "start": 13,
+      "end": 19,
+      "text": "Two sets of tracks lead to Number Five. I press one button. Two doorbells ring.",
+      "action": "Trace two grooves in the snow. Use two distinct bell sounds."
+    },
+    {
+      "start": 19,
+      "end": 27,
+      "text": "There’s a blue chimney sticking out of their red roof. Then Dad waves from inside their kitchen window.",
+      "action": "A blue chimney rises. Reveal a smaller blue frame inside a red one."
+    },
+    {
+      "start": 27,
+      "end": 34,
+      "text": "Our house slid right inside theirs! I hold my mat up to the glass and walk backwards.",
+      "action": "Show the mat reflected in glass. A blue doorway edges forward."
+    },
+    {
+      "start": 34,
+      "end": 41,
+      "text": "Number Four follows me home. Dad hands me my toast. It’s got two layers of butter.",
+      "action": "Slide the house onto its mark. End on Dad at the door with breakfast."
+    }
+  ]
+}

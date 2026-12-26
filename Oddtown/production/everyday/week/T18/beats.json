@@ -1,0 +1,45 @@
+{
+  "id": "T18",
+  "title": "My Shadow Took Saturday Off",
+  "fps": 60,
+  "duration": 45,
+  "frames": 2700,
+  "beats": [
+    {
+      "start": 0,
+      "end": 6,
+      "text": "In this town, your shadow does half your chores. Mine just took Saturday off.",
+      "action": "Joe lifts a broom. His shadow lies down and makes a snow angel."
+    },
+    {
+      "start": 6,
+      "end": 14,
+      "text": "I sweep left. It rolls right. I switch on a second lamp. Now I have two lazy shadows.",
+      "action": "Sweep hard. Light a second flat shape. Both shadows yawn."
+    },
+    {
+      "start": 14,
+      "end": 21,
+      "text": "I swing the lamp around to get them on their feet. One slips behind the bins.",
+      "action": "Move the cast shadow with the light. Slide one shape behind a bin."
+    },
+    {
+      "start": 21,
+      "end": 30,
+      "text": "I pull a bin aside. Six bags of leaves. Monday, Tuesday, all the way through Saturday. My bag’s still empty.",
+      "action": "Reveal six dated bags. Cut to Joe’s flat sack. Wind whistles."
+    },
+    {
+      "start": 30,
+      "end": 38,
+      "text": "It’s been doing my half too. I switch off the extra lamp, fill my bag and lie down beside it.",
+      "action": "Fade one shadow. Compress the cleanup into three broom strokes."
+    },
+    {
+      "start": 38,
+      "end": 45,
+      "text": "My shadow gets up. Just long enough to tuck me in.",
+      "action": "Let a blanket-shaped shadow cover Joe. Hold until both sets of eyes close."
+    }
+  ]
+}

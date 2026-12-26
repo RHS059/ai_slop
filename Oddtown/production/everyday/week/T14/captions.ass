@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.21,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:01.21,0:00:02.11,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}YOUR FIRST TWENTY
+Dialogue: 0,0:00:02.11,0:00:03.11,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}{\c&H004BD9FF&}STEPS{\c&H00FFFFFF&} OF THE YEAR
+Dialogue: 0,0:00:03.11,0:00:04.56,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}MELT {\c&H004BD9FF&}ICE{\c&H00FFFFFF&} FOREVER.
+Dialogue: 0,0:00:05.00,0:00:06.35,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}I’VE GOT SIX {\c&H004BD9FF&}LEFT{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:07.11,0:00:07.61,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I SAVED THEM
+Dialogue: 0,0:00:07.61,0:00:08.63,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}FOR THE SHORTCUT
+Dialogue: 0,0:00:08.63,0:00:09.78,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}UP THE SLED HILL.
+Dialogue: 0,0:00:10.93,0:00:12.51,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}EVEN MY BEST
+Dialogue: 0,0:00:12.51,0:00:13.51,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}FRIEND CAN’T
+Dialogue: 0,0:00:13.51,0:00:14.71,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}CLIMB THAT PART.
+Dialogue: 0,0:00:15.43,0:00:16.81,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ACROSS THE ROAD,
+Dialogue: 0,0:00:16.81,0:00:17.28,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}GRANDMA TESTS
+Dialogue: 0,0:00:17.28,0:00:18.15,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE SHELTER {\c&H004BD9FF&}STEPS{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.15,0:00:19.61,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}WITH HER CANE.
+Dialogue: 0,0:00:20.03,0:00:20.53,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IT SLIPS
+Dialogue: 0,0:00:20.53,0:00:21.78,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ON THE FIRST {\c&H004BD9FF&}ONE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:23.06,0:00:24.46,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I COUNT THE {\c&H004BD9FF&}STEPS{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:24.46,0:00:25.26,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SIX.
+Dialogue: 0,0:00:26.71,0:00:27.63,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I LOOK AT THE HILL.
+Dialogue: 0,0:00:28.83,0:00:29.53,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THEN I ASK
+Dialogue: 0,0:00:29.53,0:00:30.26,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}MY FRIEND TO PULL
+Dialogue: 0,0:00:30.26,0:00:31.41,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ME ACROSS THE ROAD.
+Dialogue: 0,0:00:32.05,0:00:32.76,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I STEP OFF
+Dialogue: 0,0:00:32.76,0:00:33.46,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}AT THE BOTTOM.
+Dialogue: 0,0:00:33.85,0:00:35.11,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}ONE{\c&H00FFFFFF&} WARM BRICK.
+Dialogue: 0,0:00:35.36,0:00:35.96,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}TWO{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:36.56,0:00:37.21,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ALL THE WAY
+Dialogue: 0,0:00:37.21,0:00:38.00,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}UP TO GRANDMA.
+Dialogue: 0,0:00:39.03,0:00:39.83,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}SHE WALKS STRAIGHT
+Dialogue: 0,0:00:39.83,0:00:40.88,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}DOWN, CLIMBS
+Dialogue: 0,0:00:40.88,0:00:41.41,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}INTO MY SLED
+Dialogue: 0,0:00:41.41,0:00:42.48,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}AND SAYS, “YOU
+Dialogue: 0,0:00:42.48,0:00:44.28,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}STEERING OR AM I?”

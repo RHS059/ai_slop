@@ -1,0 +1,47 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.96,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:00.96,0:00:01.85,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}WE {\c&H004BD9FF&}RING{\c&H00FFFFFF&} {\c&H004BD9FF&}ONE{\c&H00FFFFFF&} {\c&H004BD9FF&}BELL{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.85,0:00:03.13,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}FOR EACH MONTH
+Dialogue: 0,0:00:03.13,0:00:04.23,Town,,0,0,0,,{\an5\pos(511,1544)\fs66}WE’VE LIVED THROUGH.
+Dialogue: 0,0:00:04.48,0:00:05.28,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THIS YEAR I
+Dialogue: 0,0:00:05.28,0:00:06.53,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}COUNTED THIRTEEN.
+Dialogue: 0,0:00:08.41,0:00:09.18,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE {\c&H004BD9FF&}MAYOR{\c&H00FFFFFF&} STARTS
+Dialogue: 0,0:00:09.18,0:00:10.40,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}WRITING A {\c&H004BD9FF&}NAME{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.40,0:00:11.78,Town,,0,0,0,,{\an5\pos(511,1448)\fs65}FOR THE EXTRA MONTH.
+Dialogue: 0,0:00:12.11,0:00:12.98,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I ASK THE {\c&H004BD9FF&}CLOCK{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.98,0:00:14.75,Town,,0,0,0,,{\an5\pos(511,1448)\fs60}KEEPER WHAT HAPPENED.
+Dialogue: 0,0:00:15.18,0:00:15.93,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HE’S {\c&H004BD9FF&}GONE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:16.33,0:00:17.48,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I REPLAY THE SOUND
+Dialogue: 0,0:00:17.48,0:00:18.46,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}MY FRIEND RECORDED.
+Dialogue: 0,0:00:18.46,0:00:19.53,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}TWELVE CLEAR NOTES.
+Dialogue: 0,0:00:19.53,0:00:20.61,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THEN THAT STRANGE
+Dialogue: 0,0:00:20.61,0:00:21.76,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}LITTLE CLUNK.
+Dialogue: 0,0:00:22.41,0:00:24.16,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I TAP THE BRASS RAIL.
+Dialogue: 0,0:00:24.16,0:00:24.98,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}CLUNK.
+Dialogue: 0,0:00:24.98,0:00:26.80,Town,,0,0,0,,{\an5\pos(511,1448)\fs65}SOMETHING {\c&H004BD9FF&}TAPS{\c&H00FFFFFF&} BACK.
+Dialogue: 0,0:00:26.80,0:00:27.83,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I FOLLOW THE RAIL
+Dialogue: 0,0:00:27.83,0:00:29.05,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}DOWN THE {\c&H004BD9FF&}STEPS{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:29.05,0:00:30.05,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THERE’S A BROOM
+Dialogue: 0,0:00:30.05,0:00:30.46,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}WEDGED ACROSS
+Dialogue: 0,0:00:30.46,0:00:31.46,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE SERVICE {\c&H004BD9FF&}DOOR{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:33.16,0:00:34.01,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I PULL IT OUT
+Dialogue: 0,0:00:34.01,0:00:35.15,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}AND THE {\c&H004BD9FF&}CLOCK{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.15,0:00:35.90,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}KEEPER TUMBLES
+Dialogue: 0,0:00:35.90,0:00:36.86,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}INTO MY ARMS.
+Dialogue: 0,0:00:37.53,0:00:38.28,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}HE’D BEEN KNOCKING
+Dialogue: 0,0:00:38.28,0:00:39.86,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}FOR AN HOUR.
+Dialogue: 0,0:00:39.86,0:00:40.55,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}WE GIVE HIM
+Dialogue: 0,0:00:40.55,0:00:42.51,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}HIS OWN {\c&H004BD9FF&}BELL{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:42.51,0:00:43.26,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THE {\c&H004BD9FF&}MAYOR{\c&H00FFFFFF&} LOOKS
+Dialogue: 0,0:00:43.26,0:00:44.06,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}SO SAD TO LOSE
+Dialogue: 0,0:00:44.43,0:00:45.36,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}“MAYORUARY.”

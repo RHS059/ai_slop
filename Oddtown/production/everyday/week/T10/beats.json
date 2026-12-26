@@ -1,0 +1,45 @@
+{
+  "id": "T10",
+  "title": "The Thirteenth Chime",
+  "fps": 60,
+  "duration": 46,
+  "frames": 2760,
+  "beats": [
+    {
+      "start": 0,
+      "end": 8,
+      "text": "In this town, we ring one bell for each month we’ve lived through. This year I counted thirteen.",
+      "action": "Race through twelve gold dots on the dial. Add one dull thud."
+    },
+    {
+      "start": 8,
+      "end": 15,
+      "text": "The mayor starts writing a name for the extra month. I ask the clock keeper what happened.",
+      "action": "The mayor scribbles on a calendar. Joe turns toward an empty stool."
+    },
+    {
+      "start": 15,
+      "end": 22,
+      "text": "He’s gone. I replay the sound my friend recorded. Twelve clear notes. Then that strange little clunk.",
+      "action": "Phone close-up. Play two bright tones and a muffled knock."
+    },
+    {
+      "start": 22,
+      "end": 29,
+      "text": "I tap the brass rail. Clunk. Something taps back. I follow the rail down the steps.",
+      "action": "Carry a knock down the rail. Joe follows with his hand."
+    },
+    {
+      "start": 29,
+      "end": 37,
+      "text": "There’s a broom wedged across the service door. I pull it out and the clock keeper tumbles into my arms.",
+      "action": "Lift the broom out of its brackets. Catch the keeper with both arms."
+    },
+    {
+      "start": 37,
+      "end": 46,
+      "text": "He’d been knocking for an hour. We give him his own bell. The mayor looks so sad to lose “Mayoruary.”",
+      "action": "Ring the handbell once. Cut to the mayor crossing out his new month."
+    }
+  ]
+}

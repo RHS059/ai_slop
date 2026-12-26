@@ -1,0 +1,45 @@
+{
+  "id": "T14",
+  "title": "The First Trail",
+  "fps": 60,
+  "duration": 45,
+  "frames": 2700,
+  "beats": [
+    {
+      "start": 0,
+      "end": 7,
+      "text": "In this town, your first twenty steps of the year melt ice forever. I’ve got six left.",
+      "action": "Count down to six on a boot as blue ice turns to warm brick."
+    },
+    {
+      "start": 7,
+      "end": 15,
+      "text": "I saved them for the shortcut up the sled hill. Even my best friend can’t climb that part.",
+      "action": "A sled slips past Joe. His friend slides back into view."
+    },
+    {
+      "start": 15,
+      "end": 22,
+      "text": "Across the road, Grandma tests the shelter steps with her cane. It slips on the first one.",
+      "action": "Close on the rubber tip skating sideways. Grandma grips a rail."
+    },
+    {
+      "start": 22,
+      "end": 32,
+      "text": "I count the steps. Six. I look at the hill. Then I ask my friend to pull me across the road.",
+      "action": "Point down each step. Joe sits on the box sled. Friend pulls."
+    },
+    {
+      "start": 32,
+      "end": 39,
+      "text": "I step off at the bottom. One warm brick. Two. All the way up to Grandma.",
+      "action": "Follow six deliberate foot plants. Let the ice crackle into brick."
+    },
+    {
+      "start": 39,
+      "end": 45,
+      "text": "She walks straight down, climbs into my sled and says, “You steering or am I?”",
+      "action": "She gives Joe the cane. He jumps in behind her. Cut on their laugh."
+    }
+  ]
+}

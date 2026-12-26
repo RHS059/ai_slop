@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.08,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:01.08,0:00:02.23,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}YOUR {\c&H004BD9FF&}LAST{\c&H00FFFFFF&} PROMISE
+Dialogue: 0,0:00:02.23,0:00:03.08,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}OF THE YEAR
+Dialogue: 0,0:00:03.08,0:00:04.28,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}FOLLOWS YOU UNTIL
+Dialogue: 0,0:00:04.28,0:00:06.05,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}YOU KEEP IT.
+Dialogue: 0,0:00:06.05,0:00:07.06,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE {\c&H004BD9FF&}MAYOR{\c&H00FFFFFF&} SAID
+Dialogue: 0,0:00:07.06,0:00:08.70,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HE’D EAT HIS {\c&H004BD9FF&}HAT{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.70,0:00:10.41,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IF IT SNOWED.
+Dialogue: 0,0:00:10.41,0:00:11.75,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}ONE{\c&H00FFFFFF&} TINY FLAKE
+Dialogue: 0,0:00:11.75,0:00:12.58,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}JUST LANDED
+Dialogue: 0,0:00:12.58,0:00:14.08,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ON HIS NOSE.
+Dialogue: 0,0:00:14.08,0:00:14.71,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HE THROWS
+Dialogue: 0,0:00:14.71,0:00:16.26,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IT IN A BIN.
+Dialogue: 0,0:00:16.26,0:00:18.45,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IT JUMPS OUT.
+Dialogue: 0,0:00:18.45,0:00:18.93,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HE LOCKS IT
+Dialogue: 0,0:00:18.93,0:00:20.68,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}OUTSIDE THE BAKERY.
+Dialogue: 0,0:00:20.68,0:00:21.66,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IT SQUEEZES
+Dialogue: 0,0:00:21.66,0:00:22.76,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}UNDER THE {\c&H004BD9FF&}DOOR{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:23.20,0:00:24.11,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I ASK HIM EXACTLY
+Dialogue: 0,0:00:24.11,0:00:25.13,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}WHAT HE SAID.
+Dialogue: 0,0:00:25.56,0:00:26.50,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}“I’LL EAT MY {\c&H004BD9FF&}HAT{\c&H00FFFFFF&}.”
+Dialogue: 0,0:00:26.50,0:00:27.88,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}GOOD.
+Dialogue: 0,0:00:28.40,0:00:28.83,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HE DIDN’T SAY
+Dialogue: 0,0:00:28.83,0:00:29.63,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}WHICH {\c&H004BD9FF&}HAT{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:31.31,0:00:32.51,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}WE SHAPE A BRIM,
+Dialogue: 0,0:00:32.85,0:00:33.98,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}BAKE IT GOLDEN
+Dialogue: 0,0:00:33.98,0:00:34.18,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}AND PUT IT
+Dialogue: 0,0:00:34.18,0:00:35.23,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ON HIS HEAD.
+Dialogue: 0,0:00:36.11,0:00:37.51,Town,,0,0,0,,{\an5\pos(511,1448)\fs63}IS THAT YOUR {\c&H004BD9FF&}HAT{\c&H00FFFFFF&} NOW?
+Dialogue: 0,0:00:37.95,0:00:38.76,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HE NODS.
+Dialogue: 0,0:00:39.10,0:00:40.98,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}HE TAKES A BITE.
+Dialogue: 0,0:00:40.98,0:00:42.16,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}HIS OLD {\c&H004BD9FF&}HAT{\c&H00FFFFFF&} DROPS
+Dialogue: 0,0:00:42.16,0:00:42.81,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}TO THE FLOOR.
+Dialogue: 0,0:00:44.46,0:00:45.23,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THEN HE ASKS
+Dialogue: 0,0:00:45.23,0:00:46.16,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}IF I CAN MAKE
+Dialogue: 0,0:00:46.16,0:00:47.03,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}HIM A PAIR
+Dialogue: 0,0:00:47.03,0:00:48.31,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}OF BUTTERED SHOES.

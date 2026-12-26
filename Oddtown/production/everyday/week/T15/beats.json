@@ -1,0 +1,45 @@
+{
+  "id": "T15",
+  "title": "The Mirror Was Dripping",
+  "fps": 60,
+  "duration": 44,
+  "frames": 2640,
+  "beats": [
+    {
+      "start": 0,
+      "end": 6,
+      "text": "In this town, mirrors show you ten minutes ahead. My reflection was soaked.",
+      "action": "Dry Joe touches the glass. Water drips off the reflected sleeve."
+    },
+    {
+      "start": 6,
+      "end": 14,
+      "text": "I shut both taps. I check the ceiling. Dry. In the mirror, something gold slides off my shoulder.",
+      "action": "Twist two taps. Rack focus to a gold paper star."
+    },
+    {
+      "start": 14,
+      "end": 21,
+      "text": "I know that star. I made a hundred of them for the roof over the shelter door.",
+      "action": "Match the star to a row of them outside. Start a soft creak."
+    },
+    {
+      "start": 21,
+      "end": 30,
+      "text": "I run over. All that snow has melted into a giant puddle in the awning. The dinner line’s right under it.",
+      "action": "Bow the fabric above the line. A seam begins to split."
+    },
+    {
+      "start": 30,
+      "end": 37,
+      "text": "I wave everyone back, grab the low corner and pull. Every drop comes down my sleeve.",
+      "action": "Move the crowd clear. Joe plants both feet. Release the water on contact."
+    },
+    {
+      "start": 37,
+      "end": 44,
+      "text": "Ten minutes exactly. I peel a gold star off my shoulder. First one I’ve ever earned.",
+      "action": "Match the mirror angle. Joe sticks the star on his chest like a medal."
+    }
+  ]
+}

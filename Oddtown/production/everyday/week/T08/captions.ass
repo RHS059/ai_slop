@@ -1,0 +1,47 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.08,0:00:01.18,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:01.45,0:00:02.43,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THE {\c&H004BD9FF&}SNOW{\c&H00FFFFFF&} SHOWS
+Dialogue: 0,0:00:02.43,0:00:04.18,Town,,0,0,0,,{\an5\pos(511,1544)\fs67}YOUR NEXT {\c&H004BD9FF&}TEN{\c&H00FFFFFF&} {\c&H004BD9FF&}STEPS{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:04.18,0:00:05.70,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}MINE WENT STRAIGHT
+Dialogue: 0,0:00:05.70,0:00:06.76,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}UP A WALL.
+Dialogue: 0,0:00:07.03,0:00:07.56,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I COUNT {\c&H004BD9FF&}FOUR{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.56,0:00:09.11,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ON THE GROUND,
+Dialogue: 0,0:00:09.11,0:00:10.71,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SIX UP THE SIDE
+Dialogue: 0,0:00:10.71,0:00:11.73,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}OF TOWN HALL.
+Dialogue: 0,0:00:12.08,0:00:13.60,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I CHECK MY {\c&H004BD9FF&}BOOTS{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:13.60,0:00:14.71,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}STILL ORDINARY.
+Dialogue: 0,0:00:15.11,0:00:16.48,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I TOSS A SNOWBALL
+Dialogue: 0,0:00:16.48,0:00:18.71,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}AT THE FIFTH PRINT.
+Dialogue: 0,0:00:18.71,0:00:20.16,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE WALL MOVES.
+Dialogue: 0,0:00:20.16,0:00:20.95,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THEN I HEAR
+Dialogue: 0,0:00:20.95,0:00:21.76,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}WHEELS{\c&H00FFFFFF&} SPINNING
+Dialogue: 0,0:00:21.76,0:00:22.96,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}BEHIND ME.
+Dialogue: 0,0:00:22.96,0:00:24.08,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}A STROLLER’S STUCK
+Dialogue: 0,0:00:24.08,0:00:25.56,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IN THE SLUSH.
+Dialogue: 0,0:00:26.26,0:00:27.20,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE WIND LIFTS
+Dialogue: 0,0:00:27.20,0:00:28.58,Town,,0,0,0,,{\an5\pos(511,1448)\fs65}A CORNER OF THE WALL
+Dialogue: 0,0:00:28.58,0:00:29.33,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}AND I SEE
+Dialogue: 0,0:00:29.33,0:00:30.83,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE {\c&H004BD9FF&}MAYOR{\c&H00FFFFFF&}’S NOSE.
+Dialogue: 0,0:00:31.23,0:00:31.63,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IT’S HIS
+Dialogue: 0,0:00:31.63,0:00:32.90,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}PARADE BANNER!
+Dialogue: 0,0:00:33.43,0:00:34.71,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I UNHOOK IT, LAY
+Dialogue: 0,0:00:34.71,0:00:36.36,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IT OVER THE SLUSH
+Dialogue: 0,0:00:36.36,0:00:37.31,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}AND HELP PUSH
+Dialogue: 0,0:00:37.31,0:00:38.98,Town,,0,0,0,,{\an5\pos(511,1448)\fs66}THE STROLLER ACROSS.
+Dialogue: 0,0:00:38.98,0:00:39.98,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}MY {\c&H004BD9FF&}BOOTS{\c&H00FFFFFF&} LAND
+Dialogue: 0,0:00:39.98,0:00:41.26,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}{\c&H004BD9FF&}RIGHT{\c&H00FFFFFF&} ON THE {\c&H004BD9FF&}LAST{\c&H00FFFFFF&}
+Dialogue: 0,0:00:41.26,0:00:42.55,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}SIX PRINTS.
+Dialogue: 0,0:00:42.55,0:00:43.61,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THE STROLLER
+Dialogue: 0,0:00:43.61,0:00:44.60,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}LEAVES {\c&H004BD9FF&}TWO{\c&H00FFFFFF&} {\c&H004BD9FF&}NEW{\c&H00FFFFFF&}
+Dialogue: 0,0:00:44.60,0:00:45.25,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}ONES ACROSS
+Dialogue: 0,0:00:45.25,0:00:47.00,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THE {\c&H004BD9FF&}MAYOR{\c&H00FFFFFF&}’S FACE.

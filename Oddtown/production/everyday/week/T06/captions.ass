@@ -1,0 +1,50 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.08,0:00:01.16,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:01.16,0:00:01.71,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}WINDOWS GLOW
+Dialogue: 0,0:00:01.71,0:00:02.48,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}WHEN SOMEONE
+Dialogue: 0,0:00:02.48,0:00:03.56,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}NEEDS HELP.
+Dialogue: 0,0:00:03.93,0:00:04.85,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}WHY IS {\c&H004BD9FF&}ONE{\c&H00FFFFFF&} UNDER
+Dialogue: 0,0:00:04.85,0:00:05.80,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}MY {\c&H004BD9FF&}BOOTS{\c&H00FFFFFF&}?
+Dialogue: 0,0:00:06.10,0:00:06.60,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I SCRAPE AWAY
+Dialogue: 0,0:00:06.60,0:00:07.63,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE {\c&H004BD9FF&}SNOW{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:08.93,0:00:09.28,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THERE’S A FACE
+Dialogue: 0,0:00:09.28,0:00:10.38,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}LOOKING STRAIGHT
+Dialogue: 0,0:00:10.38,0:00:11.01,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}UP AT ME.
+Dialogue: 0,0:00:11.01,0:00:12.81,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IT’S OUR COOK.
+Dialogue: 0,0:00:14.16,0:00:15.15,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I FOLLOW A ROW
+Dialogue: 0,0:00:15.15,0:00:15.96,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}OF WINDOWS
+Dialogue: 0,0:00:15.96,0:00:17.26,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}TO THE SHELTER.
+Dialogue: 0,0:00:17.26,0:00:19.10,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}LAST{\c&H00FFFFFF&} {\c&H004BD9FF&}NIGHT{\c&H00FFFFFF&}’S {\c&H004BD9FF&}SNOW{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.10,0:00:19.98,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}COVERED THE {\c&H004BD9FF&}STEPS{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.98,0:00:21.71,Town,,0,0,0,,{\an5\pos(511,1448)\fs66}AND BURIED THE {\c&H004BD9FF&}DOOR{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:22.21,0:00:23.00,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I DIG WHERE I
+Dialogue: 0,0:00:23.00,0:00:24.21,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THINK THE {\c&H004BD9FF&}DOOR{\c&H00FFFFFF&} IS.
+Dialogue: 0,0:00:24.46,0:00:25.46,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}BRICK.
+Dialogue: 0,0:00:25.46,0:00:26.41,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I TRY AGAIN.
+Dialogue: 0,0:00:26.71,0:00:27.53,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}MORE BRICK.
+Dialogue: 0,0:00:28.01,0:00:28.45,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE COOK BANGS
+Dialogue: 0,0:00:28.45,0:00:29.68,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}A BAKING TRAY.
+Dialogue: 0,0:00:30.11,0:00:30.91,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I POINT DOWN
+Dialogue: 0,0:00:30.91,0:00:31.41,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}AND SLIDE
+Dialogue: 0,0:00:31.41,0:00:32.33,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}MY HANDS FORWARD.
+Dialogue: 0,0:00:32.33,0:00:34.21,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SHE PUSHES THE TRAY
+Dialogue: 0,0:00:34.21,0:00:35.66,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}UNDER HER {\c&H004BD9FF&}DOOR{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:35.91,0:00:36.68,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THERE!
+Dialogue: 0,0:00:36.68,0:00:37.75,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}A SILVER CORNER.
+Dialogue: 0,0:00:38.53,0:00:39.16,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}{\c&H004BD9FF&}TEN{\c&H00FFFFFF&} SCOOPS
+Dialogue: 0,0:00:39.16,0:00:41.26,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}LATER, SHE’S OUT.
+Dialogue: 0,0:00:41.26,0:00:42.11,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}SHE HANDS ME
+Dialogue: 0,0:00:42.11,0:00:43.21,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}A WARM ROLL
+Dialogue: 0,0:00:43.21,0:00:44.01,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}AND ASKS IF I’D
+Dialogue: 0,0:00:44.01,0:00:44.78,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}MIND CLEARING
+Dialogue: 0,0:00:44.78,0:00:46.33,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THE WINDOWS TOO.

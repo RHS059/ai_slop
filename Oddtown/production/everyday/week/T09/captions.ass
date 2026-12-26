@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:01.51,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:01.51,0:00:02.33,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}YOU HAVE TO OBEY
+Dialogue: 0,0:00:02.33,0:00:03.48,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}EVERY {\c&H004BD9FF&}SIGN{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:03.48,0:00:05.10,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THE {\c&H004BD9FF&}MAYOR{\c&H00FFFFFF&} JUST PUT
+Dialogue: 0,0:00:05.10,0:00:07.01,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}UP “NO STANDING.”
+Dialogue: 0,0:00:07.01,0:00:08.31,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I’M FIRST IN LINE
+Dialogue: 0,0:00:08.31,0:00:09.21,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}TO HEAR HIS
+Dialogue: 0,0:00:09.21,0:00:10.40,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}BIG SPEECH.
+Dialogue: 0,0:00:10.40,0:00:11.38,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}NOW I’M STARING
+Dialogue: 0,0:00:11.38,0:00:12.75,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}AT HIS SHOES.
+Dialogue: 0,0:00:13.03,0:00:14.03,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE FURNITURE
+Dialogue: 0,0:00:14.03,0:00:15.00,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SHOP OPENS ACROSS
+Dialogue: 0,0:00:15.00,0:00:16.16,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE {\c&H004BD9FF&}STREET{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:16.16,0:00:17.33,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ITS {\c&H004BD9FF&}SIGN{\c&H00FFFFFF&} SAYS
+Dialogue: 0,0:00:17.33,0:00:18.83,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}“TAKE A SEAT.”
+Dialogue: 0,0:00:18.83,0:00:20.05,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SO WE DO.
+Dialogue: 0,0:00:20.05,0:00:21.28,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}WE ROLL THE CHAIRS
+Dialogue: 0,0:00:21.28,0:00:22.68,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}BACK ON OUR KNEES.
+Dialogue: 0,0:00:25.11,0:00:25.48,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}NOW THE {\c&H004BD9FF&}MAYOR{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.48,0:00:26.45,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}CAN’T EVEN GET
+Dialogue: 0,0:00:26.45,0:00:27.11,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THROUGH HIS
+Dialogue: 0,0:00:27.11,0:00:28.70,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}OWN FRONT {\c&H004BD9FF&}DOOR{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:29.05,0:00:30.51,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HE GRABS A HAMMER.
+Dialogue: 0,0:00:30.51,0:00:31.68,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}ONE{\c&H00FFFFFF&} MORE {\c&H004BD9FF&}SIGN{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.68,0:00:32.05,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SHOULD CLEAR
+Dialogue: 0,0:00:32.05,0:00:33.46,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE DOORWAY.
+Dialogue: 0,0:00:33.46,0:00:34.71,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THIS {\c&H004BD9FF&}ONE{\c&H00FFFFFF&} SAYS
+Dialogue: 0,0:00:34.71,0:00:35.73,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}“KEEP MOVING.”
+Dialogue: 0,0:00:36.05,0:00:36.85,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}HE FINALLY STARTS
+Dialogue: 0,0:00:36.85,0:00:37.81,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}HIS SPEECH.
+Dialogue: 0,0:00:37.81,0:00:38.68,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}WE’RE ALREADY
+Dialogue: 0,0:00:38.68,0:00:39.60,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}HALFWAY {\c&H004BD9FF&}HOME{\c&H00FFFFFF&},
+Dialogue: 0,0:00:39.60,0:00:40.10,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}AND WE’VE STILL
+Dialogue: 0,0:00:40.10,0:00:41.33,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}GOT THE CHAIRS.

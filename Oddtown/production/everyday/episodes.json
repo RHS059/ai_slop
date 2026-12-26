@@ -1,0 +1,313 @@
+[
+  {
+    "id": "T01",
+    "title": "Tomorrow I Go Missing",
+    "locations": [
+      "press",
+      "bluehouse",
+      "bank_front",
+      "bank_vault"
+    ],
+    "shots": 21,
+    "frames": 2640,
+    "captions": 39,
+    "motion": 0,
+    "winter": false
+  },
+  {
+    "id": "T02",
+    "title": "The Ten-Step Tax",
+    "locations": [
+      "mansion",
+      "downhill",
+      "hill",
+      "park"
+    ],
+    "shots": 18,
+    "frames": 2580,
+    "captions": 36,
+    "motion": 1,
+    "winter": false
+  },
+  {
+    "id": "T03",
+    "title": "A Chair for One",
+    "locations": [
+      "porch",
+      "canteen",
+      "kitchen"
+    ],
+    "shots": 15,
+    "frames": 2580,
+    "captions": 34,
+    "motion": 0,
+    "winter": false
+  },
+  {
+    "id": "T04",
+    "title": "Please Stop Liking My Scarf",
+    "locations": [
+      "canteen",
+      "kitchen",
+      "park",
+      "mansion"
+    ],
+    "shots": 16,
+    "frames": 2580,
+    "captions": 36,
+    "motion": 0,
+    "winter": true
+  },
+  {
+    "id": "T05",
+    "title": "A Note from My Sister",
+    "locations": [
+      "home_mail",
+      "sister_window",
+      "joe_window",
+      "double_window",
+      "door_drift",
+      "snowy_post"
+    ],
+    "shots": 19,
+    "frames": 2940,
+    "captions": 38,
+    "motion": 0,
+    "winter": false
+  },
+  {
+    "id": "T06",
+    "title": "The Window in the Snow",
+    "locations": [
+      "snow_path",
+      "kitchen",
+      "warm_shelter"
+    ],
+    "shots": 16,
+    "frames": 2820,
+    "captions": 39,
+    "motion": 0,
+    "winter": true
+  },
+  {
+    "id": "T07",
+    "title": "Grandma’s Last Light",
+    "locations": [
+      "sunset_row",
+      "steps",
+      "meadow",
+      "upper_row",
+      "park",
+      "clock_walk",
+      "maple_lane",
+      "bluehouse"
+    ],
+    "shots": 15,
+    "frames": 2700,
+    "captions": 36,
+    "motion": 0,
+    "winter": true
+  },
+  {
+    "id": "T08",
+    "title": "My Boots Went First",
+    "locations": [
+      "snow_hall",
+      "slush"
+    ],
+    "shots": 14,
+    "frames": 2820,
+    "captions": 36,
+    "motion": 0,
+    "winter": true
+  },
+  {
+    "id": "T09",
+    "title": "No Standing",
+    "locations": [
+      "plaza",
+      "chairs_shop",
+      "maple_lane",
+      "mansion",
+      "sunset_row"
+    ],
+    "shots": 14,
+    "frames": 2520,
+    "captions": 34,
+    "motion": 0,
+    "winter": false
+  },
+  {
+    "id": "T10",
+    "title": "The Thirteenth Chime",
+    "locations": [
+      "belfry",
+      "plaza",
+      "hall",
+      "service"
+    ],
+    "shots": 16,
+    "frames": 2760,
+    "captions": 36,
+    "motion": 0,
+    "winter": false
+  },
+  {
+    "id": "T11",
+    "title": "I Promised to Eat My Hat",
+    "locations": [
+      "maple_lane",
+      "mansion",
+      "sunset_row",
+      "bakery_door",
+      "bakery"
+    ],
+    "shots": 16,
+    "frames": 2940,
+    "captions": 37,
+    "motion": 0,
+    "winter": false
+  },
+  {
+    "id": "T12",
+    "title": "Save Midnight for Dad",
+    "locations": [
+      "countdown",
+      "maple_lane",
+      "plaza",
+      "sunset_row"
+    ],
+    "shots": 15,
+    "frames": 2760,
+    "captions": 37,
+    "motion": 0,
+    "winter": false
+  },
+  {
+    "id": "T13",
+    "title": "A Year Without Left Turns",
+    "locations": [
+      "corner13",
+      "maple_lane",
+      "bank_front",
+      "civic13",
+      "route13"
+    ],
+    "shots": 16,
+    "frames": 2820,
+    "captions": 38,
+    "motion": 2,
+    "winter": false
+  },
+  {
+    "id": "T14",
+    "title": "The First Trail",
+    "locations": [
+      "road14",
+      "hill14",
+      "steps14"
+    ],
+    "shots": 13,
+    "frames": 2700,
+    "captions": 34,
+    "motion": 4,
+    "winter": true
+  },
+  {
+    "id": "T15",
+    "title": "The Mirror Was Dripping",
+    "locations": [
+      "wash15",
+      "awning15",
+      "snow15"
+    ],
+    "shots": 16,
+    "frames": 2640,
+    "captions": 34,
+    "motion": 3,
+    "winter": true
+  },
+  {
+    "id": "T16",
+    "title": "The Kitchen in My Pocket",
+    "locations": [
+      "old16",
+      "maple_lane",
+      "new16",
+      "hallway16",
+      "veranda16",
+      "yard16"
+    ],
+    "shots": 17,
+    "frames": 2820,
+    "captions": 38,
+    "motion": 3,
+    "winter": false
+  },
+  {
+    "id": "T17",
+    "title": "Something Rang in the Vault",
+    "locations": [
+      "bank_front",
+      "vault17",
+      "canteen"
+    ],
+    "shots": 17,
+    "frames": 2760,
+    "captions": 37,
+    "motion": 3,
+    "winter": false
+  },
+  {
+    "id": "T18",
+    "title": "My Shadow Took Saturday Off",
+    "locations": [
+      "autumn18"
+    ],
+    "shots": 16,
+    "frames": 2700,
+    "captions": 32,
+    "motion": 3,
+    "winter": false
+  },
+  {
+    "id": "T19",
+    "title": "Where Did Number Four Go?",
+    "locations": [
+      "green19",
+      "window19",
+      "home19"
+    ],
+    "shots": 14,
+    "frames": 2460,
+    "captions": 35,
+    "motion": 3,
+    "winter": false
+  },
+  {
+    "id": "T20",
+    "title": "One Pancake for the Whole Town",
+    "locations": [
+      "weather20",
+      "plaza20"
+    ],
+    "shots": 16,
+    "frames": 2640,
+    "captions": 38,
+    "motion": 4,
+    "winter": false
+  },
+  {
+    "id": "T21",
+    "title": "The Last Christmas Light",
+    "locations": [
+      "door21",
+      "walk21"
+    ],
+    "shots": 18,
+    "frames": 2760,
+    "captions": 34,
+    "motion": 3,
+    "winter": true
+  }
+]

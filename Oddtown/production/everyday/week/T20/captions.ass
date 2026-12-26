@@ -1,0 +1,49 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.11,0:00:01.31,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:01.31,0:00:02.35,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}BREAKFAST FALLS
+Dialogue: 0,0:00:02.35,0:00:03.25,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}FROM THE SKY.
+Dialogue: 0,0:00:03.25,0:00:04.91,Town,,0,0,0,,{\an5\pos(511,1544)\fs65}TODAY THEY PREDICTED
+Dialogue: 0,0:00:04.91,0:00:06.03,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}{\c&H004BD9FF&}ONE{\c&H00FFFFFF&} {\c&H004BD9FF&}PANCAKE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:06.03,0:00:06.76,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}ONE{\c&H00FFFFFF&} {\c&H004BD9FF&}PANCAKE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.76,0:00:08.31,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}FOR EVERYBODY?
+Dialogue: 0,0:00:08.31,0:00:09.16,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE {\c&H004BD9FF&}MAYOR{\c&H00FFFFFF&} RUNS
+Dialogue: 0,0:00:09.16,0:00:09.86,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}OUT WITH HIS
+Dialogue: 0,0:00:09.86,0:00:10.60,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}BEST CHINA
+Dialogue: 0,0:00:10.60,0:00:11.68,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}AND STANDS {\c&H004BD9FF&}RIGHT{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.68,0:00:12.73,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IN THE MIDDLE
+Dialogue: 0,0:00:12.73,0:00:13.68,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}OF TOWN.
+Dialogue: 0,0:00:14.08,0:00:15.43,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THEN IT GETS {\c&H004BD9FF&}DARK{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:15.43,0:00:16.45,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}REALLY {\c&H004BD9FF&}DARK{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:16.45,0:00:17.60,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}A YELLOW BLOCK
+Dialogue: 0,0:00:17.60,0:00:18.28,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}FLOATS PAST
+Dialogue: 0,0:00:18.28,0:00:19.66,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE {\c&H004BD9FF&}CLOCK{\c&H00FFFFFF&} TOWER.
+Dialogue: 0,0:00:20.06,0:00:21.46,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THAT’S BUTTER.
+Dialogue: 0,0:00:21.46,0:00:22.18,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IT’S THE SIZE
+Dialogue: 0,0:00:22.18,0:00:23.03,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}OF A {\c&H004BD9FF&}CAR{\c&H00FFFFFF&}!
+Dialogue: 0,0:00:24.36,0:00:25.08,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I TELL EVERYONE
+Dialogue: 0,0:00:25.08,0:00:26.33,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}TO PUSH THE PICNIC
+Dialogue: 0,0:00:26.33,0:00:27.66,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}TABLES TOGETHER.
+Dialogue: 0,0:00:28.06,0:00:28.76,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE {\c&H004BD9FF&}PANCAKE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.76,0:00:29.78,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}LANDS FROM
+Dialogue: 0,0:00:29.78,0:00:30.43,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE {\c&H004BD9FF&}BANK{\c&H00FFFFFF&} {\c&H004BD9FF&}STEPS{\c&H00FFFFFF&}
+Dialogue: 0,0:00:30.43,0:00:31.11,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}TO THE {\c&H004BD9FF&}MAYOR{\c&H00FFFFFF&}’S
+Dialogue: 0,0:00:31.11,0:00:32.18,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}FRONT GATE.
+Dialogue: 0,0:00:32.18,0:00:34.31,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}WE CUT HIM A PIECE
+Dialogue: 0,0:00:34.31,0:00:35.08,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}EXACTLY THE SIZE
+Dialogue: 0,0:00:35.08,0:00:36.45,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}OF HIS PLATE.
+Dialogue: 0,0:00:37.96,0:00:38.81,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THEN THE WEATHER
+Dialogue: 0,0:00:38.81,0:00:39.26,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}REPORT COMES
+Dialogue: 0,0:00:39.26,0:00:40.06,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}BACK ON.
+Dialogue: 0,0:00:40.06,0:00:41.48,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}EVERYBODY INSIDE.
+Dialogue: 0,0:00:41.48,0:00:41.93,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}WE’RE EXPECTING
+Dialogue: 0,0:00:41.93,0:00:43.30,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}{\c&H004BD9FF&}ONE{\c&H00FFFFFF&} DROP OF SYRUP.

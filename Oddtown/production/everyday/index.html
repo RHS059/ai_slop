@@ -11,9 +11,8 @@
 <p>Choose where the action happens before writing the beat. Open any scout with its actor, camera and lighting already placed.</p>
 <nav>
  <a href="key/studio/workbench.html?project=tour">Watch the location tour</a>
- <a href="key/studio/workbench.html?project=T01">T01 · Newspaper</a>
- <a href="key/studio/workbench.html?project=T02">T02 · Ten-step tax</a>
- <a href="key/studio/workbench.html?project=T03">T03 · Chair</a>
+ <select id="openCut" aria-label="Open episode"><option value="">Choose an episode</option></select>
+ <a href="https://drive.google.com/file/d/1dBQpR4BlkskTcOYL-nM-rHHeSBCzvnkd/view" id="theme">Play drumless theme</a>
  <a href="key/studio/places.json" download>JSON</a>
  <a href="scouts/Oddtown-Locations.jpg">Contact sheet</a>
 </nav>
@@ -24,6 +23,12 @@
 const byId=id=>document.getElementById(id),search=byId('search'),filter=byId('filter'),list=byId('list');
 const places=await fetch('./key/studio/places.json').then(r=>r.json());
 function el(tag,text,parent){const elem=document.createElement(tag);elem.textContent=text;parent.append(elem);return elem}
+fetch('audio/music.wav',{method:'HEAD'}).then(r=>{if(r.ok)byId('theme').href='audio/music.wav'}).catch(()=>{});
+const openCut=byId('openCut');
+openCut.onchange=()=>{if(openCut.value)location.href='key/studio/workbench.html?project='+openCut.value};
+Promise.all(Array.from({length:21},async (_,i)=>{
+ const tag='T'+String(i+1).padStart(2,'0'),q=await fetch('week/'+tag+'/beats.json').then(r=>r.json());return new Option(tag+' · '+q.title,tag)
+})).then(items=>openCut.append(...items));
 function update(){
  list.replaceChildren();
  const query=search.value.toLowerCase().trim();

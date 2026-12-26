@@ -1,0 +1,45 @@
+{
+  "id": "T11",
+  "title": "I Promised to Eat My Hat",
+  "fps": 60,
+  "duration": 49,
+  "frames": 2940,
+  "beats": [
+    {
+      "start": 0,
+      "end": 6,
+      "text": "In this town, your last promise of the year follows you until you keep it.",
+      "action": "The mayor runs past Joe. A black hat hops after him."
+    },
+    {
+      "start": 6,
+      "end": 14,
+      "text": "The mayor said he’d eat his hat if it snowed. One tiny flake just landed on his nose.",
+      "action": "Cut back to the promise. Snow lands. The hat springs off."
+    },
+    {
+      "start": 14,
+      "end": 23,
+      "text": "He throws it in a bin. It jumps out. He locks it outside the bakery. It squeezes under the door.",
+      "action": "Lid clanks. Compress the brim through the gap. Let it pop back."
+    },
+    {
+      "start": 23,
+      "end": 30,
+      "text": "I ask him exactly what he said. “I’ll eat my hat.” Good. He didn’t say which hat.",
+      "action": "Freeze the chase for a breath. Joe grabs a ball of dough."
+    },
+    {
+      "start": 30,
+      "end": 39,
+      "text": "We shape a brim, bake it golden and put it on his head. Is that your hat now? He nods.",
+      "action": "Match three shapes across cuts. Set the bread hat on his head."
+    },
+    {
+      "start": 39,
+      "end": 49,
+      "text": "He takes a bite. His old hat drops to the floor. Then he asks if I can make him a pair of buttered shoes.",
+      "action": "Crunch and a soft felt flop. Joe holds two bread rolls by his boots."
+    }
+  ]
+}

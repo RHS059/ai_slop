@@ -1,0 +1,45 @@
+{
+  "id": "T06",
+  "title": "The Window in the Snow",
+  "fps": 60,
+  "duration": 47,
+  "frames": 2820,
+  "beats": [
+    {
+      "start": 0,
+      "end": 6,
+      "text": "In this town, windows glow when someone needs help. Why is one under my boots?",
+      "action": "A mitten taps beneath an icy square. Joe jumps back."
+    },
+    {
+      "start": 6,
+      "end": 13,
+      "text": "I scrape away the snow. There’s a face looking straight up at me. It’s our cook.",
+      "action": "Clear a hand-sized patch. Reveal the familiar apron."
+    },
+    {
+      "start": 13,
+      "end": 22,
+      "text": "I follow a row of windows to the shelter. Last night’s snow covered the steps and buried the door.",
+      "action": "Track low along lit squares. Stop at a white mound."
+    },
+    {
+      "start": 22,
+      "end": 30,
+      "text": "I dig where I think the door is. Brick. I try again. More brick. The cook bangs a baking tray.",
+      "action": "Two shovel scrapes. On the clang, cut to the tray."
+    },
+    {
+      "start": 30,
+      "end": 38,
+      "text": "I point down and slide my hands forward. She pushes the tray under her door. There! A silver corner.",
+      "action": "Mirror Joe’s gesture inside. Rack focus to the metal tip."
+    },
+    {
+      "start": 38,
+      "end": 47,
+      "text": "Ten scoops later, she’s out. She hands me a warm roll and asks if I’d mind clearing the windows too.",
+      "action": "Open the door into frame. Pan from one warm roll to a long row of panes."
+    }
+  ]
+}

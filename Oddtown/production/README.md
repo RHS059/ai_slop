@@ -1,11 +1,22 @@
 # Oddtown production
 
-For new episodes, start in the [everyday studio](everyday/README.md). Look through the [location scouts](everyday/scouts/Oddtown-Locations.jpg) before writing and select the [place](everyday/places.json) that supports each action. For downhill motion, establish both the crest and the home at the foot. Use the saved physical grade and camera endpoints for the move. Keep the district gate and key desk exclusive to key stories. Seasonal clothing and Christmas dressing require explicit selection.
+Use [the everyday studio](everyday/README.md) for new episodes. [Browse 63 location scouts](everyday/scouts/Oddtown-Locations.jpg) before writing, then select the [place](everyday/places.json) that supports each action. Establish both the crest and the destination before filming a downhill chase. Keep the district gate and key desk exclusive to key stories. Ordinary clothes and streets are the default. Add snow, holiday dressing or a calendar prop only when the plot needs it.
 
-- [Ready-to-open studio and editable T01–T03 timelines](https://drive.google.com/file/d/10plah5-4RdU1WeLtd6gH4Vq7gwcrRTNG/view)
-- [Matching neutral mixes and lossless stems](https://drive.google.com/file/d/1CJH6iMasHwZ41gjaKHBNT5lypm1-XmAD/view)
-- [Neutral music production](audio/neutral/)
-- [Distribution checksums and timing](everyday/masters.json)
+## Default music
+
+Use the [drumless Oddtown theme](https://drive.google.com/file/d/1dBQpR4BlkskTcOYL-nM-rHHeSBCzvnkd/view) for all new episodes. The arrangement contains keys, pad and sub. Keep kick, snare and sleigh bells out of the default. A winter story still uses this score. Reserve the Christmas arrangement for an explicit request.
+
+- [Approved 49-second bed and source session](https://drive.google.com/file/d/1AUeUHMk5HskdThVV2ywmA3uRBhEO_R3_/view)
+- [Score](audio/neutral/score.py) and [stem export](audio/neutral/stems.py)
+- [Mix a new episode](everyday/neutral.py) with [the approved preset](everyday/production.json)
+
+## This week
+
+- [Ready-to-open studio and all 21 editable timelines](https://drive.google.com/file/d/1-1hk1e985gDg9IyXLhANKpg2rWFCMY6j/view)
+- [All 63 location previews](https://drive.google.com/file/d/1OHb-8LVEWLcKCv_1fQluoAeb3z8x3mKp/view)
+- [Per-episode locations and timing](everyday/episodes.json)
+- [Approved drumless mixes and lossless stems](everyday/README.md#approved-drumless-mixes-and-stems)
+- [Master checksums](everyday/masters.json) and [movie restoration](everyday/masters/README.md)
 - [Archived winter week](week-2026-12-28/README.md)
 
-The winter source is the read-only starting point for rebuilding the everyday studio. Its original 21 timelines remain available for reproducing the archived cuts.
+The archived project supplies the original actor tracks, cast and models for a reproducible build. Its original 21 timelines remain available for restoring the winter versions.

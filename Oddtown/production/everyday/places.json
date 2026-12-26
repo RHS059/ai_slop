@@ -1105,5 +1105,1765 @@
     ]
    ]
   }
+ },
+ "plaza": {
+  "label": "Paved civic square",
+  "source": "town",
+  "category": "Town map",
+  "anchor": [
+   0,
+   0,
+   1.2
+  ],
+  "actorZone": {
+   "x": [
+    -1.81,
+    1.81
+   ],
+   "z": [
+    -1.72,
+    1.27
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": -9.63,
+  "camera": {
+   "eye": [
+    -1.1565,
+    1.4186,
+    6.8191
+   ],
+   "target": [
+    0,
+    1.64,
+    0
+   ],
+   "fov": 43
+  },
+  "story": "A public speech, queue or announcement",
+  "framing": "Face the clock tower from the main paved walkway. The plaza surface is lifted clear of the grass."
+ },
+ "home_mail": {
+  "label": "Joe’s mail room",
+  "source": "new",
+  "category": "New set",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -1.35,
+    1.35
+   ],
+   "z": [
+    -0.51,
+    1.27
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": true,
+  "hour": 12,
+  "facingDegrees": 12.09,
+  "camera": {
+   "eye": [
+    1.0912,
+    1.9041,
+    5.0948
+   ],
+   "target": [
+    0,
+    1.26,
+    0
+   ],
+   "fov": 43
+  },
+  "story": "A letter, gift or empty drawer",
+  "framing": "Blue interior with warm oak paneling. Frame the window behind the actor."
+ },
+ "sister_window": {
+  "label": "Red house window",
+  "source": "new",
+  "category": "New set",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -0.34,
+    0.34
+   ],
+   "z": [
+    -0.61,
+    0.021
+   ]
+  },
+  "actor": [
+   0,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": 3.5,
+  "camera": {
+   "eye": [
+    0.3552,
+    1.6368,
+    5.8157
+   ],
+   "target": [
+    0,
+    1.24,
+    0
+   ],
+   "fov": 43
+  },
+  "story": "A message from across the street",
+  "framing": "Red trim frames the sister. Add the movable frame prop at local z 0.39."
+ },
+ "joe_window": {
+  "label": "Blue house window",
+  "source": "new",
+  "category": "New set",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -0.34,
+    0.34
+   ],
+   "z": [
+    -0.61,
+    0.021
+   ]
+  },
+  "actor": [
+   0,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": -3.72,
+  "camera": {
+   "eye": [
+    -0.3381,
+    1.542,
+    5.1942
+   ],
+   "target": [
+    0,
+    1.318,
+    0
+   ],
+   "fov": 43
+  },
+  "story": "A neighbor watching the street",
+  "framing": "Use the opposing angle for a two-way conversation. The movable frame goes at local z 0.39."
+ },
+ "double_window": {
+  "label": "Paired windows",
+  "source": "new",
+  "category": "New set",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -1.04,
+    1.04
+   ],
+   "z": [
+    -0.41,
+    0.004
+   ]
+  },
+  "actor": [
+   -0.86,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": 0.0,
+  "camera": {
+   "eye": [
+    0.0,
+    1.8654,
+    8.1211
+   ],
+   "target": [
+    0,
+    1.296,
+    0
+   ],
+   "fov": 43
+  },
+  "story": "A shared reaction or duet",
+  "framing": "The two façades are a split-screen composition. Pair the actor with a friend at x 0.86."
+ },
+ "door_drift": {
+  "label": "Buried doorway",
+  "source": "new",
+  "category": "New set",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -1.35,
+    1.35
+   ],
+   "z": [
+    -0.51,
+    1.27
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": 18.74,
+  "camera": {
+   "eye": [
+    1.745,
+    2.2973,
+    5.145
+   ],
+   "target": [
+    0,
+    1.213,
+    0
+   ],
+   "fov": 43
+  },
+  "story": "A blocked entrance after snowfall",
+  "framing": "Leave the threshold visible behind the actor and add a drift prop in front."
+ },
+ "snowy_post": {
+  "label": "Mail crossing",
+  "source": "new",
+  "category": "New set",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -1.35,
+    1.35
+   ],
+   "z": [
+    -0.51,
+    1.27
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": 0.0,
+  "camera": {
+   "eye": [
+    0.0,
+    2.0985,
+    5.8176
+   ],
+   "target": [
+    0,
+    1.456,
+    0
+   ],
+   "fov": 43
+  },
+  "story": "An object flying between houses",
+  "framing": "Look down the lane. The blue building is at left, red at right."
+ },
+ "snow_path": {
+  "label": "Skylight path",
+  "source": "new",
+  "category": "New set",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -1.59,
+    1.59
+   ],
+   "z": [
+    -0.51,
+    1.27
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": -9.17,
+  "camera": {
+   "eye": [
+    -1.0092,
+    3.3564,
+    6.2539
+   ],
+   "target": [
+    0,
+    1.144,
+    0
+   ],
+   "fov": 43
+  },
+  "story": "Uncovering a footprint or following tracks",
+  "framing": "Frame the brick shelter at the end of the trail. Reserve the snow underfoot for clues."
+ },
+ "warm_shelter": {
+  "label": "Brick shelter",
+  "source": "new",
+  "category": "New set",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -1.35,
+    1.35
+   ],
+   "z": [
+    -0.51,
+    1.27
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": -7.1,
+  "camera": {
+   "eye": [
+    -0.7254,
+    2.1545,
+    5.82
+   ],
+   "target": [
+    0,
+    1.214,
+    0
+   ],
+   "fov": 43
+  },
+  "story": "A rescue, a departure or a blocked door",
+  "framing": "Place the door prop at local z −0.902. The open version has a shadowed entry."
+ },
+ "snow_hall": {
+  "label": "Snowbound town hall",
+  "source": "new",
+  "category": "New set",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -1.35,
+    1.35
+   ],
+   "z": [
+    -0.51,
+    1.27
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": 4.18,
+  "camera": {
+   "eye": [
+    0.4748,
+    2.1232,
+    6.4923
+   ],
+   "target": [
+    0,
+    1.621,
+    0
+   ],
+   "fov": 43
+  },
+  "story": "A parade, tracks or a public proclamation",
+  "framing": "Leave room between the columns for a banner."
+ },
+ "slush": {
+  "label": "Slush crossing",
+  "source": "new",
+  "category": "New set",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -1.35,
+    1.35
+   ],
+   "z": [
+    -0.51,
+    1.27
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": 14.32,
+  "camera": {
+   "eye": [
+    1.3297,
+    3.0123,
+    5.2076
+   ],
+   "target": [
+    0,
+    1.026,
+    0
+   ],
+   "fov": 43
+  },
+  "story": "A bogged-down wheel, a shortcut or rescue",
+  "framing": "Point toward the ground by the town hall steps."
+ },
+ "chairs_shop": {
+  "label": "Furniture shop",
+  "source": "new",
+  "category": "New set",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -1.35,
+    1.35
+   ],
+   "z": [
+    -0.51,
+    1.27
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": -4.98,
+  "camera": {
+   "eye": [
+    -0.557,
+    2.313,
+    6.3862
+   ],
+   "target": [
+    0,
+    1.514,
+    0
+   ],
+   "fov": 43
+  },
+  "story": "An opening sale, shop display or a crowd",
+  "framing": "Leave the storefront text visible above the actors."
+ },
+ "belfry": {
+  "label": "Clockwork gallery",
+  "source": "new",
+  "category": "New set",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -1.35,
+    1.35
+   ],
+   "z": [
+    -0.51,
+    1.27
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": true,
+  "hour": 12,
+  "facingDegrees": -13.58,
+  "camera": {
+   "eye": [
+    -1.3755,
+    1.7029,
+    5.6948
+   ],
+   "target": [
+    0,
+    1.574,
+    0
+   ],
+   "fov": 43
+  },
+  "story": "A missing timekeeper, clockwork trouble or an extra chime",
+  "framing": "Place a dial between the brass gears and leave the rail clear."
+ },
+ "service": {
+  "label": "Service entrance",
+  "source": "new",
+  "category": "New set",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -1.35,
+    1.35
+   ],
+   "z": [
+    -0.51,
+    1.27
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": true,
+  "hour": 12,
+  "facingDegrees": 7.68,
+  "camera": {
+   "eye": [
+    0.772,
+    1.7682,
+    5.7268
+   ],
+   "target": [
+    0,
+    1.27,
+    0
+   ],
+   "fov": 43
+  },
+  "story": "A locked room, broom or noise behind the door",
+  "framing": "The doorway accepts the standard green door prop at local z −0.812."
+ },
+ "bakery_door": {
+  "label": "Bakery threshold",
+  "source": "new",
+  "category": "New set",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -1.35,
+    1.35
+   ],
+   "z": [
+    -0.51,
+    1.27
+   ]
+  },
+  "actor": [
+   0.145,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 12,
+  "facingDegrees": -7.79,
+  "camera": {
+   "eye": [
+    -0.8091,
+    1.7144,
+    5.9122
+   ],
+   "target": [
+    0,
+    1.242,
+    0
+   ],
+   "fov": 43
+  },
+  "story": "A delivery, escaped hat or locked shop",
+  "framing": "Use a low shot for objects slipping under the door."
+ },
+ "bakery": {
+  "label": "Bakery oven",
+  "source": "new",
+  "category": "New set",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -1.35,
+    1.35
+   ],
+   "z": [
+    -0.51,
+    1.27
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": true,
+  "hour": 12,
+  "facingDegrees": -13.58,
+  "camera": {
+   "eye": [
+    -1.3906,
+    1.6983,
+    5.7574
+   ],
+   "target": [
+    0,
+    1.39,
+    0
+   ],
+   "fov": 43
+  },
+  "story": "Shaping dough, baking or a food mix-up",
+  "framing": "Keep faces below the bakery sign. Face the oven for a wide reveal."
+ },
+ "countdown": {
+  "label": "Midnight street",
+  "source": "new",
+  "category": "New set",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "actorZone": {
+   "x": [
+    -1.35,
+    1.35
+   ],
+   "z": [
+    -0.51,
+    1.27
+   ]
+  },
+  "actor": [
+   0.32,
+   0.007,
+   0
+  ],
+  "ground": 0.007,
+  "indoor": false,
+  "hour": 21,
+  "facingDegrees": 4.07,
+  "camera": {
+   "eye": [
+    0.4364,
+    1.6785,
+    6.1365
+   ],
+   "target": [
+    0,
+    1.346,
+    0
+   ],
+   "fov": 43
+  },
+  "story": "A New Year’s countdown, street switch or parade cleanup",
+  "framing": "Align the celebration lights down the street. Add a cord and year cards only for a calendar story."
+ },
+ "corner13": {
+  "label": "Blue House Crossing",
+  "story": "A wrong turn, a stubborn sign or a package arriving on the opposite side",
+  "framing": "Frame the blue house left of the crossing and keep the foreground road clear.",
+  "actorZone": {
+   "x": [
+    -2.1,
+    2.1
+   ],
+   "z": [
+    -1.7,
+    2.6
+   ]
+  },
+  "actor": [
+   0.21,
+   0.012,
+   0.26
+  ],
+  "camera": {
+   "eye": [
+    -0.76,
+    2.21,
+    6.09
+   ],
+   "target": [
+    0,
+    1.28,
+    -0.36
+   ],
+   "fov": 44
+  },
+  "hour": 12,
+  "indoor": false,
+  "facingDegrees": -9.45,
+  "category": "New set",
+  "source": "new",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "ground": 0.012
+ },
+ "civic13": {
+  "label": "Town Hall Entrance",
+  "story": "An announcement or a courier passing the municipal steps",
+  "framing": "Keep the sign above the actor and leave room to cross in front.",
+  "actorZone": {
+   "x": [
+    -2.8,
+    2.8
+   ],
+   "z": [
+    -1.1,
+    1.6
+   ]
+  },
+  "actor": [
+   0.0,
+   0.007,
+   0.0
+  ],
+  "camera": {
+   "eye": [
+    0.26,
+    2.29,
+    6.08
+   ],
+   "target": [
+    0,
+    1.38,
+    -0.18
+   ],
+   "fov": 46
+  },
+  "hour": 12,
+  "indoor": false,
+  "facingDegrees": 2.45,
+  "category": "New set",
+  "source": "new",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "ground": 0.007
+ },
+ "route13": {
+  "label": "Loop Road",
+  "story": "Show how three right turns bring a traveler home",
+  "framing": "Use an overhead view. The rectangular course runs around an open island for a miniature building.",
+  "actorZone": {
+   "x": [
+    -1.8,
+    1.8
+   ],
+   "z": [
+    -0.7,
+    2.85
+   ]
+  },
+  "actor": [
+   -1.54,
+   0.013,
+   0.69
+  ],
+  "camera": {
+   "eye": [
+    0.087,
+    10.41,
+    1.621
+   ],
+   "target": [
+    0,
+    0.144,
+    1.093
+   ],
+   "fov": 46
+  },
+  "hour": 12,
+  "indoor": false,
+  "facingDegrees": 60.22,
+  "category": "New set",
+  "source": "new",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "ground": 0.013
+ },
+ "road14": {
+  "label": "Winter Crossing",
+  "story": "A sled crossing or two friends looking up at a hill",
+  "framing": "Face the snow-covered houses from the icy road.",
+  "actorZone": {
+   "x": [
+    -2.46,
+    2.46
+   ],
+   "z": [
+    -1.34,
+    1.42
+   ]
+  },
+  "actor": [
+   0.1,
+   0.01,
+   0.1
+  ],
+  "camera": {
+   "eye": [
+    0.14,
+    2.12,
+    6.17
+   ],
+   "target": [
+    0,
+    1.04,
+    0.18
+   ],
+   "fov": 45
+  },
+  "hour": 12,
+  "indoor": false,
+  "facingDegrees": 0.38,
+  "category": "New set",
+  "source": "new",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "ground": 0.01
+ },
+ "hill14": {
+  "label": "Sled Run",
+  "story": "A race downhill, a slippery climb or a sled slipping away",
+  "framing": "Look uphill from the foot of the trail. Use T14_run in front to continue the grade for riders.",
+  "actorZone": {
+   "x": [
+    -1.3,
+    1.3
+   ],
+   "z": [
+    -0.61,
+    2.33
+   ]
+  },
+  "actor": [
+   0.42,
+   0.007,
+   0.61
+  ],
+  "camera": {
+   "eye": [
+    1.34,
+    2.149,
+    6.54
+   ],
+   "target": [
+    0.08,
+    1.329,
+    -1.286
+   ],
+   "fov": 44
+  },
+  "hour": 12,
+  "indoor": false,
+  "facingDegrees": 8.82,
+  "category": "New set",
+  "source": "new",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "ground": 0.007
+ },
+ "steps14": {
+  "label": "Shelter Steps",
+  "story": "A thawing sidewalk or a neighbor negotiating six icy steps",
+  "framing": "The landing is 0.655 m high. Place the T14 tiles or bricks on the six supports.",
+  "actorZone": {
+   "x": [
+    -1.25,
+    1.25
+   ],
+   "z": [
+    2.11,
+    3.16
+   ]
+  },
+  "actor": [
+   0.759,
+   0.007,
+   2.178
+  ],
+  "camera": {
+   "eye": [
+    -1.26,
+    2.68,
+    7.96
+   ],
+   "target": [
+    0,
+    1.71,
+    -0.33
+   ],
+   "fov": 47
+  },
+  "hour": 12,
+  "indoor": false,
+  "facingDegrees": -19.25,
+  "category": "New set",
+  "source": "new",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "ground": 0.007
+ },
+ "wash15": {
+  "label": "Tiled Washroom",
+  "story": "A wet reflection or a search for a leak",
+  "framing": "Use the central space for a mirror or basin. Keep the tile wall behind the actors.",
+  "actorZone": {
+   "x": [
+    -1.36,
+    1.36
+   ],
+   "z": [
+    -0.68,
+    1.25
+   ]
+  },
+  "actor": [
+   0.0,
+   0.007,
+   0.0
+  ],
+  "camera": {
+   "eye": [
+    -0.47,
+    1.963,
+    5.353
+   ],
+   "target": [
+    0,
+    1.32,
+    0
+   ],
+   "fov": 45
+  },
+  "hour": 12,
+  "indoor": true,
+  "facingDegrees": -5.02,
+  "category": "New set",
+  "source": "new",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "ground": 0.007
+ },
+ "awning15": {
+  "label": "Shelter Entrance",
+  "story": "A dinner queue or a spill from a roof",
+  "framing": "Frame the shelter name above the double doors. Leave the middle clear for the striped canopy.",
+  "actorZone": {
+   "x": [
+    -1.5,
+    1.5
+   ],
+   "z": [
+    -0.55,
+    1.28
+   ]
+  },
+  "actor": [
+   0.0,
+   0.007,
+   0.0
+  ],
+  "camera": {
+   "eye": [
+    0.246,
+    2.206,
+    6.389
+   ],
+   "target": [
+    0.011,
+    1.442,
+    0
+   ],
+   "fov": 48
+  },
+  "hour": 12,
+  "indoor": false,
+  "facingDegrees": 2.21,
+  "category": "New set",
+  "source": "new",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "ground": 0.007
+ },
+ "snow15": {
+  "label": "Snowbound Lane",
+  "story": "A dash through fresh snow or a neighbor arriving from a side street",
+  "framing": "Look between two residential rows and keep the foreground open.",
+  "actorZone": {
+   "x": [
+    -2.33,
+    2.33
+   ],
+   "z": [
+    -1.79,
+    1.98
+   ]
+  },
+  "actor": [
+   0.0,
+   0.007,
+   0.0
+  ],
+  "camera": {
+   "eye": [
+    -0.99,
+    1.87,
+    5.44
+   ],
+   "target": [
+    0.0,
+    1.047,
+    0.241
+   ],
+   "fov": 44
+  },
+  "hour": 12,
+  "indoor": false,
+  "facingDegrees": -10.31,
+  "category": "New set",
+  "source": "new",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "ground": 0.007
+ },
+ "old16": {
+  "label": "Packing Day",
+  "story": "A family leaving the old house or a room folded into a pocket",
+  "framing": "The boxes flank an open space on the timber floor.",
+  "actorZone": {
+   "x": [
+    -1.41,
+    1.41
+   ],
+   "z": [
+    -0.766,
+    1.23
+   ]
+  },
+  "actor": [
+   0.0,
+   0.007,
+   0.0
+  ],
+  "camera": {
+   "eye": [
+    -0.229,
+    2.161,
+    6.11
+   ],
+   "target": [
+    0,
+    1.186,
+    -0.349
+   ],
+   "fov": 48
+  },
+  "hour": 12,
+  "indoor": true,
+  "facingDegrees": -2.15,
+  "category": "New set",
+  "source": "new",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "ground": 0.007
+ },
+ "new16": {
+  "label": "New Living Room",
+  "story": "Unpacking at the new house or trying furniture that will not fit",
+  "framing": "Face the warm wall between the two windows.",
+  "actorZone": {
+   "x": [
+    -1.36,
+    1.36
+   ],
+   "z": [
+    -0.55,
+    1.17
+   ]
+  },
+  "actor": [
+   0.0,
+   0.007,
+   0.0
+  ],
+  "camera": {
+   "eye": [
+    1.032,
+    1.923,
+    6.221
+   ],
+   "target": [
+    0.0,
+    1.129,
+    -0.11
+   ],
+   "fov": 45
+  },
+  "hour": 12,
+  "indoor": true,
+  "facingDegrees": 9.42,
+  "category": "New set",
+  "source": "new",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "ground": 0.007
+ },
+ "hallway16": {
+  "label": "Narrow Hallway",
+  "story": "A blocked passage or an object too wide for the doorway",
+  "framing": "Sight along the corridor toward the teal door.",
+  "actorZone": {
+   "x": [
+    -1.1,
+    1.1
+   ],
+   "z": [
+    -2.86,
+    0.871
+   ]
+  },
+  "actor": [
+   0.0,
+   0.007,
+   0.0
+  ],
+  "camera": {
+   "eye": [
+    0.13,
+    2.002,
+    5.916
+   ],
+   "target": [
+    0,
+    1.115,
+    -0.473
+   ],
+   "fov": 48
+  },
+  "hour": 12,
+  "indoor": true,
+  "facingDegrees": 1.26,
+  "category": "New set",
+  "source": "new",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "ground": 0.007
+ },
+ "veranda16": {
+  "label": "Back Veranda",
+  "story": "A short porch, delivery or view into the yard",
+  "framing": "The two posts frame the front of the porch.",
+  "actorZone": {
+   "x": [
+    -1.016,
+    1.016
+   ],
+   "z": [
+    -0.51,
+    1.02
+   ]
+  },
+  "actor": [
+   0.0,
+   0.007,
+   0.0
+  ],
+  "camera": {
+   "eye": [
+    -1.035,
+    1.982,
+    6.37
+   ],
+   "target": [
+    0,
+    1.343,
+    -0.112
+   ],
+   "fov": 46
+  },
+  "hour": 12,
+  "indoor": false,
+  "facingDegrees": -9.23,
+  "category": "New set",
+  "source": "new",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "ground": 0.007
+ },
+ "yard16": {
+  "label": "Kitchen Garden",
+  "story": "Outdoor cooking, a blanket fort or a move into a bigger yard",
+  "framing": "Keep the house and tree behind the fence. The open lawn fits tables and chairs.",
+  "actorZone": {
+   "x": [
+    -2.02,
+    2.02
+   ],
+   "z": [
+    -2.05,
+    2.39
+   ]
+  },
+  "actor": [
+   0.0,
+   0.007,
+   0.0
+  ],
+  "camera": {
+   "eye": [
+    1.391,
+    2.516,
+    6.818
+   ],
+   "target": [
+    0.01,
+    1.078,
+    -0.294
+   ],
+   "fov": 48
+  },
+  "hour": 12,
+  "indoor": false,
+  "facingDegrees": 11.53,
+  "category": "New set",
+  "source": "new",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "ground": 0.007
+ },
+ "vault17": {
+  "label": "Vault Spindle",
+  "story": "A stolen handle, a rattling bell or a repair to the vault",
+  "framing": "Mount the moving handle at the center of the steel door. The spindle is at head height.",
+  "actorZone": {
+   "x": [
+    -1.67,
+    1.67
+   ],
+   "z": [
+    -0.33,
+    1.52
+   ]
+  },
+  "actor": [
+   -0.817,
+   0.007,
+   0.059
+  ],
+  "camera": {
+   "eye": [
+    0.096,
+    1.809,
+    5.979
+   ],
+   "target": [
+    0.0,
+    1.36,
+    -0.342
+   ],
+   "fov": 46
+  },
+  "hour": 12,
+  "indoor": true,
+  "facingDegrees": 8.77,
+  "category": "New set",
+  "source": "new",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "ground": 0.007
+ },
+ "autumn18": {
+  "label": "Autumn Driveway",
+  "story": "Leaf collection or a shadow taking time off",
+  "framing": "Look down over the central driveway. The clear middle leaves space for moving shadows.",
+  "actorZone": {
+   "x": [
+    -1.97,
+    1.97
+   ],
+   "z": [
+    -0.86,
+    2.98
+   ]
+  },
+  "actor": [
+   0.0,
+   0.007,
+   0.0
+  ],
+  "camera": {
+   "eye": [
+    0.311,
+    3.794,
+    6.714
+   ],
+   "target": [
+    0.084,
+    0.833,
+    0.643
+   ],
+   "fov": 47
+  },
+  "hour": 12,
+  "indoor": false,
+  "facingDegrees": 2.65,
+  "category": "New set",
+  "source": "new",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "ground": 0.007
+ },
+ "green19": {
+  "label": "Welcome Mat Row",
+  "story": "Traveling houses, moving welcome mats or a search for fresh tracks",
+  "framing": "Look across the road with enough space for miniature houses to pass.",
+  "actorZone": {
+   "x": [
+    -3.05,
+    3.05
+   ],
+   "z": [
+    -1.924,
+    2.119
+   ]
+  },
+  "actor": [
+   0.021,
+   0.014,
+   0.373
+  ],
+  "camera": {
+   "eye": [
+    0.599,
+    2.922,
+    6.984
+   ],
+   "target": [
+    0.042,
+    0.916,
+    0.512
+   ],
+   "fov": 49
+  },
+  "hour": 12,
+  "indoor": false,
+  "facingDegrees": 5.0,
+  "category": "New set",
+  "source": "new",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "ground": 0.014
+ },
+ "window19": {
+  "label": "Nested Window",
+  "story": "A neighbor waving from a window inside a second house",
+  "framing": "The opening takes two numbered frame props. Stage the observer in front of the sill.",
+  "actorZone": {
+   "x": [
+    -1.71,
+    1.71
+   ],
+   "z": [
+    0.874,
+    1.807
+   ]
+  },
+  "actor": [
+   0.736,
+   0.009,
+   1.173
+  ],
+  "camera": {
+   "eye": [
+    -1.93,
+    1.989,
+    5.96
+   ],
+   "target": [
+    0.041,
+    1.31,
+    0.47
+   ],
+   "fov": 46
+  },
+  "hour": 12,
+  "indoor": false,
+  "facingDegrees": -29.11,
+  "category": "New set",
+  "source": "new",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "ground": 0.009
+ },
+ "home19": {
+  "label": "Number Four",
+  "story": "A house returning home or breakfast on the doorstep",
+  "framing": "Frame the numbered door above a pair of actors.",
+  "actorZone": {
+   "x": [
+    -1.04,
+    1.04
+   ],
+   "z": [
+    -0.963,
+    1.297
+   ]
+  },
+  "actor": [
+   -0.39,
+   0.009,
+   0.15
+  ],
+  "camera": {
+   "eye": [
+    -0.136,
+    1.926,
+    6.33
+   ],
+   "target": [
+    0,
+    1.312,
+    -0.344
+   ],
+   "fov": 47
+  },
+  "hour": 12,
+  "indoor": false,
+  "facingDegrees": 2.35,
+  "category": "New set",
+  "source": "new",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "ground": 0.009
+ },
+ "plaza20": {
+  "label": "Bank Square",
+  "story": "A town picnic, a parade gathering or an oversized breakfast",
+  "framing": "Frame the bank steps on the left and the mayor’s entrance on the right.",
+  "actorZone": {
+   "x": [
+    -3.36,
+    3.36
+   ],
+   "z": [
+    -1.914,
+    2.974
+   ]
+  },
+  "actor": [
+   0.0,
+   0.007,
+   0.0
+  ],
+  "camera": {
+   "eye": [
+    0.347,
+    3.269,
+    9.179
+   ],
+   "target": [
+    0,
+    1.33,
+    0.166
+   ],
+   "fov": 48
+  },
+  "hour": 12,
+  "indoor": false,
+  "facingDegrees": 2.16,
+  "category": "New set",
+  "source": "new",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "ground": 0.007
+ },
+ "weather20": {
+  "label": "Forecast Board",
+  "story": "An unexpected weather report or a public notice",
+  "framing": "Place weather graphics on the turquoise board. Keep presenters to one side.",
+  "actorZone": {
+   "x": [
+    -1.84,
+    1.84
+   ],
+   "z": [
+    0.479,
+    1.53
+   ]
+  },
+  "actor": [
+   -1.015,
+   0.007,
+   0.609
+  ],
+  "camera": {
+   "eye": [
+    -0.153,
+    1.813,
+    6.227
+   ],
+   "target": [
+    0.078,
+    1.463,
+    0.026
+   ],
+   "fov": 49
+  },
+  "hour": 12,
+  "indoor": false,
+  "facingDegrees": 8.72,
+  "category": "New set",
+  "source": "new",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "ground": 0.007
+ },
+ "door21": {
+  "label": "Snowy Front Porch",
+  "story": "A conversation beneath the last light before walking home",
+  "framing": "Place the temporary light cable beneath the canopy. Keep the center of the doorway clear.",
+  "actorZone": {
+   "x": [
+    -1.31,
+    1.31
+   ],
+   "z": [
+    -0.09,
+    1.87
+   ]
+  },
+  "actor": [
+   0.18,
+   0.007,
+   0.291
+  ],
+  "camera": {
+   "eye": [
+    -0.197,
+    1.926,
+    6.28
+   ],
+   "target": [
+    0,
+    1.32,
+    0.046
+   ],
+   "fov": 46
+  },
+  "hour": 20,
+  "indoor": false,
+  "facingDegrees": -3.6,
+  "category": "New set",
+  "source": "new",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "ground": 0.007
+ },
+ "walk21": {
+  "label": "Lantern Walk",
+  "story": "Friends walking home with flashlights on a snowy path",
+  "framing": "Look down the path between the snowbanks. Track backward as the actors approach.",
+  "actorZone": {
+   "x": [
+    -1.64,
+    1.64
+   ],
+   "z": [
+    -3.181,
+    3.992
+   ]
+  },
+  "actor": [
+   0.12,
+   0.007,
+   0.63
+  ],
+  "camera": {
+   "eye": [
+    -0.914,
+    2.445,
+    7.217
+   ],
+   "target": [
+    0,
+    0.989,
+    0.421
+   ],
+   "fov": 46
+  },
+  "hour": 20,
+  "indoor": false,
+  "facingDegrees": -8.92,
+  "category": "New set",
+  "source": "new",
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "ground": 0.007
  }
 }

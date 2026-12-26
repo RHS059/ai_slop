@@ -1,0 +1,46 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.16,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:01.16,0:00:01.66,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}HOUSES FOLLOW
+Dialogue: 0,0:00:01.66,0:00:02.38,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THEIR WELCOME
+Dialogue: 0,0:00:02.38,0:00:03.73,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}MATS EVERY SUNDAY.
+Dialogue: 0,0:00:03.73,0:00:04.66,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}MINE NEVER
+Dialogue: 0,0:00:04.66,0:00:05.76,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}SHOWED UP.
+Dialogue: 0,0:00:06.28,0:00:07.35,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I CHECK THE {\c&H004BD9FF&}NUMBER{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:07.58,0:00:08.26,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}FOUR{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:08.46,0:00:09.38,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}RIGHT{\c&H00FFFFFF&} MAT,
+Dialogue: 0,0:00:09.38,0:00:10.23,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}RIGHT{\c&H00FFFFFF&} {\c&H004BD9FF&}STREET{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:10.55,0:00:11.48,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I CAN STILL SMELL
+Dialogue: 0,0:00:11.48,0:00:12.41,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}DAD{\c&H00FFFFFF&}’S TOAST.
+Dialogue: 0,0:00:13.18,0:00:13.81,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}TWO{\c&H00FFFFFF&} SETS
+Dialogue: 0,0:00:13.81,0:00:14.50,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}OF TRACKS LEAD
+Dialogue: 0,0:00:14.50,0:00:15.68,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}TO {\c&H004BD9FF&}NUMBER{\c&H00FFFFFF&} FIVE.
+Dialogue: 0,0:00:16.06,0:00:17.56,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I PRESS {\c&H004BD9FF&}ONE{\c&H00FFFFFF&} BUTTON.
+Dialogue: 0,0:00:17.56,0:00:18.68,Town,,0,0,0,,{\an5\pos(511,1448)\fs67}{\c&H004BD9FF&}TWO{\c&H00FFFFFF&} DOORBELLS {\c&H004BD9FF&}RING{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:19.68,0:00:20.26,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THERE’S A {\c&H004BD9FF&}BLUE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.26,0:00:21.01,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}CHIMNEY STICKING
+Dialogue: 0,0:00:21.01,0:00:21.86,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}OUT OF THEIR
+Dialogue: 0,0:00:21.86,0:00:22.58,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}RED{\c&H00FFFFFF&} ROOF.
+Dialogue: 0,0:00:23.81,0:00:24.48,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THEN {\c&H004BD9FF&}DAD{\c&H00FFFFFF&} WAVES
+Dialogue: 0,0:00:24.48,0:00:25.70,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}FROM INSIDE THEIR
+Dialogue: 0,0:00:25.70,0:00:26.58,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}KITCHEN {\c&H004BD9FF&}WINDOW{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:27.56,0:00:28.33,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}OUR HOUSE SLID
+Dialogue: 0,0:00:28.33,0:00:29.65,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}RIGHT{\c&H00FFFFFF&} INSIDE THEIRS!
+Dialogue: 0,0:00:30.31,0:00:30.86,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I HOLD MY MAT
+Dialogue: 0,0:00:30.86,0:00:32.23,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}UP TO THE GLASS
+Dialogue: 0,0:00:32.23,0:00:33.51,Town,,0,0,0,,{\an5\pos(511,1448)\fs64}AND WALK BACKWARDS.
+Dialogue: 0,0:00:34.05,0:00:34.80,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}{\c&H004BD9FF&}NUMBER{\c&H00FFFFFF&} {\c&H004BD9FF&}FOUR{\c&H00FFFFFF&}
+Dialogue: 0,0:00:34.80,0:00:35.73,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}FOLLOWS ME {\c&H004BD9FF&}HOME{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:35.73,0:00:36.66,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}{\c&H004BD9FF&}DAD{\c&H00FFFFFF&} HANDS
+Dialogue: 0,0:00:36.66,0:00:37.66,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}ME MY TOAST.
+Dialogue: 0,0:00:37.66,0:00:39.03,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}IT’S GOT {\c&H004BD9FF&}TWO{\c&H00FFFFFF&}
+Dialogue: 0,0:00:39.03,0:00:40.28,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}LAYERS OF BUTTER.
