@@ -1,0 +1,19 @@
+{
+  "episode": "T25",
+  "title": "Sunday on Wheels",
+  "seconds": 40,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "capture": [
+    540,
+    960
+  ],
+  "frames": 2400,
+  "shots": 24,
+  "captions": 32,
+  "renderer": "Oddtown Three.js r180",
+  "sha256": "47b3010a8e4ab4a23678c5a164e8f0fdbdab661e0b01068aa3ad954b6b7dd50d",
+  "bytes": 67310689,
+  "file": "T25-Sunday-on-Wheels.mp4"
+}

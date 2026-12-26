@@ -1,0 +1,67 @@
+{
+  "file": "T25-Sunday-on-Wheels.mp4",
+  "bytes": 67310689,
+  "sha256": "47b3010a8e4ab4a23678c5a164e8f0fdbdab661e0b01068aa3ad954b6b7dd50d",
+  "parts": [
+    {
+      "name": "T25-Sunday-on-Wheels.mp4.001",
+      "bytes": 6000000,
+      "sha256": "d96a3953040cfaf2d55ad219dc8d379982d384ff4b696790c29bfed37c3de8d6"
+    },
+    {
+      "name": "T25-Sunday-on-Wheels.mp4.002",
+      "bytes": 6000000,
+      "sha256": "f7c7da2dc2dbfc7a5e53e89d4de2786fe91af1ccdf36e0ee2a6f76b863095a18"
+    },
+    {
+      "name": "T25-Sunday-on-Wheels.mp4.003",
+      "bytes": 6000000,
+      "sha256": "78a84a296e208ef777c977f4852fca7292fe30e836b51ceed11d2eeecfa7141b"
+    },
+    {
+      "name": "T25-Sunday-on-Wheels.mp4.004",
+      "bytes": 6000000,
+      "sha256": "ca37ab40e1960c2dbd17da6e20f09510035a7634b8eda1de90d8cb45da75fcc5"
+    },
+    {
+      "name": "T25-Sunday-on-Wheels.mp4.005",
+      "bytes": 6000000,
+      "sha256": "ed41aa7dfbda7d53e85c6b96e2efd23d85d7acda9dddf745b4ffc41801933c25"
+    },
+    {
+      "name": "T25-Sunday-on-Wheels.mp4.006",
+      "bytes": 6000000,
+      "sha256": "6765648543b7db7bf5a3b1d9d065d3dc597e9bce1e7d333d047c81c96a5a470f"
+    },
+    {
+      "name": "T25-Sunday-on-Wheels.mp4.007",
+      "bytes": 6000000,
+      "sha256": "a4c437e806f9d86b02dd62f87d3d1f1300e0dd22440e754daa6d0295129a7f74"
+    },
+    {
+      "name": "T25-Sunday-on-Wheels.mp4.008",
+      "bytes": 6000000,
+      "sha256": "6ce5cb97429506f4a888a5a09c73d19342681b79150978dcbe9c67a84db08e57"
+    },
+    {
+      "name": "T25-Sunday-on-Wheels.mp4.009",
+      "bytes": 6000000,
+      "sha256": "0c4901e6a12c6d2c4796030c26dc0181a36c43a8e351a0533d76da07eeb8adfc"
+    },
+    {
+      "name": "T25-Sunday-on-Wheels.mp4.010",
+      "bytes": 6000000,
+      "sha256": "f9bc8efb86a3e32834b64c8119b20098c7217806407e55a39a27e90f94e56518"
+    },
+    {
+      "name": "T25-Sunday-on-Wheels.mp4.011",
+      "bytes": 6000000,
+      "sha256": "a30c6ae9fb9e2d0c851bffa452eed1ebf61cf91ae439c0050f1dda4ce6b9a879"
+    },
+    {
+      "name": "T25-Sunday-on-Wheels.mp4.012",
+      "bytes": 1310689,
+      "sha256": "7230f8a93311e21fd1d40af3246424ce044da5691f6e19d13811794ea4f978ae"
+    }
+  ]
+}

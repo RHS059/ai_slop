@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.13,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:01.13,0:00:01.93,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}EVERY {\c&H004BD9FF&}SUNDAY{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.93,0:00:02.58,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}OUR {\c&H004BD9FF&}BEDS{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.58,0:00:03.02,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}ROLL{\c&H00FFFFFF&} US
+Dialogue: 0,0:00:03.02,0:00:04.78,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}TO {\c&H004BD9FF&}BREAKFAST{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:04.80,0:00:05.58,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}MINE WENT
+Dialogue: 0,0:00:05.58,0:00:06.18,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}STRAIGHT {\c&H004BD9FF&}PAST{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.18,0:00:07.95,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE {\c&H004BD9FF&}BAKERY{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:08.02,0:00:09.62,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}UP {\c&H004BD9FF&}MAIN STREET{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:09.62,0:00:11.38,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN MY {\c&H004BD9FF&}PAJAMAS{\c&H00FFFFFF&}!
+Dialogue: 0,0:00:12.55,0:00:13.37,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THEN I SPOTTED
+Dialogue: 0,0:00:13.37,0:00:13.87,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}A PIECE OF
+Dialogue: 0,0:00:13.87,0:00:15.58,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}BURNT TOAST{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:15.58,0:00:16.98,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AND {\c&H004BD9FF&}ANOTHER{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:16.98,0:00:18.75,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AND {\c&H004BD9FF&}ANOTHER{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:18.87,0:00:19.58,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I FOLLOWED
+Dialogue: 0,0:00:19.58,0:00:20.75,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE TRAIL TO...
+Dialogue: 0,0:00:20.75,0:00:22.38,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}DAD{\c&H00FFFFFF&}!
+Dialogue: 0,0:00:22.38,0:00:23.22,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}HE WAS TRYING
+Dialogue: 0,0:00:23.22,0:00:23.95,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}TO CARRY OUR
+Dialogue: 0,0:00:23.95,0:00:24.53,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WHOLE {\c&H004BD9FF&}BREAKFAST{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.53,0:00:26.28,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}{\c&H004BD9FF&}HOME{\c&H00FFFFFF&} BY {\c&H004BD9FF&}HIMSELF{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:26.90,0:00:28.02,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I {\c&H004BD9FF&}STEERED{\c&H00FFFFFF&} OVER
+Dialogue: 0,0:00:28.02,0:00:28.73,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AND {\c&H004BD9FF&}SCOOTED{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.73,0:00:30.33,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ACROSS.
+Dialogue: 0,0:00:30.33,0:00:31.28,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WE ATE {\c&H004BD9FF&}TOAST{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.28,0:00:33.03,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}ALL THE WAY {\c&H004BD9FF&}HOME{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:33.78,0:00:34.77,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}DAD{\c&H00FFFFFF&} FINALLY GOT
+Dialogue: 0,0:00:34.77,0:00:36.53,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}{\c&H004BD9FF&}BREAKFAST{\c&H00FFFFFF&} IN {\c&H004BD9FF&}BED{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:38.02,0:00:38.50,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WHERE SHOULD
+Dialogue: 0,0:00:38.50,0:00:39.03,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}YOUR {\c&H004BD9FF&}BED{\c&H00FFFFFF&}
+Dialogue: 0,0:00:39.03,0:00:40.00,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}TAKE {\c&H004BD9FF&}YOU{\c&H00FFFFFF&}?

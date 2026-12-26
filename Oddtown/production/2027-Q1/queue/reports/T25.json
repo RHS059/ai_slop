@@ -1,4 +1,11 @@
 {
   "id": "T25",
-  "status": "in_progress"
+  "status": "ready_for_review",
+  "master": {
+    "file": "T25-Sunday-on-Wheels.mp4",
+    "bytes": 67310689,
+    "frames": 2400,
+    "fps": 60,
+    "sha256": "47b3010a8e4ab4a23678c5a164e8f0fdbdab661e0b01068aa3ad954b6b7dd50d"
+  }
 }

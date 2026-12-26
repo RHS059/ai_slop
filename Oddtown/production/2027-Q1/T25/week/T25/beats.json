@@ -1,0 +1,75 @@
+{
+  "id": "T25",
+  "title": "Sunday on Wheels",
+  "fps": 60,
+  "duration": 40,
+  "frames": 2400,
+  "beats": [
+    {
+      "start": 0,
+      "end": 4.68,
+      "text": "In this town, every Sunday our beds roll us to breakfast.",
+      "action": "Joe blinks awake as his bed starts rolling on four casters."
+    },
+    {
+      "start": 4.68,
+      "end": 7.86,
+      "text": "Mine went straight past the bakery.",
+      "action": "The bakery striped awning slips past Joe and he looks back."
+    },
+    {
+      "start": 7.86,
+      "end": 12.22,
+      "text": "Up Main Street. In my pajamas!",
+      "action": "A wobbling caster climbs the grade. Joe checks his star pajamas."
+    },
+    {
+      "start": 12.22,
+      "end": 15.44,
+      "text": "Then I spotted a piece of burnt toast.",
+      "action": "Joe leans out. A scorched slice of toast lies in the path."
+    },
+    {
+      "start": 15.44,
+      "end": 18.71,
+      "text": "And another. And another.",
+      "action": "Two more slices point toward a doorway."
+    },
+    {
+      "start": 18.71,
+      "end": 22.23,
+      "text": "I followed the trail to... Dad!",
+      "action": "Tilt up from the trail to Dad with his arms full."
+    },
+    {
+      "start": 22.23,
+      "end": 26.7,
+      "text": "He was trying to carry our whole breakfast home by himself.",
+      "action": "The pancakes sway, and one last slice tumbles from the tray."
+    },
+    {
+      "start": 26.7,
+      "end": 30.14,
+      "text": "I steered over and scooted across.",
+      "action": "Joe pulls up, scoots over and Dad jumps aboard."
+    },
+    {
+      "start": 30.14,
+      "end": 33.51,
+      "text": "We ate toast all the way home.",
+      "action": "They lift toast to their mouths and ride down the hill."
+    },
+    {
+      "start": 33.51,
+      "end": 37.74,
+      "text": "Dad finally got breakfast in bed.",
+      "action": "They pull up outside the blue house. Dad gets the tray on his lap."
+    },
+    {
+      "start": 37.74,
+      "end": 40,
+      "text": "Where should your bed take you?",
+      "action": "Joe offers a piece of toast to the audience."
+    }
+  ]
+}
