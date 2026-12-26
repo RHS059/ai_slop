@@ -1,0 +1,42 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.15,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:01.15,0:00:01.88,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}HOUSES{\c&H00FFFFFF&} HOLD
+Dialogue: 0,0:00:01.88,0:00:02.53,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THEIR {\c&H004BD9FF&}BREATH{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.53,0:00:02.92,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}DURING
+Dialogue: 0,0:00:02.92,0:00:04.62,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}HIDE-AND-SEEK{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:04.62,0:00:05.48,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}OURS TURNED
+Dialogue: 0,0:00:05.48,0:00:07.43,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}PURPLE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:07.43,0:00:08.32,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I FOUND {\c&H004BD9FF&}DAD{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.32,0:00:11.00,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}BEHIND THE {\c&H004BD9FF&}SOFA{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:11.00,0:00:11.88,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}GRANDMA{\c&H00FFFFFF&} WAS
+Dialogue: 0,0:00:11.88,0:00:14.18,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN THE {\c&H004BD9FF&}CLOSET{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:14.18,0:00:15.28,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}EVEN THE {\c&H004BD9FF&}CAT{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.28,0:00:15.88,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}GAVE HIMSELF
+Dialogue: 0,0:00:15.88,0:00:18.07,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AWAY.
+Dialogue: 0,0:00:18.07,0:00:19.13,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}STILL
+Dialogue: 0,0:00:19.13,0:00:20.87,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}PURPLE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:20.87,0:00:21.82,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE {\c&H004BD9FF&}WALLS{\c&H00FFFFFF&} WERE
+Dialogue: 0,0:00:21.82,0:00:24.33,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ABOUT TO {\c&H004BD9FF&}BURST{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:24.33,0:00:25.18,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}OKAY,
+Dialogue: 0,0:00:25.18,0:00:27.05,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I {\c&H004BD9FF&}GIVE UP{\c&H00FFFFFF&}!
+Dialogue: 0,0:00:27.05,0:00:28.08,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE HOUSE {\c&H004BD9FF&}BLEW{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.08,0:00:28.77,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE {\c&H004BD9FF&}CURTAINS{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.77,0:00:30.63,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}OPEN{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:30.63,0:00:31.33,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THERE’S MY
+Dialogue: 0,0:00:31.33,0:00:34.15,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}BABY{\c&H00FFFFFF&} {\c&H004BD9FF&}PICTURE{\c&H00FFFFFF&}!
+Dialogue: 0,0:00:34.15,0:00:34.88,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE HOUSE HAS
+Dialogue: 0,0:00:34.88,0:00:35.47,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}BEEN PLAYING
+Dialogue: 0,0:00:35.47,0:00:38.58,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WITH {\c&H004BD9FF&}TWO{\c&H00FFFFFF&} OF ME.
+Dialogue: 0,0:00:38.58,0:00:39.32,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WOULD YOU COUNT
+Dialogue: 0,0:00:39.32,0:00:39.88,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE {\c&H004BD9FF&}PICTURE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:39.88,0:00:42.00,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AS A {\c&H004BD9FF&}PLAYER{\c&H00FFFFFF&}?

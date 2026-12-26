@@ -1,0 +1,19 @@
+{
+  "episode": "T30",
+  "title": "The House That Held Its Breath",
+  "seconds": 42,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "capture": [
+    540,
+    960
+  ],
+  "frames": 2520,
+  "shots": 21,
+  "captions": 31,
+  "renderer": "Oddtown Three.js r180",
+  "sha256": "689d1814347cb515053d150a47185cfcdd6de174ed5315aa8641fe5a488df4fc",
+  "bytes": 30633364,
+  "file": "T30-The-House-That-Held-Its-Breath.mp4"
+}

@@ -1,0 +1,37 @@
+{
+  "file": "T30-The-House-That-Held-Its-Breath.mp4",
+  "bytes": 30633364,
+  "sha256": "689d1814347cb515053d150a47185cfcdd6de174ed5315aa8641fe5a488df4fc",
+  "parts": [
+    {
+      "name": "T30-The-House-That-Held-Its-Breath.mp4.001",
+      "bytes": 6000000,
+      "sha256": "ddca64829dfe2d39a14549682d79b591b3fed37bbecb9a0cd1a1674dfdb190e6"
+    },
+    {
+      "name": "T30-The-House-That-Held-Its-Breath.mp4.002",
+      "bytes": 6000000,
+      "sha256": "3a281e76404ac3f57be126eea08b0cd63ff02974b4d07d44e3cb09753f6e256d"
+    },
+    {
+      "name": "T30-The-House-That-Held-Its-Breath.mp4.003",
+      "bytes": 6000000,
+      "sha256": "071c8f6e4a2217ec197e5c0c43778122e7617460475f274fbec6a88b52caa5b6"
+    },
+    {
+      "name": "T30-The-House-That-Held-Its-Breath.mp4.004",
+      "bytes": 6000000,
+      "sha256": "a946dfa5d36988cefbf782e56382dbc7138a16d3e45330f11f3cc7ae30301b3a"
+    },
+    {
+      "name": "T30-The-House-That-Held-Its-Breath.mp4.005",
+      "bytes": 6000000,
+      "sha256": "fe84f347b3eeb6efdf71b296ebe997b904a5eb0b4011066d91439b910efc555a"
+    },
+    {
+      "name": "T30-The-House-That-Held-Its-Breath.mp4.006",
+      "bytes": 633364,
+      "sha256": "d68601d58aa4f1b88f46276bf59a61fe481a4e5617b8b29e71174fd9366a6316"
+    }
+  ]
+}

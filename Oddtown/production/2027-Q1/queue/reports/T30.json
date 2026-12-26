@@ -1,1 +1,11 @@
-{"id":"T30","status":"in_progress"}
+{
+  "id": "T30",
+  "status": "ready_for_review",
+  "master": {
+    "file": "T30-The-House-That-Held-Its-Breath.mp4",
+    "bytes": 30633364,
+    "frames": 2520,
+    "fps": 60,
+    "sha256": "689d1814347cb515053d150a47185cfcdd6de174ed5315aa8641fe5a488df4fc"
+  }
+}

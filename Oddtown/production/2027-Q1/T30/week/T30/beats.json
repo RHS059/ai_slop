@@ -1,0 +1,81 @@
+{
+  "id": "T30",
+  "title": "The House That Held Its Breath",
+  "fps": 60,
+  "duration": 42,
+  "frames": 2520,
+  "beats": [
+    {
+      "start": 0,
+      "end": 4.5,
+      "text": "In this town, houses hold their breath during hide-and-seek.",
+      "action": "Joe peeks between his hands. The windows of Number Four open wide and then narrow."
+    },
+    {
+      "start": 4.5,
+      "end": 7.3,
+      "text": "Ours turned purple.",
+      "action": "A violet wave climbs the siding. The window shades squint."
+    },
+    {
+      "start": 7.3,
+      "end": 10.8,
+      "text": "I found Dad behind the sofa.",
+      "action": "Joe scans the room. Dad springs up over the cushions."
+    },
+    {
+      "start": 10.8,
+      "end": 14,
+      "text": "Grandma was in the closet.",
+      "action": "Two closet doors swing open to reveal Grandma waving."
+    },
+    {
+      "start": 14,
+      "end": 17.7,
+      "text": "Even the cat gave himself away.",
+      "action": "An orange tail twitches by the hamper. The lid tips and the cat pokes out."
+    },
+    {
+      "start": 17.7,
+      "end": 20.6,
+      "text": "Still purple.",
+      "action": "An outside check finds Number Four still straining."
+    },
+    {
+      "start": 20.6,
+      "end": 24.1,
+      "text": "The walls were about to burst.",
+      "action": "The walls bow into the hallway. Joe braces himself."
+    },
+    {
+      "start": 24.1,
+      "end": 27,
+      "text": "Okay, I give up!",
+      "action": "Joe throws both hands up. The walls relax."
+    },
+    {
+      "start": 27,
+      "end": 30.5,
+      "text": "The house blew the curtains open.",
+      "action": "A rush of air sweeps the curtains aside as brass rings slide down their rod."
+    },
+    {
+      "start": 30.5,
+      "end": 34,
+      "text": "There’s my baby picture!",
+      "action": "Behind the fabric hangs a framed photo of a very small Joe."
+    },
+    {
+      "start": 34,
+      "end": 38.3,
+      "text": "The house has been playing with two of me.",
+      "action": "Joe copies the pose of his younger self. Number Four returns to blue."
+    },
+    {
+      "start": 38.3,
+      "end": 42,
+      "text": "Would you count the picture as a player?",
+      "action": "Joe and his photo lean toward each other as a brass ring slips."
+    }
+  ]
+}
