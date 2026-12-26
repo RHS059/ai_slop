@@ -41,5 +41,5 @@ Dialogue: 0,0:00:34.76,0:00:36.30,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THE {\c&
 Dialogue: 0,0:00:36.30,0:00:37.10,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}AND CARRY MY SOUP
 Dialogue: 0,0:00:37.10,0:00:38.16,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}AROUND BACK.
 Dialogue: 0,0:00:39.03,0:00:39.96,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}WE EAT TOGETHER.
-Dialogue: 0,0:00:39.96,0:00:41.13,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THE {\c&H004BD9FF&}WHEELS{\c&H00FFFFFF&}
-Dialogue: 0,0:00:41.13,0:00:42.36,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}DON’T MOVE.
+Dialogue: 0,0:00:41.05,0:00:41.65,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THE {\c&H004BD9FF&}WHEELS{\c&H00FFFFFF&}
+Dialogue: 0,0:00:41.65,0:00:42.41,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}DON’T MOVE.

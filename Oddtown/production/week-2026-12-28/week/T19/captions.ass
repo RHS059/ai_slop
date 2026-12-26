@@ -15,8 +15,8 @@ Dialogue: 0,0:00:01.66,0:00:02.38,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THEIR WE
 Dialogue: 0,0:00:02.38,0:00:03.73,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}MATS EVERY SUNDAY.
 Dialogue: 0,0:00:03.73,0:00:04.66,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}MINE NEVER
 Dialogue: 0,0:00:04.66,0:00:05.76,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}SHOWED UP.
-Dialogue: 0,0:00:06.28,0:00:08.01,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I CHECK THE {\c&H004BD9FF&}NUMBER{\c&H00FFFFFF&}.
-Dialogue: 0,0:00:08.01,0:00:08.46,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}FOUR{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:06.28,0:00:07.35,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I CHECK THE {\c&H004BD9FF&}NUMBER{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:07.58,0:00:08.26,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}FOUR{\c&H00FFFFFF&}.
 Dialogue: 0,0:00:08.46,0:00:09.38,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}RIGHT{\c&H00FFFFFF&} MAT,
 Dialogue: 0,0:00:09.38,0:00:10.23,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}RIGHT{\c&H00FFFFFF&} {\c&H004BD9FF&}STREET{\c&H00FFFFFF&}.
 Dialogue: 0,0:00:10.55,0:00:11.48,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I CAN STILL SMELL

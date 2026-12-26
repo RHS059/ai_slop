@@ -29,9 +29,9 @@ Dialogue: 0,0:00:20.53,0:00:21.78,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ON THE F
 Dialogue: 0,0:00:23.06,0:00:24.46,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I COUNT THE {\c&H004BD9FF&}STEPS{\c&H00FFFFFF&}.
 Dialogue: 0,0:00:24.46,0:00:25.26,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SIX.
 Dialogue: 0,0:00:26.71,0:00:27.63,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I LOOK AT THE HILL.
-Dialogue: 0,0:00:27.63,0:00:28.86,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THEN I ASK
-Dialogue: 0,0:00:28.86,0:00:30.00,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}MY FRIEND TO PULL
-Dialogue: 0,0:00:30.00,0:00:31.36,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ME ACROSS THE ROAD.
+Dialogue: 0,0:00:28.83,0:00:29.53,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THEN I ASK
+Dialogue: 0,0:00:29.53,0:00:30.26,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}MY FRIEND TO PULL
+Dialogue: 0,0:00:30.26,0:00:31.41,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ME ACROSS THE ROAD.
 Dialogue: 0,0:00:32.05,0:00:32.76,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}I STEP OFF
 Dialogue: 0,0:00:32.76,0:00:33.46,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}AT THE BOTTOM.
 Dialogue: 0,0:00:33.85,0:00:35.11,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}ONE{\c&H00FFFFFF&} WARM BRICK.
