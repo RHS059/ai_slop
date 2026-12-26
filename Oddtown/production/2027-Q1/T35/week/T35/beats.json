@@ -1,0 +1,75 @@
+{
+  "id": "T35",
+  "title": "The Mayor’s Good Side",
+  "fps": 60,
+  "duration": 38,
+  "frames": 2280,
+  "beats": [
+    {
+      "start": 0,
+      "end": 4,
+      "text": "In this town, every statue copies its owner.",
+      "action": "The figure on the pedestal mirrors Mayor Gilt."
+    },
+    {
+      "start": 4,
+      "end": 6.6,
+      "text": "The mayor refuses to blink.",
+      "action": "Gilt stares into the lens."
+    },
+    {
+      "start": 6.6,
+      "end": 11.1,
+      "text": "Mayor Gilt wants a penny for every photo of his statue.",
+      "action": "A penny spins in front of the monument."
+    },
+    {
+      "start": 11.1,
+      "end": 14.4,
+      "text": "He holds out his hat.",
+      "action": "Gilt offers the hat in his hand."
+    },
+    {
+      "start": 14.4,
+      "end": 16.7,
+      "text": "The statue does too.",
+      "action": "The bigger figure copies him."
+    },
+    {
+      "start": 16.7,
+      "end": 21.5,
+      "text": "I aim my camera at a fly on his nose.",
+      "action": "Joe raises his camera as a fly settles on Gilt."
+    },
+    {
+      "start": 21.5,
+      "end": 23.1,
+      "text": "He swats.",
+      "action": "Gilt swings a hand toward the fly."
+    },
+    {
+      "start": 23.1,
+      "end": 25.9,
+      "text": "The giant hat tips over.",
+      "action": "The hat tips as the statue swats too."
+    },
+    {
+      "start": 25.9,
+      "end": 29.7,
+      "text": "A hundred pennies roll back to the crowd.",
+      "action": "Pennies roll back to the crowd."
+    },
+    {
+      "start": 29.7,
+      "end": 34,
+      "text": "I get a perfect picture of his face.",
+      "action": "Joe catches Gilt’s expression."
+    },
+    {
+      "start": 34,
+      "end": 38,
+      "text": "What would you make the statue do?",
+      "action": "The two figures copy a final pose."
+    }
+  ]
+}

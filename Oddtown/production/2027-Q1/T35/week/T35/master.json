@@ -1,0 +1,19 @@
+{
+  "episode": "T35",
+  "title": "The Mayor’s Good Side",
+  "seconds": 38,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "capture": [
+    540,
+    960
+  ],
+  "frames": 2280,
+  "shots": 17,
+  "captions": 31,
+  "renderer": "Oddtown Three.js r180",
+  "sha256": "11bff2d6dc4fe21db36d8c10e457dbd837f801a8d1cc08341b66b272b0ca3b69",
+  "bytes": 34845418,
+  "file": "T35-The-Mayors-Good-Side.mp4"
+}

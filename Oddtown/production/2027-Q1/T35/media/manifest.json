@@ -1,0 +1,37 @@
+{
+  "file": "T35-The-Mayors-Good-Side.mp4",
+  "bytes": 34845418,
+  "sha256": "11bff2d6dc4fe21db36d8c10e457dbd837f801a8d1cc08341b66b272b0ca3b69",
+  "parts": [
+    {
+      "name": "T35-The-Mayors-Good-Side.mp4.001",
+      "bytes": 6000000,
+      "sha256": "e79ff544491f7713b8431ad5ab0587cbb0ab76630bc6152a090680f036c37d92"
+    },
+    {
+      "name": "T35-The-Mayors-Good-Side.mp4.002",
+      "bytes": 6000000,
+      "sha256": "34ac13a936319cc80e91cb2d9b0512b7bb0f8ecd0f7dbc3d46afd510017cc57d"
+    },
+    {
+      "name": "T35-The-Mayors-Good-Side.mp4.003",
+      "bytes": 6000000,
+      "sha256": "4460a981290069f3f8748c5df737a1b74aabf212162a99962b7e2612bbf60318"
+    },
+    {
+      "name": "T35-The-Mayors-Good-Side.mp4.004",
+      "bytes": 6000000,
+      "sha256": "abb1498b472ff4beb43bc0ecc95f76ec7d07871b9c87b9135b87e87a3e8a8f84"
+    },
+    {
+      "name": "T35-The-Mayors-Good-Side.mp4.005",
+      "bytes": 6000000,
+      "sha256": "db1aa63cf4db6954a665e02418aca95d46d89d34640a91660368530bb8498f65"
+    },
+    {
+      "name": "T35-The-Mayors-Good-Side.mp4.006",
+      "bytes": 4845418,
+      "sha256": "e93dba4bfee0b1bd08ffab143205ee051933570f29bee60cfe1ec6043001c447"
+    }
+  ]
+}

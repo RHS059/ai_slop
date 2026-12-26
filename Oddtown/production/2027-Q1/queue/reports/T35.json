@@ -1,1 +1,14 @@
-{"id":"T35","status":"in_progress"}
+{
+  "id": "T35",
+  "status": "blocked",
+  "master": {
+    "file": "T35-The-Mayors-Good-Side.mp4",
+    "bytes": 34845418,
+    "frames": 2280,
+    "fps": 60,
+    "sha256": "11bff2d6dc4fe21db36d8c10e457dbd837f801a8d1cc08341b66b272b0ca3b69"
+  },
+  "blockers": [
+    "youtube_daily_limit"
+  ]
+}
