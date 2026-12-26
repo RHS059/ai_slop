@@ -1,0 +1,32 @@
+{
+  "file": "T63-The-Empty-Frame-Contest.mp4",
+  "bytes": 28223504,
+  "sha256": "43b37ef24a65b6224907a5401a82c1474321b457410e35aeab0852ec25d73c4f",
+  "parts": [
+    {
+      "name": "T63-The-Empty-Frame-Contest.mp4.001",
+      "bytes": 6000000,
+      "sha256": "c1a92cfe9a27bfd92f1df4625710d787f28356511c852b284469daf5eaf121e8"
+    },
+    {
+      "name": "T63-The-Empty-Frame-Contest.mp4.002",
+      "bytes": 6000000,
+      "sha256": "b0ffdfcfc5b21dbfdeb98bea372675f44adf409357c4109d781a5eeadc3f29c6"
+    },
+    {
+      "name": "T63-The-Empty-Frame-Contest.mp4.003",
+      "bytes": 6000000,
+      "sha256": "2bde6090c178f9928df27cb8069685e42d158a33c3e7464b14a2ea4b29f7c3cf"
+    },
+    {
+      "name": "T63-The-Empty-Frame-Contest.mp4.004",
+      "bytes": 6000000,
+      "sha256": "9e229b24e046400bfe6c9f02817a3113e7ea57f1ccc7f28dee1fed30e0f03bc5"
+    },
+    {
+      "name": "T63-The-Empty-Frame-Contest.mp4.005",
+      "bytes": 4223504,
+      "sha256": "e90cc5d4745c7e6fbd50493a5e3f590b45212be2909a851433eb4c7db5194a67"
+    }
+  ]
+}

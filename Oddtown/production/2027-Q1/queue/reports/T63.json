@@ -1,1 +1,14 @@
-{"id":"T63","status":"in_progress"}
+{
+  "id": "T63",
+  "status": "blocked",
+  "master": {
+    "file": "T63-The-Empty-Frame-Contest.mp4",
+    "bytes": 28223504,
+    "frames": 2640,
+    "fps": 60,
+    "sha256": "43b37ef24a65b6224907a5401a82c1474321b457410e35aeab0852ec25d73c4f"
+  },
+  "blockers": [
+    "youtube_daily_limit"
+  ]
+}

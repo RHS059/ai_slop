@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.22,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:01.22,0:00:01.97,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}EMPTY {\c&H004BD9FF&}PICTURE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.97,0:00:02.88,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}{\c&H004BD9FF&}FRAMES{\c&H00FFFFFF&} CATCH THE
+Dialogue: 0,0:00:02.88,0:00:03.92,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}HAPPIEST{\c&H00FFFFFF&} {\c&H004BD9FF&}MOMENT{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.92,0:00:05.20,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}NEARBY.
+Dialogue: 0,0:00:05.20,0:00:06.38,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I AIM MINE AT
+Dialogue: 0,0:00:06.38,0:00:09.30,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}THE {\c&H004BD9FF&}PRIZE{\c&H00FFFFFF&} TABLE.
+Dialogue: 0,0:00:09.30,0:00:11.20,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}NOTHING{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:11.20,0:00:12.00,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}I POINT IT RIGHT
+Dialogue: 0,0:00:12.00,0:00:15.10,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AT THE {\c&H004BD9FF&}WINNER{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:15.10,0:00:17.40,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}STILL {\c&H004BD9FF&}BLANK{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:17.40,0:00:18.42,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}BESIDE ME,
+Dialogue: 0,0:00:18.42,0:00:19.12,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}MY {\c&H004BD9FF&}FRIEND{\c&H00FFFFFF&}’S
+Dialogue: 0,0:00:19.12,0:00:20.08,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}FRAME{\c&H00FFFFFF&} {\c&H004BD9FF&}SNAPS{\c&H00FFFFFF&} IN
+Dialogue: 0,0:00:20.08,0:00:21.60,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}TWO{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:21.60,0:00:22.53,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I LOWER MINE TO
+Dialogue: 0,0:00:22.53,0:00:25.30,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}{\c&H004BD9FF&}HELP{\c&H00FFFFFF&} HIM FIX IT.
+Dialogue: 0,0:00:25.30,0:00:26.07,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}HE HOLDS THE
+Dialogue: 0,0:00:26.07,0:00:28.20,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}PIECES TOGETHER.
+Dialogue: 0,0:00:28.20,0:00:29.68,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}I PULL THE {\c&H004BD9FF&}TAPE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:29.68,0:00:30.78,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}OUR {\c&H004BD9FF&}THUMBS{\c&H00FFFFFF&} MEET
+Dialogue: 0,0:00:30.78,0:00:32.20,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}UNDERNEATH.
+Dialogue: 0,0:00:32.20,0:00:33.27,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}{\c&H004BD9FF&}BOTH{\c&H00FFFFFF&} {\c&H004BD9FF&}FRAMES{\c&H00FFFFFF&} TAKE
+Dialogue: 0,0:00:33.27,0:00:35.40,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}A {\c&H004BD9FF&}PICTURE{\c&H00FFFFFF&}!
+Dialogue: 0,0:00:35.40,0:00:36.47,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WE CAUGHT THE
+Dialogue: 0,0:00:36.47,0:00:37.33,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}SAME CROOKED
+Dialogue: 0,0:00:37.33,0:00:37.77,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}GRIN{\c&H00FFFFFF&},
+Dialogue: 0,0:00:37.77,0:00:38.57,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ONE {\c&H004BD9FF&}HALF{\c&H00FFFFFF&} IN
+Dialogue: 0,0:00:38.57,0:00:40.85,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}EACH.
+Dialogue: 0,0:00:40.85,0:00:41.68,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WHICH {\c&H004BD9FF&}MOMENT{\c&H00FFFFFF&}
+Dialogue: 0,0:00:41.68,0:00:42.43,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}WOULD YOUR {\c&H004BD9FF&}FRAME{\c&H00FFFFFF&}
+Dialogue: 0,0:00:42.43,0:00:44.00,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}CATCH?

@@ -1,0 +1,81 @@
+{
+  "id": "T63",
+  "title": "The Empty Frame Contest",
+  "fps": 60,
+  "duration": 44,
+  "frames": 2640,
+  "beats": [
+    {
+      "start": 0,
+      "end": 5.2,
+      "text": "In this town, empty picture frames catch the happiest moment nearby.",
+      "action": "Look at Bank Square through an empty frame."
+    },
+    {
+      "start": 5.2,
+      "end": 9.3,
+      "text": "I aim mine at the prize table.",
+      "action": "Swing the frame to the ribbons on the prize table."
+    },
+    {
+      "start": 9.3,
+      "end": 11.2,
+      "text": "Nothing.",
+      "action": "Hold on the empty center."
+    },
+    {
+      "start": 11.2,
+      "end": 15.1,
+      "text": "I point it right at the winner.",
+      "action": "Line up the winner with the edges."
+    },
+    {
+      "start": 15.1,
+      "end": 17.4,
+      "text": "Still blank.",
+      "action": "Show the clear space inside the frame again."
+    },
+    {
+      "start": 17.4,
+      "end": 21.6,
+      "text": "Beside me, my friend’s frame snaps in two.",
+      "action": "Pan to two broken edges in the friend’s hands."
+    },
+    {
+      "start": 21.6,
+      "end": 25.3,
+      "text": "I lower mine to help him fix it.",
+      "action": "Lower the frame while looking through it."
+    },
+    {
+      "start": 25.3,
+      "end": 28.2,
+      "text": "He holds the pieces together.",
+      "action": "Track the two edges coming back together."
+    },
+    {
+      "start": 28.2,
+      "end": 32.2,
+      "text": "I pull the tape. Our thumbs meet underneath.",
+      "action": "Close in on the thumbs meeting beneath the strip of tape."
+    },
+    {
+      "start": 32.2,
+      "end": 35.4,
+      "text": "Both frames take a picture!",
+      "action": "Pull back as the two frames flash at once."
+    },
+    {
+      "start": 35.4,
+      "end": 40.6,
+      "text": "We caught the same crooked grin, one half in each.",
+      "action": "Bring the frames together to reveal the complete grin."
+    },
+    {
+      "start": 40.6,
+      "end": 44,
+      "text": "Which moment would your frame catch?",
+      "action": "Hold on the grin with the seam visible."
+    }
+  ]
+}

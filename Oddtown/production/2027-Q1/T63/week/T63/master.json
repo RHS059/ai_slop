@@ -1,0 +1,19 @@
+{
+  "episode": "T63",
+  "title": "The Empty Frame Contest",
+  "seconds": 44,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "capture": [
+    540,
+    960
+  ],
+  "frames": 2640,
+  "shots": 16,
+  "captions": 32,
+  "renderer": "Oddtown Three.js r180",
+  "sha256": "43b37ef24a65b6224907a5401a82c1474321b457410e35aeab0852ec25d73c4f",
+  "bytes": 28223504,
+  "file": "T63-The-Empty-Frame-Contest.mp4"
+}
