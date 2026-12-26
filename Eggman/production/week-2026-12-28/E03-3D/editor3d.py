@@ -64,9 +64,17 @@ for i,n in enumerate(info['objects']):
     name=n['name']
     if name=='Camera':
         geo=bpy.data.cameras.new('Perspective');geo.sensor_fit='VERTICAL';geo.sensor_height=36
-        geo.lens=info['lens'];geo.clip_start=.01;geo.clip_end=1000
+        geo.lens=info['lenses'][0];geo.clip_start=.01;geo.clip_end=1000
+        if len(set(info['lenses']))>1:
+            for frame,lens in zip(frames,info['lenses']):
+                geo.lens=lens
+                geo.keyframe_insert(data_path='lens',frame=int(frame-frames[0]+1))
+            for curve in geo.animation_data.action.fcurves:
+                for point in curve.keyframe_points:
+                    point.interpolation='LINEAR'
     else:geo=get_mesh(n['geo'],name) if n['geo'] is not None else None
     ob=bpy.data.objects.new(name,geo)
+    ob['Source index']=i
     attach(ob,n['group'])
     if n['parent'] is not None:ob.parent=parts[n['parent']]
     if geo is None:ob.empty_display_type='SPHERE';ob.empty_display_size=.02
@@ -105,6 +113,10 @@ if info.get('sea') is not None:
     from blender_sky import install
     install(scene,mat,info['sea'])
 scene['Source frame']=int(frames[0]);scene['Frame step']=int(frames[1]-frames[0]) if len(frames)>1 else 0
+if len(frames)>1:
+    for index,(frame,lens) in enumerate(zip(frames,info['lenses'])):
+        if not index or lens!=info['lenses'][index-1]:
+            scene.timeline_markers.new(f'Frame {int(frame)}',frame=int(frame-frames[0]+1))
 scene.frame_set(1)
 for area in bpy.context.screen.areas:
     if area.type=='VIEW_3D':

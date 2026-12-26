@@ -55,7 +55,7 @@ def sea(z=-256,step=61):
 def orbit(target,span,yaw,el,focal,bg):
  # A short lateral dolly with gentle convergence on the active subject.
  # In the overhead fleet angle retain some sky above the true horizon.
- shots=((0,2.11,11),(2.11,4,-8),(4,5.13,-4),(5.13,6.41,4),(6.41,8.13,-8),(8.13,10,6),(10,11.88,7),
+ shots=((0,1.3,10),(1.3,4,-9),(4,5.75,-8),(5.75,8.4,10),(8.4,10,9),(10,11.88,7),
         (11.88,14.28,14),(14.28,16,-7),(16,18.88,-13),(18.88,22,11),(22,24.58,9),(24.58,26.52,8),
         (26.52,28,-5),(28,30.36,-13),(30.36,31.78,5),(31.78,34,-6),(34,36,-8),(36,38.2,6),(38.2,40,-5),
         (40,41.33,-5),(41.33,42.76,4),(42.76,45.1,6))
@@ -103,9 +103,10 @@ def platform():
  box((0,-25,61),(136,73,3),0xffaf9462)
  for i in range(8):box((-58+i*16,-66,55),(6,3,6),gold,(0,45,0))
 
-def gem(p=(0,-35,63),z=2.0,belt=1):
+def gem(p=(0,-35,63),z=2.0,belt=1,amount=1):
  with place(p,0,z):
   actor('E3',(0,0,0),0)
+  tip=paint(amount)
   if belt:
    for j in [-1,1]:
     width=.82;v=[];f=[]
@@ -126,7 +127,16 @@ def gem(p=(0,-35,63),z=2.0,belt=1):
     box((j*fit,-16.58,15.6),(3.15,1.01,2.67),gold)
     box((j*fit,-17.22,15.6),(1.81,.3,1.43),wood)
     cyl((j*fit,-17.48,15.6),.44,.43,sun,rot=(90,0,0))
-    arc([(j*fit,-6,24),(j*fit,-4,25.7+2*belt),(j*fit,5,25.7+2*belt),(j*fit,7,24)],.63,0xff893e1f)
+    # The carrying loop is drawn up and out through the glove, then
+    # drops back against the stone. The brass ratchet clicks closed.
+    pull=A(5.08,6.26,7.88,8.28)
+    h=25.7+2*belt+pull*(3.2*belt-.38)
+    x=j*(fit+pull*(2.1+1.3*belt))
+    arc([(j*fit,-6,24),(x,-4,h),(x,5,h),(j*fit,7,24)],.79,0xff983f22)
+    with place((j*fit,-17.62,16.6),(72*(1-belt),0,0)):
+     box((0,0,-.87),(.58,.46,1.98),sun)
+     box((0,0,-1.77),(2.78,.49,.47),gold)
+  return tip
 def lunch(p,rot=0,z=1):
  with place(p,rot,z):
   box((0,0,2),(42,25,4),0xffa45733)
@@ -140,32 +150,129 @@ def lunch(p,rot=0,z=1):
   star((0,-13,28),8,red,(0,12,0));text((0,-11.9,13),'LUNCH',6.95,0xff54212a)
 def dock():
  sea(-248);island();platform()
-def movie():
- if t<4:
-  orbit((0,-17,134),242,-10 if t<2.11 else 21,7 if t<2.11 else 13,1040,0xff61c2fa)
-  bake("shrine",dock)
-  u=A(0,1.18,2.42,3.88)
-  arm=(49+4*u,42,-44,0)
-  actor('knuckles',(0,24,6),0,arm,arm,9+5*u,4+4*u,look=9*sin(2*t))
-  gem((0,-34,62.6),2.05,.11+.89*S(.16,2.09))
- elif t<6.41:
-  orbit((0,-14,124),295,12 if t<5.13 else -20,8 if t<5.13 else 13,991,0xff61c2fa)
-  bake("shrine",dock)
-  u=S(4.16,5.29);v=S(5.47,6.23)
-  g=actor('knuckles',(-12,24,6),0,(45,42,-24,0),(82-21*u+34*v,38,-12+18*v,19),8+4*u,6+3*u,look=-9+18*sin(3*t))
-  gem((29,-32,62.6),2.12)
-  point=g('Hand.R',(0,0,-14));pos=[-44,-34.5,62.6]
-  if v==0:pos=[(1-u)*point[0]-44*u,(1-u)*point[1]-34.5*u,max(62.6,point[2]-68)]
-  lunch(pos,-9+9*u)
+# Sample the actual triangle intersections so the wet paint and brush
+# stay on the same polished face as the cut changes inclination.
+@lru_cache(1)
+def ink_path():
+ vv,ff=D.rig('E3')[0]['E3 / Facet'][:2]
+ def surface(x,h):
+  ys=[]
+  for tri in ff:
+   a,b,c=vv[tri].astype(float);e=b-a;f=c-a
+   m0=np.array([[e[0],f[0]],[e[2],f[2]]])
+   if abs(np.linalg.det(m0))<.000001:continue
+   u,v=np.linalg.solve(m0,[x-a[0],h-12-a[2]])
+   if min(u,v,1-u-v)>-.00002:ys.append(a[1]+u*e[1]+v*f[1])
+  return np.array([x,min(ys)-.095,h])
+ path=[(-2.7,23.93),(.55,21.5),(-.64,20.85),(3.49,18.6),(.18,17.7),
+       (1.71,16.3),(.67,14.7),(-2.54,13.17),(.21,12.57),(-.54,11.3),
+       (1.97,9.98),(-.73,8.91),(.23,7.27),(-.94,5.6),(.18,3.59)]
+ pts=[]
+ for p,q in zip(path,path[1:]):
+  for r in np.linspace(0,1,ceil(dist(p,q)/1.25),endpoint=False):
+   pts.append(surface(*(P(p)*(1-r)+P(q)*r)))
+ pts.append(surface(*path[-1]))
+ lens=np.cumsum([0]+[dist(a,b) for a,b in zip(pts,pts[1:])])
+ return pts,lens/lens[-1]
+def paint(amount):
+ pts,marks=ink_path()
+ tip=pts[0]
+ for i,(a,b) in enumerate(zip(pts,pts[1:])):
+  k=C((amount-marks[i])/(marks[i+1]-marks[i]))
+  if k>0:tip=a+(b-a)*k
+  # Keep the stroke editable as individual animated meshes in Blender.
+  w=.54*(1-.68*marks[i]**4)*(.96+.06*sin(i*2.2))
+  mat,L=basis(a,b)
+  mat[:3,3]=a+.5*(b-a)*k
+  mat[:3,:3]*=(w,w,L*max(.00005,k))
+  if not k:mat[:3,3]=(0,0,12)
+  frame.add(tubegeo(1,.88,1,0xff140e22,9),m@parent@mat)
+  with place(a if k else (0,0,12),0,w):ball((0,0,0),.97,0xff140e22,n=9)
+ return tip
+def paintpot(p):
+ with place(p):
+  cyl((0,0,12),12.6,24,0xffe55022,12.9,24)
+  cyl((0,0,12),12.96,16,0xfff7bd3a,n=24)
+  for h in (1,23):ring((0,0,h),12.65,1.1,gray)
+  cyl((0,0,23.66),12.2,.66,0xff120b20,n=24)
+  for i,h in [(-6,8),(-2,12),(5,5)]:
+   y=-sqrt(13**2-i*i)
+   tube((i,y,24),(i,y-.6,24-h),1.2,ink,1.05)
+   ball((i,y-.6,24-h),1.19,ink)
+  arc([(-13,0,15),(-15,-6,12),(-10,-13,6),(0,-15,4),(10,-13,6),(15,-6,12),(13,0,15)],.75,steel)
+def brush(tip,grip):
+ axis=P(grip)-tip;axis/=np.linalg.norm(axis)
+ def pt(d):return tip+axis*d
+ tube(pt(26.5),pt(104),3.42,0xffdc4828,2.19,16)
+ ball(pt(104),2.19,0xffdc4828)
+ tube(pt(97),pt(100),2.65,gold,2.55,16)
+ tube(pt(17.4),pt(30),4.81,gray,3.67,16)
+ for d,w in [(17.5,5.09),(26.7,4.21),(29.6,4.03)]:tube(pt(d),pt(d+.95),w,light,n=16)
+ tube(pt(5),pt(17.7),3.71,0xffad713a,4.53,16)
+ tube(pt(-.2),pt(7.4),1.12,0xff140e22,3.92,16)
+ for i in range(9):
+  x,y=cos(i*tau/9),sin(i*tau/9)
+  mat,_=basis(pt(0),pt(10))
+  ray=mat[:3,:2]@np.array([x,y])
+  tube(pt(.3)+ray*.88,pt(6.8+i%4)+ray*3.5,.31,0xff191126,.73,6)
+def forge():
+ if t<1.3:orbit((-26,-66,143),258,-17,6,1210,0xff61c2fa)
+ else:orbit((-3+10*S(3.28,3.92),-58,99),168+30*S(3.28,3.92),-7,7,1390,0xff61c2fa)
+ bake("forgery",dock)
+ p=P((0,-28,62.6));scale=2.55
+ u=S(1.39,3.33);lift=S(3.32,3.91);start=1-S(.47,1.39)
+ tip=p+scale*gem(p,scale,0,u)+P((-12*start-57*lift,-10*start-35*lift,39*start+47*lift))
+ arm=(24+3*sin(pi*u)-35*lift,59-38*u+22*start+46*lift,-12+9*lift,15)
+ g=actor('model',(-79,-70,0),74-21*lift,16,arm,19+7*u,13+6*u,-36+23*S(.15,1.15)-8*lift,scale=.83)
+ brush(tip,g('Hand.R',(3,-4,-14)))
+ paintpot((56,-44,62.6))
+def winch(u,grip=None):
+ # Pivoted ratchet with a visible steel cable drum.
+ a=P((48,-56,154))
+ box(a+(0,0,-6),(34,31,21),navy)
+ for s in [-1,1]:
+  box(a+(s*15,0,0),(4,28,18),red)
+  cyl(a+(s*15,0,6),13,4,red,rot=(0,90,0))
+  cyl(a+(s*17,0,6),6,2,gold,rot=(0,90,0))
+ for j in range(10):
+  cyl(a+(-11+j*2.5,0,6),11.4,2.3,gray if j%2 else steel,rot=(0,90,0))
+ box(a+(0,-16,6),(43,4,15),ink)
+ text(a+(0,-18.2,6),'WINCH',7.6,sun)
+ for s in [-1,1]:ball(a+(s*19,-18,6),1.12,white)
+ b=a+(0,0,6)
+ angle=radians(-32+77*u) if grip is None else atan2(grip[1]-b[1],grip[2]-b[2])
+ grip=b+P((0,22*sin(angle),22*cos(angle)))
+ tube(b,grip,3.12,gray,n=14)
+ tube(b,b+(grip-b)*.41,5.12,gold,4.5,14)
+ ball(grip,8.2,red)
+ tube(grip+(-11,0,0),grip+(11,0,0),6.4,red)
+ for s in [-1,1]:ball(grip+(s*11,0,0),6.4,red)
+def provisions():
+ # Bolted shelf on the pilot's right.
+ box((-63,-48,149),(38,31,6),steel)
+ lunch((-63,-48,152),6,.78)
+def switch():
+ orbit((0,-42,182),309,-7,24,1140,0xff67caff)
+ bake('command',lambda:(sea(-211),actor('V',(0,0,0))))
+ u=S(8.93,9.44)
+ g=pilot(nod=9-11*u,look=23-27*S(9.35,9.88),bend=6-14*u,L=(60-44*u,44+36*u,10-3*u,0),R=(42,24,-13,5))
+ provisions()
+ winch(u,g('Hand.L',(-3,-4,-13)))
+def secure():
+ if t<5.75:orbit((0,-14,131),268,10,7,1110,0xff61c2fa)
+ else:orbit((0,-32,126),230,-7,8,1140,0xff61c2fa)
+ bake("shrine",dock)
+ stoop=S(4.76,5.85);draw=S(7.14,7.84);rel=S(7.92,8.35)
+ def arm(s):
+  reach=S(4.96+.13*s,6.15+.17*s)
+  return (43+4*reach+9*draw+9*rel,43+12*reach+7*draw+7*rel,6-60*reach-4*draw+34*rel,0)
+ actor('knuckles',(0,24,6),0,arm(1),arm(-1),3+6*stoop-5*draw,3+7*stoop+4*draw,look=-30+27*stoop+6*sin(4*t))
+ gem((0,-28,62.6),2.55,.15+.85*draw)
 
- elif t<10:
-  orbit((-5,-29,167),369,-18 if t<8.13 else 18,9,1130,0xff65c6ff)
-  bake('inspect',dock)
-  gem((27,-31,62.6),2.12)
-  g=actor('model',(0,38,6),-9,51,(72,29,-19,0),9+4*A(6.6,7.47,8.64,9.42),19,look=33*S(8.42,9.63))
-  # Suspended directly below the hand on the reinforced bag handle.
-  grip=g('Hand.R',(0,-2,-13))
-  lunch((grip[0],grip[1]-7,grip[2]-61),(-5,7*sin(t*4),4))
+def movie():
+ if t<4:forge()
+ elif t<8.4:secure()
+ elif t<10:switch()
  elif t<11.88 or 34<=t<36:
   orbit((0,-26,162),376,29 if t<16 else -23,11 if t<16 else 6,1110,0xff67caff)
   bake('lift',dock)
@@ -189,6 +296,7 @@ def movie():
  elif t<16:
   orbit((0,-6,186),358,-17,11,1060,0xff6fc2ff)
   bake('grin',lambda:(sea(-211),actor('V',(0,0,0))))
+  provisions();winch(1)
   pilot(nod=9*sin(7*t),look=-11+26*S(14.69,15.83))
  elif t<22:
   orbit((0,0,107),932,24 if t<18.88 else -7,12 if t<18.88 else 20,1100,0xff7dcfff)
@@ -289,8 +397,8 @@ def endscene():
   u=S(28.28,30.2);a=sin(u*pi)
   with place((-20+46*u,44-34*a,5+52*a),(-5*a,21*a,54-98*u)):
    actor('V',(0,0,0));pilot(bend=4*a,tilt=-8*a,look=-34*a)
-   lunch((-65,-9,143),11,.67)
-   if t>29.62:sandwich((-62+35*S(29.62,30.36),-5-53*S(29.62,30.36),166+54*S(29.62,30.36)),(32,t*140,19))
+   provisions();winch(1)
+   if t>29.62:sandwich((-62+35*S(29.62,30.36),-48-10*S(29.62,30.36),189+31*S(29.62,30.36)),(32,t*140,19))
  elif t<34:
   orbit((0,-25,202),193,-11 if t<31.78 else 13,1,1140,0xff64ccff)
   bake('face',lambda:(sea(-322),actor('V',(0,0,0))))

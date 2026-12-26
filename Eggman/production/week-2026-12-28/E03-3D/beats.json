@@ -1,6 +1,6 @@
 {
   "id": "E03",
-  "title": "Knuckles Helps You Steal the Emerald",
+  "title": "You Trick Knuckles Into Helping You Steal the Master Emerald",
   "fps": 60,
   "duration": 45,
   "frames": 2700,
@@ -8,20 +8,20 @@
     {
       "start": 0,
       "end": 4,
-      "text": "You’re Dr. Eggman. Knuckles just helped you steal the Master Emerald.",
-      "action": "Open on two spiked gloves tightening a strap around the giant green gem."
+      "text": "You’re Doctor Eggman. You paint a fake crack on the Master Emerald.",
+      "action": "Eggman paints a jagged line on the intact Master Emerald to make it look cracked."
     },
     {
       "start": 4,
       "end": 10,
-      "text": "He even packs a lunch. “You’ll want this when you get to the ocean.”",
-      "action": "Knuckles wedges a lunch bag beside the gem. Eggman checks it for a trick."
+      "text": "You tell Knuckles the straps will hold it together. He tightens them. You hit the winch.",
+      "action": "Knuckles tightens the straps to protect the Emerald. Eggman hits the winch with his own lunch bag beside him."
     },
     {
       "start": 10,
       "end": 16,
       "text": "You lift off. Angel Island starts sinking. That much you’d planned for.",
-      "action": "Lift the gem clear of its pedestal. A cloud rises past the sinking cliff."
+      "action": "The winch lifts the Emerald clear of its pedestal. Angel Island sinks beneath Knuckles as Eggman flies away."
     },
     {
       "start": 16,
@@ -39,7 +39,7 @@
       "start": 28,
       "end": 34,
       "text": "You turn around so fast the sandwich hits you in the face.",
-      "action": "Bank hard. The bag stays wedged as a sandwich shoots out of its open top."
+      "action": "Eggman banks hard. His sandwich flies out of the lunch bag and hits him in the face."
     },
     {
       "start": 34,

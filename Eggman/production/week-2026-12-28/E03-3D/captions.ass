@@ -9,15 +9,15 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.13,0:00:01.36,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}YOU’RE DR. EGGMAN.
-Dialogue: 0,0:00:01.36,0:00:01.83,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}KNUCKLES JUST
-Dialogue: 0,0:00:01.83,0:00:02.68,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}HELPED YOU STEAL
-Dialogue: 0,0:00:02.68,0:00:03.86,Town,,0,0,0,,{\an5\pos(511,1544)\fs67}THE MASTER {\c&H004BD9FF&}EMERALD{\c&H00FFFFFF&}.
-Dialogue: 0,0:00:04.25,0:00:04.93,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HE EVEN PACKS
-Dialogue: 0,0:00:04.93,0:00:05.88,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}A LUNCH.
-Dialogue: 0,0:00:06.21,0:00:06.81,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}“YOU’LL WANT
-Dialogue: 0,0:00:06.81,0:00:07.86,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THIS WHEN YOU GET
-Dialogue: 0,0:00:07.86,0:00:08.98,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}TO THE OCEAN.”
+Dialogue: 0,0:00:00.11,0:00:01.36,Town,,0,0,0,,{\an5\pos(511,1544)\fs60}YOU’RE DOCTOR EGGMAN.
+Dialogue: 0,0:00:01.36,0:00:01.86,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}YOU PAINT A
+Dialogue: 0,0:00:01.86,0:00:02.56,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}FAKE {\c&H004BD9FF&}CRACK{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.56,0:00:03.80,Town,,0,0,0,,{\an5\pos(511,1544)\fs58}ON THE MASTER {\c&H004BD9FF&}EMERALD{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:04.03,0:00:04.96,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}YOU TELL KNUCKLES
+Dialogue: 0,0:00:04.96,0:00:05.70,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THE {\c&H004BD9FF&}STRAPS{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.70,0:00:06.86,Town,,0,0,0,,{\an5\pos(511,1544)\fs62}WILL HOLD IT TOGETHER.
+Dialogue: 0,0:00:07.10,0:00:08.25,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}HE TIGHTENS THEM.
+Dialogue: 0,0:00:08.35,0:00:09.70,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}YOU HIT THE {\c&H004BD9FF&}WINCH{\c&H00FFFFFF&}.
 Dialogue: 0,0:00:09.96,0:00:11.06,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU LIFT OFF.
 Dialogue: 0,0:00:11.41,0:00:12.36,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ANGEL ISLAND
 Dialogue: 0,0:00:12.36,0:00:13.38,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}STARTS SINKING.

@@ -4,7 +4,7 @@ Seven vertical animated shorts. Each project uses 2,700 frames at 60 fps. The de
 
 ## Updated E03 scene
 
-The [solid 3D edition of Knuckles Helps You Steal the Emerald](E03-3D/README.md) includes an editable Blender rig, two animated Blender shots and the full episode timeline. The original seven versions are preserved below.
+The [solid 3D edition of You Trick Knuckles Into Helping You Steal the Master Emerald](E03-3D/README.md) includes a neutral Blender rig, the full ten-second opening in three animated Blender files and the complete 45-second Python timeline. The original seven versions are preserved below.
 
 ## Start with a character
 

@@ -15,6 +15,7 @@ class Capture:
         self.seen={}
         self.props=['Set']
         self.frames={}
+        self.lenses=[]
         if code.lower().startswith('e') and code[1:].isdigit():
             for name in ['stage',code.lower()]:
                 script=src/(name+'.py')
@@ -24,7 +25,7 @@ class Capture:
                 try:build()
                 finally:self.stage['t']=previous
             self.stage['bake']=frozen_environment
-            for key in ['clouds','sea','platform','gem','lunch','island','cage','dock']:
+            for key in ['clouds','sea','platform','gem','lunch','island','cage','dock','brush','paint','paintpot','winch','provisions']:
                 if key in self.stage:self.wrap(key)
         self.rigs={}
     def wrap(self,key):
@@ -67,7 +68,7 @@ class Capture:
         self.joint(group,group,self.inv@m,geo)
     def draw(self,parts,bones,m):
         _,fk=self.rigs[id(parts)]
-        group='Knuckles' if 'Lock0.L' in parts else self.props[-1]
+        group='Knuckles' if 'Lock0.L' in parts else 'Eggman' if 'Moustache' in parts else self.props[-1]
         indices={None:None}
         for key,parent,_ in fk:
             local=np.linalg.inv(bones[parent])@bones[key] if parent else self.inv@m@bones[key]
@@ -85,7 +86,7 @@ class Capture:
         cam[:3,:3]=basis;cam[:3,3]=origin
         self.joint('Camera','Light and camera',cam)
         self.width,self.height=w,h
-        self.lens=36*focal/h
+        self.lenses.append(36*focal/h)
         self.bg=bg
         return self
     def capture(self):
@@ -110,7 +111,7 @@ class Capture:
             self.frames[f]=np.asarray(self.tracks,dtype='f')
         D.rig=rig;D.Frame=view
     def write(self,directory,dest):
-        manifest=dict(objects=self.objects,frames=list(self.frames.keys()),fps=60,width=self.width,height=self.height,lens=self.lens,bg=self.bg,sea=getattr(self,'sea',None),shader=[])
+        manifest=dict(objects=self.objects,frames=list(self.frames.keys()),fps=60,width=self.width,height=self.height,lenses=self.lenses,bg=self.bg,sea=getattr(self,'sea',None),shader=[])
         np.save(directory/'track.npy',np.stack(list(self.frames.values())))
         for index,(v,f,c,n,smooth,cull) in enumerate(self.assets):
             np.savez(directory/f'{index}.npz',v=v,f=f,c=c,n=n)
