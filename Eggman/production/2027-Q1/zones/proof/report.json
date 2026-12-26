@@ -1,0 +1,144 @@
+[
+  {
+    "id": "coastal-runway",
+    "r": "180",
+    "width": 540,
+    "height": 960,
+    "triangles": 74732,
+    "props": [
+      "Coastal shelf",
+      "Touchdown lane",
+      "Island tower",
+      "Hangar",
+      "Airfield palms",
+      "Signal cabin",
+      "Windsock pole",
+      "Crosswind"
+    ],
+    "sha256": "c5a4ff7290e4bc99a706ce9c2d65364418c496f7b0ec84bf42271f11259a082a",
+    "verifiedSeekAndVFX": true,
+    "ms": 2203
+  },
+  {
+    "id": "station-square",
+    "r": "180",
+    "width": 540,
+    "height": 960,
+    "triangles": 60088,
+    "props": [
+      "Skyline",
+      "Piazza",
+      "Terminus",
+      "Second hand",
+      "Harbor tram",
+      "Lamp -1",
+      "Orange tree -1",
+      "Lamp 1",
+      "Orange tree 1",
+      "Luggage trolley",
+      "Platform bench"
+    ],
+    "sha256": "3788f6b31d35422894acca5a5275d4d19f7ab62c8d668b47f783e71345809d65",
+    "verifiedSeekAndVFX": true,
+    "ms": 1632
+  },
+  {
+    "id": "green-hill",
+    "r": "180",
+    "width": 540,
+    "height": 960,
+    "triangles": 82060,
+    "props": [
+      "Lagoon and distant stacks",
+      "Three cascades",
+      "Wind-carved arch",
+      "Turf and terraced banks",
+      "Palms",
+      "Sunflowers",
+      "Trail marker"
+    ],
+    "sha256": "22c72f670e473b604b6093bb421c6a5bee0aa6db9c880085ec7bc93cb2ad7e0a",
+    "verifiedSeekAndVFX": true,
+    "ms": 1531
+  },
+  {
+    "id": "ocean-resort",
+    "r": "180",
+    "width": 540,
+    "height": 960,
+    "triangles": 60625,
+    "props": [
+      "Boardwalk",
+      "Wavecrest Hotel",
+      "Resort palms",
+      "Catamaran",
+      "Parasol -1",
+      "Deck chair -1",
+      "Parasol 1",
+      "Deck chair 1",
+      "Life ring",
+      "Cooler"
+    ],
+    "sha256": "7061ac4caf8dec625ff8e447f1b388a608dcc7465ec727d4a5d68da7b9375734",
+    "verifiedSeekAndVFX": true,
+    "ms": 1231
+  },
+  {
+    "id": "casino",
+    "r": "180",
+    "width": 540,
+    "height": 960,
+    "triangles": 39104,
+    "props": [
+      "Skyline",
+      "Midnight promenade",
+      "Roulette",
+      "Ivory ball",
+      "Marquee",
+      "Lucky sevens -1",
+      "Velvet cord -1",
+      "Chip pile -1",
+      "Lucky sevens 1",
+      "Velvet cord 1",
+      "Chip pile 1"
+    ],
+    "sha256": "6f39d329b4931347d86c5136fc66ccf9731c8c46f849045ed2869d529dc68015",
+    "verifiedSeekAndVFX": true,
+    "ms": 1221
+  },
+  {
+    "id": "hill-top",
+    "r": "180",
+    "width": 540,
+    "height": 960,
+    "triangles": 36790,
+    "props": [
+      "Cinder valley",
+      "Observation post",
+      "Cable and sheaves",
+      "Sky tram",
+      "Coin telescope",
+      "Windsock mast",
+      "Windsock"
+    ],
+    "sha256": "71f96cc0e528371f237ebe2b4ded45c4f6d073a633e7112afb3f36f61a04b6cb",
+    "verifiedSeekAndVFX": true,
+    "ms": 1311
+  },
+  {
+    "id": "mushroom-hill",
+    "r": "180",
+    "width": 540,
+    "height": 960,
+    "triangles": 95326,
+    "props": [
+      "Spore forest",
+      "Giant caps",
+      "Mossy stepping stones",
+      "Lantern vines"
+    ],
+    "sha256": "3f99edeab683ad6cb4864d0f0f49169f9a10a5762e07edbcf5648da871d0afa0",
+    "verifiedSeekAndVFX": true,
+    "ms": 1635
+  }
+]
