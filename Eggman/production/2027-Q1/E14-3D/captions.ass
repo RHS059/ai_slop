@@ -1,0 +1,39 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.40,Town,,0,0,0,,{\an5\pos(511,1530)\fs61}YOU’RE DOCTOR EGGMAN.
+Dialogue: 0,0:00:01.58,0:00:02.53,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}YOU’VE KEPT {\c&H004BD9FF&}SONIC{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.53,0:00:03.49,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}AT A {\c&H004BD9FF&}RED LIGHT{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.49,0:00:04.34,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}FOR {\c&H004BD9FF&}SIX HOURS{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:06.12,0:00:07.19,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}YOUR {\c&H004BD9FF&}INTERSECTION{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.19,0:00:08.08,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}TRAP {\c&H004BD9FF&}WORKS{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:09.75,0:00:10.63,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}BEHIND HIM,
+Dialogue: 0,0:00:10.63,0:00:12.05,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}A {\c&H004BD9FF&}LINE OF TRUCKS{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.05,0:00:12.93,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}STRETCHES TO
+Dialogue: 0,0:00:12.93,0:00:13.83,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}THE {\c&H004BD9FF&}HORIZON{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:14.18,0:00:15.42,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}{\c&H004BD9FF&}HONK{\c&H00FFFFFF&} ALL YOU WANT.
+Dialogue: 0,0:00:15.42,0:00:16.53,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}YOU’RE {\c&H004BD9FF&}NOT CHANGING{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.53,0:00:17.26,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}THAT {\c&H004BD9FF&}SIGNAL{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:18.74,0:00:19.58,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}THEN YOU SPOT
+Dialogue: 0,0:00:19.58,0:00:20.13,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}THE {\c&H004BD9FF&}LOGO{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.13,0:00:21.22,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}ON THE {\c&H004BD9FF&}FIRST VAN{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:23.18,0:00:24.10,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}THAT’S {\c&H004BD9FF&}YOUR LUNCH{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:26.19,0:00:27.08,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}YOU GIVE SONIC
+Dialogue: 0,0:00:27.08,0:00:28.03,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}THE {\c&H004BD9FF&}GREEN LIGHT{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:29.85,0:00:30.99,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}YOUR {\c&H004BD9FF&}HOT LUNCH{\c&H00FFFFFF&}
+Dialogue: 0,0:00:30.99,0:00:32.23,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}ARRIVES {\c&H004BD9FF&}SIX HOURS{\c&H00FFFFFF&}
+Dialogue: 0,0:00:32.23,0:00:32.68,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}{\c&H004BD9FF&}COLD{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:34.39,0:00:35.23,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}{\c&H004BD9FF&}SONIC{\c&H00FFFFFF&} TIPS
+Dialogue: 0,0:00:35.23,0:00:36.06,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}THE {\c&H004BD9FF&}DRIVER{\c&H00FFFFFF&}
+Dialogue: 0,0:00:36.06,0:00:36.95,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}FOR WAITING.
+Dialogue: 0,0:00:39.40,0:00:40.22,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}HOW LONG WOULD
+Dialogue: 0,0:00:40.22,0:00:41.27,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}YOU WAIT FOR {\c&H004BD9FF&}LUNCH{\c&H00FFFFFF&}
+Dialogue: 0,0:00:41.27,0:00:42.08,Town,,0,0,0,,{\an5\pos(511,1530)\fs68}TO {\c&H004BD9FF&}BEAT SONIC{\c&H00FFFFFF&}?

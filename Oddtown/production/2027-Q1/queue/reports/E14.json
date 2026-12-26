@@ -1,1 +1,14 @@
-{"id":"E14","status":"in_progress"}
+{
+  "id": "E14",
+  "status": "blocked",
+  "master": {
+    "file": "E14-Sonic-Waits-for-the-Green-Light.mp4",
+    "bytes": 65961369,
+    "frames": 2640,
+    "fps": 60,
+    "sha256": "35fa2ad57a2460f75f0e6ea95f0be549e3cbf24aa1fb882db10b5d462a32d77b"
+  },
+  "blockers": [
+    "youtube_daily_limit"
+  ]
+}

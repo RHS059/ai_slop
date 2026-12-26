@@ -1,0 +1,200 @@
+{
+  "frames": 2640,
+  "minimumContrast": 36.106,
+  "stillFrames": 0,
+  "captionsChecked": 28,
+  "shots": [
+    {
+      "shot": "You own the light",
+      "startFrame": 0,
+      "endExclusive": 90,
+      "minimumContrast": 56.494,
+      "maximumMovement": 6.684,
+      "changeAtCut": null
+    },
+    {
+      "shot": "Toe tap",
+      "startFrame": 90,
+      "endExclusive": 196,
+      "minimumContrast": 66.06,
+      "maximumMovement": 18.197,
+      "changeAtCut": 71.969
+    },
+    {
+      "shot": "Six hours",
+      "startFrame": 196,
+      "endExclusive": 264,
+      "minimumContrast": 60.855,
+      "maximumMovement": 4.724,
+      "changeAtCut": 81.666
+    },
+    {
+      "shot": "The red",
+      "startFrame": 264,
+      "endExclusive": 366,
+      "minimumContrast": 59.972,
+      "maximumMovement": 5.364,
+      "changeAtCut": 74.58
+    },
+    {
+      "shot": "Perfect trap",
+      "startFrame": 366,
+      "endExclusive": 476,
+      "minimumContrast": 55.384,
+      "maximumMovement": 4.552,
+      "changeAtCut": 79.149
+    },
+    {
+      "shot": "Horns",
+      "startFrame": 476,
+      "endExclusive": 575,
+      "minimumContrast": 59.095,
+      "maximumMovement": 10.904,
+      "changeAtCut": 61.209
+    },
+    {
+      "shot": "At the line",
+      "startFrame": 575,
+      "endExclusive": 669,
+      "minimumContrast": 58.914,
+      "maximumMovement": 14.514,
+      "changeAtCut": 83.346
+    },
+    {
+      "shot": "To the horizon",
+      "startFrame": 669,
+      "endExclusive": 839,
+      "minimumContrast": 36.106,
+      "maximumMovement": 8.635,
+      "changeAtCut": 57.169
+    },
+    {
+      "shot": "Keep honking",
+      "startFrame": 839,
+      "endExclusive": 929,
+      "minimumContrast": 54.735,
+      "maximumMovement": 6.57,
+      "changeAtCut": 60.329
+    },
+    {
+      "shot": "Unmoved",
+      "startFrame": 929,
+      "endExclusive": 1046,
+      "minimumContrast": 50.737,
+      "maximumMovement": 5.776,
+      "changeAtCut": 59.849
+    },
+    {
+      "shot": "A double take",
+      "startFrame": 1046,
+      "endExclusive": 1123,
+      "minimumContrast": 55.213,
+      "maximumMovement": 8.031,
+      "changeAtCut": 63.298
+    },
+    {
+      "shot": "Behind Sonic",
+      "startFrame": 1123,
+      "endExclusive": 1206,
+      "minimumContrast": 59.898,
+      "maximumMovement": 10.879,
+      "changeAtCut": 60.834
+    },
+    {
+      "shot": "Recognition",
+      "startFrame": 1206,
+      "endExclusive": 1378,
+      "minimumContrast": 57.645,
+      "maximumMovement": 4.862,
+      "changeAtCut": 51.807
+    },
+    {
+      "shot": "My lunch",
+      "startFrame": 1378,
+      "endExclusive": 1466,
+      "minimumContrast": 61.765,
+      "maximumMovement": 4.858,
+      "changeAtCut": 53.577
+    },
+    {
+      "shot": "Regret",
+      "startFrame": 1466,
+      "endExclusive": 1568,
+      "minimumContrast": 54.521,
+      "maximumMovement": 8.253,
+      "changeAtCut": 72.572
+    },
+    {
+      "shot": "Reach",
+      "startFrame": 1568,
+      "endExclusive": 1671,
+      "minimumContrast": 61.438,
+      "maximumMovement": 4.446,
+      "changeAtCut": 64.771
+    },
+    {
+      "shot": "Go",
+      "startFrame": 1671,
+      "endExclusive": 1718,
+      "minimumContrast": 64.973,
+      "maximumMovement": 13.714,
+      "changeAtCut": 70.998
+    },
+    {
+      "shot": "The van moves",
+      "startFrame": 1718,
+      "endExclusive": 1791,
+      "minimumContrast": 57.177,
+      "maximumMovement": 4.438,
+      "changeAtCut": 88.437
+    },
+    {
+      "shot": "Delivered",
+      "startFrame": 1791,
+      "endExclusive": 1910,
+      "minimumContrast": 53.697,
+      "maximumMovement": 4.79,
+      "changeAtCut": 58.446
+    },
+    {
+      "shot": "Stone cold",
+      "startFrame": 1910,
+      "endExclusive": 2054,
+      "minimumContrast": 62.272,
+      "maximumMovement": 5.885,
+      "changeAtCut": 60.133
+    },
+    {
+      "shot": "A tip",
+      "startFrame": 2054,
+      "endExclusive": 2151,
+      "minimumContrast": 62.637,
+      "maximumMovement": 4.952,
+      "changeAtCut": 74.161
+    },
+    {
+      "shot": "For waiting",
+      "startFrame": 2151,
+      "endExclusive": 2247,
+      "minimumContrast": 57.304,
+      "maximumMovement": 6.105,
+      "changeAtCut": 68.285
+    },
+    {
+      "shot": "Thank you",
+      "startFrame": 2247,
+      "endExclusive": 2353,
+      "minimumContrast": 56.227,
+      "maximumMovement": 4.973,
+      "changeAtCut": 57.921
+    },
+    {
+      "shot": "Long lunch break",
+      "startFrame": 2353,
+      "endExclusive": 2640,
+      "minimumContrast": 56.294,
+      "maximumMovement": 2.971,
+      "changeAtCut": 74.032
+    }
+  ]
+}

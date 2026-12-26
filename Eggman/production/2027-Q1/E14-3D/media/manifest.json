@@ -1,0 +1,62 @@
+{
+  "file": "E14-Sonic-Waits-for-the-Green-Light.mp4",
+  "bytes": 65961369,
+  "sha256": "35fa2ad57a2460f75f0e6ea95f0be549e3cbf24aa1fb882db10b5d462a32d77b",
+  "parts": [
+    {
+      "name": "E14-Sonic-Waits-for-the-Green-Light.mp4.001",
+      "bytes": 6000000,
+      "sha256": "d4448c466b79ef1ee358750ee6c59ed7eeb6296fb6414bb787e7e7f29e7d11f9"
+    },
+    {
+      "name": "E14-Sonic-Waits-for-the-Green-Light.mp4.002",
+      "bytes": 6000000,
+      "sha256": "5d74ee31d763ddc7ba2333a6902a5ec7dc6717a395eb98c64b8210980d3d1f8a"
+    },
+    {
+      "name": "E14-Sonic-Waits-for-the-Green-Light.mp4.003",
+      "bytes": 6000000,
+      "sha256": "8f9ecdc844bdbdd24b1f7e39a5fa5bb5181cb96a0e352b2026ce297b9a7e68f4"
+    },
+    {
+      "name": "E14-Sonic-Waits-for-the-Green-Light.mp4.004",
+      "bytes": 6000000,
+      "sha256": "ca155a782a385775b4961d8f2c98920a395214c222ad8a5a701de60051ca3d3e"
+    },
+    {
+      "name": "E14-Sonic-Waits-for-the-Green-Light.mp4.005",
+      "bytes": 6000000,
+      "sha256": "eff02ef3c045936e6f86d01fc9041a1d63422315cdb9905aff2eba9d31b161cc"
+    },
+    {
+      "name": "E14-Sonic-Waits-for-the-Green-Light.mp4.006",
+      "bytes": 6000000,
+      "sha256": "ef4767c5f1355166c946854c8cfc92f29975a56268e5af7e82e4625e11ffbbf4"
+    },
+    {
+      "name": "E14-Sonic-Waits-for-the-Green-Light.mp4.007",
+      "bytes": 6000000,
+      "sha256": "a3658ea7c45f7395330a646f2c8ba2464a02efe87b52d71f88259523c54d9422"
+    },
+    {
+      "name": "E14-Sonic-Waits-for-the-Green-Light.mp4.008",
+      "bytes": 6000000,
+      "sha256": "4a8da6eef9ccec9c4c61c01f8ef4175af6362f42f1324d2d9f7f53516f5b5c5e"
+    },
+    {
+      "name": "E14-Sonic-Waits-for-the-Green-Light.mp4.009",
+      "bytes": 6000000,
+      "sha256": "5e6261567e7c309fbf4e834cd2b8a05d3f4213c599fa3587130ab96c8e7301f5"
+    },
+    {
+      "name": "E14-Sonic-Waits-for-the-Green-Light.mp4.010",
+      "bytes": 6000000,
+      "sha256": "9ed8b8f889a7d61cabca5080b2dca2496b19d13d2b90e1423837c6493540e969"
+    },
+    {
+      "name": "E14-Sonic-Waits-for-the-Green-Light.mp4.011",
+      "bytes": 5961369,
+      "sha256": "1d03eb4e13c1ecf46cb18fac0943d62f3ac92a4aebb2d5f13cf56da7278ee381"
+    }
+  ]
+}
