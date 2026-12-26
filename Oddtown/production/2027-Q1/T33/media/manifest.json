@@ -1,0 +1,27 @@
+{
+  "file": "T33-The-Back-Page-Barked.mp4",
+  "bytes": 20153227,
+  "sha256": "2a74a7e47b8ed98e981842b58314117f31441016515ebb32259fb369b181a0c3",
+  "parts": [
+    {
+      "name": "T33-The-Back-Page-Barked.mp4.001",
+      "bytes": 6000000,
+      "sha256": "b64c013a5b10309fb1af0d047f500147c872b309a9197354973daa14f12a484b"
+    },
+    {
+      "name": "T33-The-Back-Page-Barked.mp4.002",
+      "bytes": 6000000,
+      "sha256": "b25c8b92b0a49da327659c6c99760e2d1eb6c4ac834d29cd90dedec15af579c5"
+    },
+    {
+      "name": "T33-The-Back-Page-Barked.mp4.003",
+      "bytes": 6000000,
+      "sha256": "fd5731d2a872ae9a5778d1c407653b2eb613c30221e3f6bb53fd578b73cf1ffc"
+    },
+    {
+      "name": "T33-The-Back-Page-Barked.mp4.004",
+      "bytes": 2153227,
+      "sha256": "6b021fd74b469625fad15f9ea0d5571ca2c52df1d3c7b0effaf995069c5f8b84"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "T33",
+  "title": "The Back Page Barked",
+  "fps": 60,
+  "duration": 43,
+  "frames": 2580,
+  "beats": [
+    {
+      "start": 0,
+      "end": 5.5,
+      "text": "In this town, lost pets hide inside the paper until you circle their ad."
+    },
+    {
+      "start": 5.5,
+      "end": 9.5,
+      "text": "This morning, a blank square barked at me."
+    },
+    {
+      "start": 9.5,
+      "end": 13.1,
+      "text": "The printer had run out of ink."
+    },
+    {
+      "start": 13.1,
+      "end": 17.4,
+      "text": "I turned the page over and rubbed it with a pencil."
+    },
+    {
+      "start": 17.4,
+      "end": 20.7,
+      "text": "Two ears appeared."
+    },
+    {
+      "start": 20.7,
+      "end": 24.1,
+      "text": "Then a tiny nose."
+    },
+    {
+      "start": 24.1,
+      "end": 27.6,
+      "text": "I drew a circle around it."
+    },
+    {
+      "start": 27.6,
+      "end": 31.7,
+      "text": "A muddy dog jumped right out."
+    },
+    {
+      "start": 31.7,
+      "end": 35.5,
+      "text": "He ran across the whole stack of papers."
+    },
+    {
+      "start": 35.5,
+      "end": 39.2,
+      "text": "Now his picture’s on every copy."
+    },
+    {
+      "start": 39.2,
+      "end": 43,
+      "text": "How would you spot a missing cat?"
+    }
+  ]
+}

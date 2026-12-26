@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.67,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN THIS {\c&H004BD9FF&}TOWN{\c&H00FFFFFF&},
+Dialogue: 0,0:00:00.67,0:00:01.67,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}LOST {\c&H004BD9FF&}PETS{\c&H00FFFFFF&} HIDE
+Dialogue: 0,0:00:01.67,0:00:02.53,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}INSIDE THE {\c&H004BD9FF&}PAPER{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.53,0:00:03.28,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}UNTIL YOU
+Dialogue: 0,0:00:03.28,0:00:05.63,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}{\c&H004BD9FF&}CIRCLE{\c&H00FFFFFF&} THEIR {\c&H004BD9FF&}AD{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:05.63,0:00:06.28,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THIS MORNING,
+Dialogue: 0,0:00:06.28,0:00:07.07,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}A {\c&H004BD9FF&}BLANK{\c&H00FFFFFF&} SQUARE
+Dialogue: 0,0:00:07.07,0:00:09.83,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}BARKED{\c&H00FFFFFF&} AT ME.
+Dialogue: 0,0:00:09.83,0:00:10.42,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE PRINTER
+Dialogue: 0,0:00:10.42,0:00:10.88,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}HAD RUN OUT
+Dialogue: 0,0:00:10.88,0:00:13.33,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}OF {\c&H004BD9FF&}INK{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:13.33,0:00:13.93,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I TURNED THE
+Dialogue: 0,0:00:13.93,0:00:14.40,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}PAGE OVER
+Dialogue: 0,0:00:14.40,0:00:14.98,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AND RUBBED IT
+Dialogue: 0,0:00:14.98,0:00:17.75,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WITH A {\c&H004BD9FF&}PENCIL{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:17.75,0:00:18.28,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}TWO {\c&H004BD9FF&}EARS{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.28,0:00:21.22,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}APPEARED.
+Dialogue: 0,0:00:21.22,0:00:22.05,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THEN A TINY
+Dialogue: 0,0:00:22.05,0:00:24.57,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}NOSE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:24.57,0:00:25.27,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I DREW A {\c&H004BD9FF&}CIRCLE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.27,0:00:28.25,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AROUND IT.
+Dialogue: 0,0:00:28.25,0:00:29.12,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}A MUDDY {\c&H004BD9FF&}DOG{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.12,0:00:32.12,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}JUMPED RIGHT OUT.
+Dialogue: 0,0:00:32.12,0:00:32.72,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}HE RAN ACROSS
+Dialogue: 0,0:00:32.72,0:00:33.58,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE WHOLE STACK
+Dialogue: 0,0:00:33.58,0:00:36.08,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}OF {\c&H004BD9FF&}PAPERS{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:36.08,0:00:36.43,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}NOW HIS
+Dialogue: 0,0:00:36.43,0:00:37.47,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}PICTURE’S ON
+Dialogue: 0,0:00:37.47,0:00:40.47,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}EVERY {\c&H004BD9FF&}COPY{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:40.47,0:00:40.90,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}HOW WOULD
+Dialogue: 0,0:00:40.90,0:00:41.37,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}YOU SPOT
+Dialogue: 0,0:00:41.37,0:00:43.00,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}A MISSING {\c&H004BD9FF&}CAT{\c&H00FFFFFF&}?
