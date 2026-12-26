@@ -1,1 +1,14 @@
-{"id":"T54","status":"in_progress"}
+{
+  "id": "T54",
+  "status": "blocked",
+  "master": {
+    "file": "T54-One-More-Place-Setting.mp4",
+    "bytes": 19007434,
+    "frames": 2460,
+    "fps": 60,
+    "sha256": "fe58ee25cfd2e59f239ec1cac11620584db8f5710f4ca67acba82999db2fd8e4"
+  },
+  "blockers": [
+    "youtube_daily_limit"
+  ]
+}

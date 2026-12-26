@@ -1,0 +1,75 @@
+{
+  "id": "T54",
+  "title": "One More Place Setting",
+  "fps": 60,
+  "duration": 41,
+  "frames": 2460,
+  "beats": [
+    {
+      "start": 0,
+      "end": 4.7,
+      "text": "In this town, the plates show who’s coming to dinner.",
+      "action": "Plates fill with pictures of dinner guests."
+    },
+    {
+      "start": 4.7,
+      "end": 7.4,
+      "text": "One plate shows a boot.",
+      "action": "A single boot appears."
+    },
+    {
+      "start": 7.4,
+      "end": 11.2,
+      "text": "We leave our biggest chair for a giant.",
+      "action": "They draw the largest chair up to the table."
+    },
+    {
+      "start": 11.2,
+      "end": 15.3,
+      "text": "Then something taps under the table.",
+      "action": "The cloth moves at the hem."
+    },
+    {
+      "start": 15.3,
+      "end": 18.4,
+      "text": "I lift the tablecloth.",
+      "action": "Joe lifts the cloth."
+    },
+    {
+      "start": 18.4,
+      "end": 21.4,
+      "text": "A boot’s poking through the floor.",
+      "action": "A boot pokes through the floor."
+    },
+    {
+      "start": 21.4,
+      "end": 24.8,
+      "text": "It’s our mail carrier’s foot!",
+      "action": "Through the hatch Joe spots the mail carrier."
+    },
+    {
+      "start": 24.8,
+      "end": 28.6,
+      "text": "His ladder slipped down in the cellar.",
+      "action": "The ladder lies askew below."
+    },
+    {
+      "start": 28.6,
+      "end": 33,
+      "text": "We pass it back down and help him up.",
+      "action": "They lower the ladder and help the carrier climb."
+    },
+    {
+      "start": 33,
+      "end": 37.6,
+      "text": "Then we set out a second plate for the rest of him.",
+      "action": "A second plate joins the one with the boot."
+    },
+    {
+      "start": 37.6,
+      "end": 41,
+      "text": "Would you have set a giant’s place?",
+      "action": "Joe looks over at the biggest chair."
+    }
+  ]
+}

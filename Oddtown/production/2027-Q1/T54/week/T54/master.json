@@ -1,0 +1,19 @@
+{
+  "episode": "T54",
+  "title": "One More Place Setting",
+  "seconds": 41,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "capture": [
+    540,
+    960
+  ],
+  "frames": 2460,
+  "shots": 23,
+  "captions": 31,
+  "renderer": "Oddtown Three.js r180",
+  "sha256": "fe58ee25cfd2e59f239ec1cac11620584db8f5710f4ca67acba82999db2fd8e4",
+  "bytes": 19007434,
+  "file": "T54-One-More-Place-Setting.mp4"
+}
