@@ -1,0 +1,27 @@
+{
+  "file": "T44-Baked-Fresh-Tomorrow.mp4",
+  "bytes": 18340629,
+  "sha256": "7f577e22031f5d644c75c405b6fef6abdd2c0e962f39c1cc61f91c541177f861",
+  "parts": [
+    {
+      "name": "T44-Baked-Fresh-Tomorrow.mp4.001",
+      "bytes": 6000000,
+      "sha256": "32bba7dc675a07a440fc3c64244f94d86e3496734ea5081fee1d5977a6bef728"
+    },
+    {
+      "name": "T44-Baked-Fresh-Tomorrow.mp4.002",
+      "bytes": 6000000,
+      "sha256": "802d4bdd64bec4faf0f55bf58c2d87bc51ceb3237772c0c85947564f32bdb0e4"
+    },
+    {
+      "name": "T44-Baked-Fresh-Tomorrow.mp4.003",
+      "bytes": 6000000,
+      "sha256": "cb9f0394256d3386f16da1277942eb32b61caa0460722e506f5e7442e1320c06"
+    },
+    {
+      "name": "T44-Baked-Fresh-Tomorrow.mp4.004",
+      "bytes": 340629,
+      "sha256": "4a4e8a8a6da24ef882329e1c00dbd256dac5da2d15dc103321683f1b44a45040"
+    }
+  ]
+}
