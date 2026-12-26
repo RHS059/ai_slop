@@ -1,0 +1,18 @@
+{
+  "id": "T24",
+  "title": "The Wrong Wish Came True",
+  "fps": 60,
+  "duration": 43,
+  "frames": 2580,
+  "beats": [
+    {"start":0,"end":5.8,"text":"In this town, the fountain gives your wish to the next kid in line.","action":"Joe flips a coin high above a crowded fountain. Follow the queue to his friend."},
+    {"start":5.8,"end":10.4,"text":"I tossed in my penny and wished for a puppy.","action":"The first coin plunks in. Joe opens his arms."},
+    {"start":10.4,"end":15.3,"text":"My best friend got one. Look at those ears!","action":"The puppy lands in front of his friend. Its ears flop and its tag jingles."},
+    {"start":15.3,"end":20.6,"text":"He whispered his wish. The last kid got a red leash.","action":"Second coin. A coiled red leash falls into the last child’s hands."},
+    {"start":20.6,"end":25.1,"text":"Wait. Nobody was standing behind her. I ran.","action":"Joe spots the vacant space and races around the fountain."},
+    {"start":25.1,"end":30.2,"text":"Just in time. She dropped her coin and pointed at me.","action":"Joe stops behind Kit as the third coin hits the water."},
+    {"start":30.2,"end":35.5,"text":"She wished for somebody to help walk the dog.","action":"One end clips onto the puppy. The loop lands around Joe’s hand."},
+    {"start":35.5,"end":40.4,"text":"I got the best job ever. He picked the route.","action":"Paws tap the path. Joe hurries to keep up, laughing."},
+    {"start":40.4,"end":43,"text":"Who would you stand behind?","action":"The puppy stops in line behind Joe at the fountain."}
+  ]
+}

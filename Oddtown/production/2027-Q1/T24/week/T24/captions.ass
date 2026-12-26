@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.32,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:01.32,0:00:01.97,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE {\c&H004BD9FF&}FOUNTAIN{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.97,0:00:02.67,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}GIVES YOUR {\c&H004BD9FF&}WISH{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.67,0:00:03.38,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}TO THE {\c&H004BD9FF&}NEXT{\c&H00FFFFFF&} KID
+Dialogue: 0,0:00:03.38,0:00:04.72,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN LINE.
+Dialogue: 0,0:00:05.78,0:00:06.42,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I TOSSED IN
+Dialogue: 0,0:00:06.42,0:00:07.42,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}MY {\c&H004BD9FF&}PENNY{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.42,0:00:07.93,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AND WISHED
+Dialogue: 0,0:00:07.93,0:00:09.27,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}FOR A {\c&H004BD9FF&}PUPPY{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:10.43,0:00:11.38,Town,,0,0,0,,{\an5\pos(511,322)\fs68}MY {\c&H004BD9FF&}BEST{\c&H00FFFFFF&} FRIEND
+Dialogue: 0,0:00:11.38,0:00:12.73,Town,,0,0,0,,{\an5\pos(511,322)\fs68}GOT ONE.
+Dialogue: 0,0:00:12.73,0:00:13.58,Town,,0,0,0,,{\an5\pos(511,322)\fs68}LOOK AT
+Dialogue: 0,0:00:13.58,0:00:14.92,Town,,0,0,0,,{\an5\pos(511,322)\fs68}THOSE {\c&H004BD9FF&}EARS{\c&H00FFFFFF&}!
+Dialogue: 0,0:00:15.53,0:00:16.25,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}HE WHISPERED
+Dialogue: 0,0:00:16.25,0:00:17.45,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}HIS {\c&H004BD9FF&}WISH{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:17.45,0:00:18.27,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE LAST KID
+Dialogue: 0,0:00:18.27,0:00:19.60,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}GOT A {\c&H004BD9FF&}RED LEASH{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:20.73,0:00:21.85,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WAIT.
+Dialogue: 0,0:00:21.85,0:00:22.28,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}NOBODY{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.28,0:00:22.95,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WAS STANDING
+Dialogue: 0,0:00:22.95,0:00:23.95,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}BEHIND{\c&H00FFFFFF&} HER.
+Dialogue: 0,0:00:23.95,0:00:25.28,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I {\c&H004BD9FF&}RAN{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:25.28,0:00:26.62,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}JUST IN TIME.
+Dialogue: 0,0:00:26.93,0:00:27.50,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}SHE DROPPED
+Dialogue: 0,0:00:27.50,0:00:28.23,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}HER {\c&H004BD9FF&}COIN{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.23,0:00:28.87,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AND POINTED
+Dialogue: 0,0:00:28.87,0:00:30.20,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AT {\c&H004BD9FF&}ME{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:30.83,0:00:31.73,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}SHE WISHED
+Dialogue: 0,0:00:31.73,0:00:32.40,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}FOR SOMEBODY
+Dialogue: 0,0:00:32.40,0:00:33.20,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}TO HELP {\c&H004BD9FF&}WALK{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.20,0:00:34.53,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE {\c&H004BD9FF&}DOG{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:36.23,0:00:37.03,Town,,0,0,0,,{\an5\pos(511,322)\fs68}I GOT THE {\c&H004BD9FF&}BEST{\c&H00FFFFFF&}
+Dialogue: 0,0:00:37.03,0:00:38.12,Town,,0,0,0,,{\an5\pos(511,322)\fs68}JOB EVER.
+Dialogue: 0,0:00:38.12,0:00:38.72,Town,,0,0,0,,{\an5\pos(511,322)\fs68}HE PICKED
+Dialogue: 0,0:00:38.72,0:00:40.05,Town,,0,0,0,,{\an5\pos(511,322)\fs68}THE {\c&H004BD9FF&}ROUTE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:40.85,0:00:41.52,Town,,0,0,0,,{\an5\pos(511,322)\fs68}WHO WOULD YOU
+Dialogue: 0,0:00:41.52,0:00:43.00,Town,,0,0,0,,{\an5\pos(511,322)\fs68}STAND {\c&H004BD9FF&}BEHIND{\c&H00FFFFFF&}?
