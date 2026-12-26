@@ -1,0 +1,75 @@
+{
+  "id": "T31",
+  "title": "The Crust Shortcut",
+  "fps": 60,
+  "duration": 45,
+  "frames": 2700,
+  "beats": [
+    {
+      "start": 0,
+      "end": 6.3,
+      "text": "In this town, the crust of your toast is a map of your walk to school.",
+      "action": "Joe traces a winding school route around the golden toast."
+    },
+    {
+      "start": 6.3,
+      "end": 10.4,
+      "text": "See that curly bit? That’s the long way around the hill.",
+      "action": "The road curves up Main Street. The view matches a loop in the crust."
+    },
+    {
+      "start": 10.4,
+      "end": 13.1,
+      "text": "I bite it off.",
+      "action": "A bite leaves a gap in the toast."
+    },
+    {
+      "start": 13.1,
+      "end": 17.2,
+      "text": "And the road ends right at my toes.",
+      "action": "A top view matches that gap to the vanished road. Joe braces on the edge."
+    },
+    {
+      "start": 17.2,
+      "end": 20.4,
+      "text": "I’ve got one breadstick left.",
+      "action": "Joe finds a single breadstick beside the plate."
+    },
+    {
+      "start": 20.4,
+      "end": 25.7,
+      "text": "I snap it in half and lay both pieces across the gap on my plate.",
+      "action": "His hands break the breadstick, then lay the halves across the plate."
+    },
+    {
+      "start": 25.7,
+      "end": 28.9,
+      "text": "A crunchy bridge appears.",
+      "action": "Two crisp golden spans rise from the road cut."
+    },
+    {
+      "start": 28.9,
+      "end": 32.2,
+      "text": "I take one step. Then another.",
+      "action": "The crust creaks under each foot as Joe tests the bridge."
+    },
+    {
+      "start": 32.2,
+      "end": 35.3,
+      "text": "Behind me, I hear feet.",
+      "action": "Joe listens and looks back."
+    },
+    {
+      "start": 35.3,
+      "end": 41,
+      "text": "I make it across just ahead of six very hungry ducks.",
+      "action": "The flock fans across the bridge as Joe bounds onto safe pavement."
+    },
+    {
+      "start": 41,
+      "end": 45,
+      "text": "Would you cross before the ducks?",
+      "action": "Six beaks turn toward the camera. One bird grabs the last crumb."
+    }
+  ]
+}

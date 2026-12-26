@@ -1,0 +1,19 @@
+{
+  "episode": "T31",
+  "title": "The Crust Shortcut",
+  "seconds": 45,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "capture": [
+    540,
+    960
+  ],
+  "frames": 2700,
+  "shots": 25,
+  "captions": 36,
+  "renderer": "Oddtown Three.js r180",
+  "sha256": "5a3913a01fcf320a3a3aadd89fe9e287f05aee3309936ccce1a45675b04a6851",
+  "bytes": 30976503,
+  "file": "T31-The-Crust-Shortcut.mp4"
+}

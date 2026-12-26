@@ -1,0 +1,47 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.82,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN THIS {\c&H004BD9FF&}TOWN{\c&H00FFFFFF&},
+Dialogue: 0,0:00:00.82,0:00:01.67,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE {\c&H004BD9FF&}CRUST{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.67,0:00:02.75,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}OF YOUR {\c&H004BD9FF&}TOAST{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.75,0:00:03.17,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IS A {\c&H004BD9FF&}MAP{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.17,0:00:03.92,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}OF YOUR WALK
+Dialogue: 0,0:00:03.92,0:00:06.38,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}TO {\c&H004BD9FF&}SCHOOL{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:06.38,0:00:06.83,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}SEE THAT
+Dialogue: 0,0:00:06.83,0:00:07.47,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}CURLY{\c&H00FFFFFF&} BIT?
+Dialogue: 0,0:00:07.47,0:00:08.60,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THAT’S THE
+Dialogue: 0,0:00:08.60,0:00:08.88,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}LONG WAY
+Dialogue: 0,0:00:08.88,0:00:10.97,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}AROUND THE {\c&H004BD9FF&}HILL{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:10.97,0:00:13.67,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I {\c&H004BD9FF&}BITE{\c&H00FFFFFF&} IT OFF.
+Dialogue: 0,0:00:13.67,0:00:14.48,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AND THE {\c&H004BD9FF&}ROAD{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.48,0:00:15.23,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ENDS RIGHT
+Dialogue: 0,0:00:15.23,0:00:18.05,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AT MY {\c&H004BD9FF&}TOES{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:18.05,0:00:18.58,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I’VE GOT ONE
+Dialogue: 0,0:00:18.58,0:00:20.48,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}{\c&H004BD9FF&}BREADSTICK{\c&H00FFFFFF&} LEFT.
+Dialogue: 0,0:00:20.48,0:00:21.03,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I {\c&H004BD9FF&}SNAP{\c&H00FFFFFF&} IT
+Dialogue: 0,0:00:21.03,0:00:21.53,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN HALF
+Dialogue: 0,0:00:21.53,0:00:22.77,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AND LAY BOTH
+Dialogue: 0,0:00:22.77,0:00:23.67,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}PIECES ACROSS
+Dialogue: 0,0:00:23.67,0:00:24.12,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE {\c&H004BD9FF&}GAP{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.12,0:00:25.98,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ON MY {\c&H004BD9FF&}PLATE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:25.98,0:00:26.68,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}A CRUNCHY
+Dialogue: 0,0:00:26.68,0:00:29.05,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}BRIDGE{\c&H00FFFFFF&} APPEARS.
+Dialogue: 0,0:00:29.05,0:00:30.70,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}I TAKE ONE {\c&H004BD9FF&}STEP{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:30.70,0:00:32.65,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THEN ANOTHER.
+Dialogue: 0,0:00:32.65,0:00:33.25,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}BEHIND ME,
+Dialogue: 0,0:00:33.25,0:00:35.82,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I HEAR {\c&H004BD9FF&}FEET{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:35.82,0:00:37.25,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}I MAKE IT ACROSS
+Dialogue: 0,0:00:37.25,0:00:38.52,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}JUST AHEAD OF
+Dialogue: 0,0:00:38.52,0:00:39.22,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}SIX{\c&H00FFFFFF&} VERY
+Dialogue: 0,0:00:39.22,0:00:39.72,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}HUNGRY{\c&H00FFFFFF&}
+Dialogue: 0,0:00:39.72,0:00:42.72,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}DUCKS{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:42.72,0:00:43.47,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WOULD YOU CROSS
+Dialogue: 0,0:00:43.47,0:00:45.00,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}BEFORE THE {\c&H004BD9FF&}DUCKS{\c&H00FFFFFF&}?
