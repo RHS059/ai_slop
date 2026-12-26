@@ -1,0 +1,34 @@
+{
+  "file": "T10.mp4",
+  "title": "The Thirteenth Chime",
+  "sha256": "adb8ec298724ea74c181372b37eea79d3e454d2b74e4e2c27b1725eaf3ee85a0",
+  "size": 37481377,
+  "runtime": 46.0,
+  "frames": 2760,
+  "parts": [
+    {
+      "file": "T10.mp4.001",
+      "size": 11534336,
+      "sha256": "94ea512f94e9073740f0e5e40523dcbd827cae2815e962c118ee77d96b82d7c7",
+      "blob": "bc67cd91f85d5b70bf4bb10aaef5f854aa4f6ac9"
+    },
+    {
+      "file": "T10.mp4.002",
+      "size": 11534336,
+      "sha256": "26ca77b4239f8581ad1e8322bea3733d4220cfe77cecf88939dc03fa23a7a8a2",
+      "blob": "5bb5ca3b5d7a7ff02a295a65c132774697a28eab"
+    },
+    {
+      "file": "T10.mp4.003",
+      "size": 11534336,
+      "sha256": "eadd29da49ba739b2b8d40eaa68a72b171733bd4cfa9829bf3a2869f951bc19e",
+      "blob": "9faee702cd4ba16389237e097b96a892fa2e5168"
+    },
+    {
+      "file": "T10.mp4.004",
+      "size": 2878369,
+      "sha256": "e17d899d63695ba43c3fb4f92fa3b381153d5cf1668ae3b6980129f3035b9687",
+      "blob": "c2efa24332b5e756465b780b04e40b75c138b29b"
+    }
+  ]
+}

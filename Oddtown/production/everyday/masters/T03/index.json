@@ -1,0 +1,34 @@
+{
+  "file": "T03.mp4",
+  "title": "A Chair for One",
+  "sha256": "162b0e83abbaaa71249bb6c2015e4ea83fc662ab82b88c296325922818b79aa6",
+  "size": 44939489,
+  "runtime": 43.0,
+  "frames": 2580,
+  "parts": [
+    {
+      "file": "T03.mp4.001",
+      "size": 11534336,
+      "sha256": "930d6a562dbe4b90283a4364ef47d211a1cd039c0276c5f10fb58feaeea9af8d",
+      "blob": "54e65e6ed8c4a66203ea231ae1ae4eee83d625aa"
+    },
+    {
+      "file": "T03.mp4.002",
+      "size": 11534336,
+      "sha256": "16bcf3f50cde7a2787d7a3bab02ccea705b14758cce401b0a10b479504325821",
+      "blob": "2d2f4df26136c27e8fab86fd737b26356650a871"
+    },
+    {
+      "file": "T03.mp4.003",
+      "size": 11534336,
+      "sha256": "0d372b7ec516a07ce86f038c61bc208b258cfe999eb6e59fef82cc763afc726f",
+      "blob": "ce5971bef1a7110224503f18bfd973260827aed9"
+    },
+    {
+      "file": "T03.mp4.004",
+      "size": 10336481,
+      "sha256": "4fc9ff2ff672185e8e6b11d048176174e301f022cb71262b5bf59ad4539b45c6",
+      "blob": "04731cc5f92ef772ebf548c38cae66bce7e4d5d9"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "file": "T07.mp4",
+  "title": "Grandma’s Last Light",
+  "sha256": "578dc9198c01023e90a3087ea7296659724f6dc9db0739eb031da4edcf338778",
+  "size": 63635041,
+  "runtime": 45.0,
+  "frames": 2700,
+  "parts": [
+    {
+      "file": "T07.mp4.001",
+      "size": 11534336,
+      "sha256": "31e10a8e201e59032a5068097eae7a02c90a4411ef34bbc911393e389a596f4a",
+      "blob": "38c6ff76b9a225addf550ed7d166f92525db8012"
+    },
+    {
+      "file": "T07.mp4.002",
+      "size": 11534336,
+      "sha256": "d59745382d75f0ebc442533fa04709bd36987105883f007742bb527f24d75cd8",
+      "blob": "c560480045133f01becea7cc74f859039325ab84"
+    },
+    {
+      "file": "T07.mp4.003",
+      "size": 11534336,
+      "sha256": "19a14e8738098b807333d8cc30999abf1c458e4e65d2bab08d5eee8e1d9360cb",
+      "blob": "7166409c35a0115842eae70ee53abfc92e7a5e8e"
+    },
+    {
+      "file": "T07.mp4.004",
+      "size": 11534336,
+      "sha256": "dc51d33de13a622cb67dc7c6225fd79955d49b99220110f94b2e219cc964b3f0",
+      "blob": "828ab6f74bffbc8b47b5bdb991f1ccdacb1934cb"
+    },
+    {
+      "file": "T07.mp4.005",
+      "size": 11534336,
+      "sha256": "24592b28acba2794a75e3a2d534d716381ab0bd7b62d3e73b65e75afa3511157",
+      "blob": "0eebd5de9212ea2829bb777d24ef3a2dfd9341f1"
+    },
+    {
+      "file": "T07.mp4.006",
+      "size": 5963361,
+      "sha256": "681e292964814c367aafa60f208146b97c391a4e216a8f08c88ccf6df8426bbe",
+      "blob": "0fb12c743263577f1c9fd2e3c9f89fcf0fa5d2a2"
+    }
+  ]
+}

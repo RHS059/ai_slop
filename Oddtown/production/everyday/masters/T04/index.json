@@ -1,0 +1,34 @@
+{
+  "file": "T04.mp4",
+  "title": "Please Stop Liking My Scarf",
+  "sha256": "20642a72c574a79158995ce337b3be414fa47af49f9dbfa471344b2787092e92",
+  "size": 44198097,
+  "runtime": 43.0,
+  "frames": 2580,
+  "parts": [
+    {
+      "file": "T04.mp4.001",
+      "size": 11534336,
+      "sha256": "0f0c5ec7f062e1ede031477cc8d9d813669d2323ab23b2791c011caa9fd7c865",
+      "blob": "bbef71f395d220ba33eee2f1c13cf25fd3cfb675"
+    },
+    {
+      "file": "T04.mp4.002",
+      "size": 11534336,
+      "sha256": "43df7c5d7b89f26dc81f0d9acafc52808781e02e866c13b3d698dc01e520cef4",
+      "blob": "17e1ef5015932e87cfe16ed3791ead62b9c2a93a"
+    },
+    {
+      "file": "T04.mp4.003",
+      "size": 11534336,
+      "sha256": "a1821609d92e5fd7303a1f80746d82551365ac68ce19adbecf1793985e8dbb52",
+      "blob": "540aa42c674224623c52da2244371a922e345aa2"
+    },
+    {
+      "file": "T04.mp4.004",
+      "size": 9595089,
+      "sha256": "0ce2d35e0fce4477d462c69aa442b98bec2815a61cb14aba7f17ece38a803ed9",
+      "blob": "ced6e465fb985f4761fd298bb72350464a6b4be7"
+    }
+  ]
+}

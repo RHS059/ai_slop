@@ -1,0 +1,40 @@
+{
+  "file": "T12.mp4",
+  "title": "Save Midnight for Dad",
+  "sha256": "895ebf56b78d648b7bd7b9b103a5d9a2d8f3b24551b3ce26e82c0514114b0cf0",
+  "size": 49021215,
+  "runtime": 46.0,
+  "frames": 2760,
+  "parts": [
+    {
+      "file": "T12.mp4.001",
+      "size": 11534336,
+      "sha256": "45deb8ff857da5ba583254e680b1289f62b4c6b383398852a4d6ff6f7e2599c8",
+      "blob": "77cde94e9609b06ebcc7a387bf20b134251c6843"
+    },
+    {
+      "file": "T12.mp4.002",
+      "size": 11534336,
+      "sha256": "303a6e832429b5fb98048d3e00ebc0492b51784adfd563cb2e76ec2f49c66c87",
+      "blob": "e0570c98d7e285171ee992fcd3d8323b280b3195"
+    },
+    {
+      "file": "T12.mp4.003",
+      "size": 11534336,
+      "sha256": "b04cd3f7880a9a955a5b0dacc1a148161267d3c4bbddf566ded538bb496414fe",
+      "blob": "0f46e48331c4d324cc29dc791ac717195ccc567e"
+    },
+    {
+      "file": "T12.mp4.004",
+      "size": 11534336,
+      "sha256": "475843eda60cf222c097ab46edb8f4cf353f18dd591f8b1f206dd2676eb5aa4d",
+      "blob": "acf8a52d85561868f461a20c355ff6070a514940"
+    },
+    {
+      "file": "T12.mp4.005",
+      "size": 2883871,
+      "sha256": "a59af2b894219914dd6ba18c4026654860f7f543342c71d4fb0681bf561aef82",
+      "blob": "8bda07b2484a6ed84164b7abc72d17350a246515"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "file": "T16.mp4",
+  "title": "The Kitchen in My Pocket",
+  "sha256": "d80e240712a9ddeaaa09a1372ddf09a12a24cdc96339a46e6e680b6a5634cc87",
+  "size": 44358657,
+  "runtime": 47.0,
+  "frames": 2820,
+  "parts": [
+    {
+      "file": "T16.mp4.001",
+      "size": 11534336,
+      "sha256": "78e0dd3c0de0535e9b6519ac8c32d9ce2b45901e0119ac985de2e0575ee819cb",
+      "blob": "57f51e1a6d9ca799d716fd78634b65d436789301"
+    },
+    {
+      "file": "T16.mp4.002",
+      "size": 11534336,
+      "sha256": "90ef44c3778d480456047e5f749b1cc08e3b0b81c48d426577b46de203d7f9f9",
+      "blob": "72fc85db048092f11366d66cee6d4a0541ea6163"
+    },
+    {
+      "file": "T16.mp4.003",
+      "size": 11534336,
+      "sha256": "67cc88852c0942eb87fc4db23b80da2a91452a4d5ef58467dccaea2cd67ed7c7",
+      "blob": "bbe9c1204593579ff03343f495b57e26106199fe"
+    },
+    {
+      "file": "T16.mp4.004",
+      "size": 9755649,
+      "sha256": "b162dc0809ac72c897d60a89accef43bf8e15c63d0385048f5844438aa2b6185",
+      "blob": "34cad58da8abc8375f0e81ee1d47661d88bedc68"
+    }
+  ]
+}

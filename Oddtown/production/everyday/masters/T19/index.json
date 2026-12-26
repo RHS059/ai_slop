@@ -1,0 +1,34 @@
+{
+  "file": "T19.mp4",
+  "title": "Where Did Number Four Go?",
+  "sha256": "0038f24e4cbfc7a516bb62541135b112fef718e4ad114605aab3e6bf3245b34d",
+  "size": 41471873,
+  "runtime": 41.0,
+  "frames": 2460,
+  "parts": [
+    {
+      "file": "T19.mp4.001",
+      "size": 11534336,
+      "sha256": "d978ce991963e88a36a61d9fb3cf86331f7f737f118aed2f9f4859ea5006fc5f",
+      "blob": "4f4db20c0b5a5252ed91bb0e3d2a2affcfc8dc13"
+    },
+    {
+      "file": "T19.mp4.002",
+      "size": 11534336,
+      "sha256": "2c3230c77ce91e43fb96241360d8398da76fda33c1d14330a545db1cf98d7cbf",
+      "blob": "6af210e8291b3175b996f0d668d1f1864ab2010d"
+    },
+    {
+      "file": "T19.mp4.003",
+      "size": 11534336,
+      "sha256": "b5d7bad682c6d04765860fdd851048417eb046320a2504e35529b9c9e6389331",
+      "blob": "50b05978261105b01bac2cda72a9d65c6fea723d"
+    },
+    {
+      "file": "T19.mp4.004",
+      "size": 6868865,
+      "sha256": "235284ec8befd325d87f63c4b7e4421974bb33b5101012873bec9dfdb1f6d4fa",
+      "blob": "c3b7aaf5d5f82c43ec1cbcf6f6b39e4337121064"
+    }
+  ]
+}

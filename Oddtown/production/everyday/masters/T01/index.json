@@ -1,0 +1,46 @@
+{
+  "file": "T01.mp4",
+  "title": "Tomorrow I Go Missing",
+  "sha256": "6c813940a91898d4fe9315e0c7bd0f0c5cf9da59c7abac08373336a042fed432",
+  "size": 63987066,
+  "runtime": 44.0,
+  "frames": 2640,
+  "parts": [
+    {
+      "file": "T01.mp4.001",
+      "size": 11534336,
+      "sha256": "0a52d9c4eef0064ecc3398a9375cc6d09ab0f6d184adc661605b82cec2b6cfad",
+      "blob": "2aed4bb5570abf948143d113b0ee5bcae53e37c4"
+    },
+    {
+      "file": "T01.mp4.002",
+      "size": 11534336,
+      "sha256": "4fa2a0c5317c542b81aca0c57a0b962229e893e84d71e15a2982cfde121323d2",
+      "blob": "4784ec120ae576179bd5f8abfc3b7672941c79bb"
+    },
+    {
+      "file": "T01.mp4.003",
+      "size": 11534336,
+      "sha256": "961f5c5106fda61b56f1189a5c08b059125f1acd0e887f0dafa520a4b75d74c8",
+      "blob": "61e0177de36cc1020f287a9b9d64ee5a782a364b"
+    },
+    {
+      "file": "T01.mp4.004",
+      "size": 11534336,
+      "sha256": "f143699b4a484e8db96c3007200f950491b75bfbf0a162832228b7ad0f3879de",
+      "blob": "be8d2c7aa90381d08fff10ca3edb360c42a4a299"
+    },
+    {
+      "file": "T01.mp4.005",
+      "size": 11534336,
+      "sha256": "cf1ca3480db24f7c409eeeeca90a936d59c24435e488d264442fd69dfcb99f54",
+      "blob": "4e07c2b8e966c015b5d2d429b1366f9cd198a23f"
+    },
+    {
+      "file": "T01.mp4.006",
+      "size": 6315386,
+      "sha256": "02860e7a215bfdfd3ee5644849ca6fbee3ac0c7c8d3d745b4826a287f44405a8",
+      "blob": "5b34e1a81e102301b2b2802a93827795811ed9e5"
+    }
+  ]
+}

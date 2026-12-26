@@ -1,0 +1,40 @@
+{
+  "file": "T15.mp4",
+  "title": "The Mirror Was Dripping",
+  "sha256": "7fbe7e5c0fd6ac8530779e06ca61f4a3127f456e8e3f35ecef8b873d05cc4c81",
+  "size": 54129038,
+  "runtime": 44.0,
+  "frames": 2640,
+  "parts": [
+    {
+      "file": "T15.mp4.001",
+      "size": 11534336,
+      "sha256": "c4af6b5567e675f3d4013a8c13d11b84da8531b122959937f7eb17e63346a4ad",
+      "blob": "ae3dfcbd36b6e35baaaeccda0623364d3dafc403"
+    },
+    {
+      "file": "T15.mp4.002",
+      "size": 11534336,
+      "sha256": "153766b6a88cc731e413681857f6d3afd6b7e142598f455f1500de6fdc855588",
+      "blob": "dfbe13567c7323569b26ff04643db3a0b7fdf840"
+    },
+    {
+      "file": "T15.mp4.003",
+      "size": 11534336,
+      "sha256": "1ec8d36f48031194aee4f9cdd3b6d23566b191894e87cdcfe0f8a193d5604e04",
+      "blob": "8f5f1323443a14e5e7db7f7bfe738bed5cf15af7"
+    },
+    {
+      "file": "T15.mp4.004",
+      "size": 11534336,
+      "sha256": "137e45f2ab2420edb4626a8a1dfcfebc464734941c42d30c77c239b68098a391",
+      "blob": "ce3be51958e240fd719cdde7312b206fa9171a75"
+    },
+    {
+      "file": "T15.mp4.005",
+      "size": 7991694,
+      "sha256": "778bde514199cdf9cce819e037f2d50ac9441f930c053da9b5aeb3e3f8238456",
+      "blob": "8d2b40a029adb1b69a404c2dc4058c06a2f1af12"
+    }
+  ]
+}

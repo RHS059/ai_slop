@@ -1,0 +1,46 @@
+{
+  "file": "T14.mp4",
+  "title": "The First Trail",
+  "sha256": "c762d8d1b32ca99e1b28516970951a1edb57ea47ea690bdbb9e2b4ef1cac68c0",
+  "size": 65244727,
+  "runtime": 45.0,
+  "frames": 2700,
+  "parts": [
+    {
+      "file": "T14.mp4.001",
+      "size": 11534336,
+      "sha256": "0f044b53e29f9c72a6c51ea8055e092ac8d523c2e3508941b978fe409a6357c2",
+      "blob": "2e98330fb99b703bee2d3c6d36c5e9930f6b4ed1"
+    },
+    {
+      "file": "T14.mp4.002",
+      "size": 11534336,
+      "sha256": "10247b6cd91219c837d46f9b6c7611e959711f8a064ac10ee4afa44c56b5f0f5",
+      "blob": "5093dd263001449a97837e9cd7464b2edc7e56e8"
+    },
+    {
+      "file": "T14.mp4.003",
+      "size": 11534336,
+      "sha256": "cb1ce4801d13f3e662fc91b1a70bddae51b2598587456ceab1b43ef7c89f7065",
+      "blob": "609d82d47eb1f1833a6b901f51eebb8666c1bef3"
+    },
+    {
+      "file": "T14.mp4.004",
+      "size": 11534336,
+      "sha256": "b06e45d75d3676a4d81eed43cb49f59667ef01455e8161e03b60484f064f8b91",
+      "blob": "45592f8eafe8c148587383ff15cb6dce45d23818"
+    },
+    {
+      "file": "T14.mp4.005",
+      "size": 11534336,
+      "sha256": "de3ae9803ec30d39b20f68178e495c80f4a88537cea493597dbefd91eaac140a",
+      "blob": "b850c3b89e3cab3a8a04ddfda22d355b62ff9eb4"
+    },
+    {
+      "file": "T14.mp4.006",
+      "size": 7573047,
+      "sha256": "7d0a028ba735ec9b8e99578a2cf7e0fee444e405a127c3a8a711090f8f870454",
+      "blob": "6fb9c4783654921d7becec89d6b1414d49f73d1b"
+    }
+  ]
+}

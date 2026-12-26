@@ -1,0 +1,40 @@
+{
+  "file": "T08.mp4",
+  "title": "My Boots Went First",
+  "sha256": "9e532d50ea6ffac58943538c6851454bed086db9791ffc1b4c728036d83f5a69",
+  "size": 46886050,
+  "runtime": 47.0,
+  "frames": 2820,
+  "parts": [
+    {
+      "file": "T08.mp4.001",
+      "size": 11534336,
+      "sha256": "2e283c58247637898857f6a9e2b17e1f42c845f8f1df1f54a90335d73294fc1b",
+      "blob": "bb71d4bd8f4cc0ea47726d21fb0cd8859cbad904"
+    },
+    {
+      "file": "T08.mp4.002",
+      "size": 11534336,
+      "sha256": "5161fb499f90e2494e30d2543376e87c1b550bc5e1b65a457be159e4b3471814",
+      "blob": "b3475558f8a1f7195c6ddc4ab8e8bca977e0ac76"
+    },
+    {
+      "file": "T08.mp4.003",
+      "size": 11534336,
+      "sha256": "3845412e320658f5d425aa8fd1229a4ad58d70843884608a92c7550843886eed",
+      "blob": "5ca8ac932881576c9d36bb18d2ea611bbf9dfd38"
+    },
+    {
+      "file": "T08.mp4.004",
+      "size": 11534336,
+      "sha256": "d126ecff9122f2e84ef7dbe18569aaac8cab2d0b5c4a3a31b3b791dea6a9a9a3",
+      "blob": "ffd643c49b96c6d5008b865d1dd33f1b25ff7126"
+    },
+    {
+      "file": "T08.mp4.005",
+      "size": 748706,
+      "sha256": "c9ab796b2dc86ddec95b4cdc95fcf79ceed8f9f22ac8c40e8ef9bcb26a8e2239",
+      "blob": "6a572aaf77dd9e38f7c6e0886ad18a4327146242"
+    }
+  ]
+}

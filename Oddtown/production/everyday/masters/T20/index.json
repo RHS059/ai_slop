@@ -1,0 +1,40 @@
+{
+  "file": "T20.mp4",
+  "title": "One Pancake for the Whole Town",
+  "sha256": "434514b9ce91f21c1d110b8c99bb371f31279cd9dc3ee0e10a336820364f99ac",
+  "size": 50472661,
+  "runtime": 44.0,
+  "frames": 2640,
+  "parts": [
+    {
+      "file": "T20.mp4.001",
+      "size": 11534336,
+      "sha256": "f0b49a1a1a8ca0d47fc7bb9b5fad484361d72583183785f5b3ef787f68043d59",
+      "blob": "5cf58e9d416fce12b27e16cee83622b5ce278428"
+    },
+    {
+      "file": "T20.mp4.002",
+      "size": 11534336,
+      "sha256": "b7270ded1a17f014d29b88f3fcbb5e255477924b39e3c2431a51b39f50915c75",
+      "blob": "a181ec9aa24e64a261c188a4557e64790ad69941"
+    },
+    {
+      "file": "T20.mp4.003",
+      "size": 11534336,
+      "sha256": "02acd82a06ed7bbfbe15a6b80fb2bff3789548fdffcb2948ad328bb15eb065c7",
+      "blob": "7bd7fbf314c16b396935767ab58da6a4537dc586"
+    },
+    {
+      "file": "T20.mp4.004",
+      "size": 11534336,
+      "sha256": "9b772a89458116560689e1087e8f856362d8cd84139de7772579919188dc19f2",
+      "blob": "40394e0611d6e03bdcd119a3fd734c542cf48dc6"
+    },
+    {
+      "file": "T20.mp4.005",
+      "size": 4335317,
+      "sha256": "edfd2a0ec3f0b9f37031c9b90eb64c7c4ca55f668c1b53183d5f340bfd8537f8",
+      "blob": "bd6a98fd53bb0439c850f7cb6a087ece9b0473be"
+    }
+  ]
+}

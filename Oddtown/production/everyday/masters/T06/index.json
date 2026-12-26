@@ -1,0 +1,40 @@
+{
+  "file": "T06.mp4",
+  "title": "The Window in the Snow",
+  "sha256": "3086deaf60dfc3d2870fd72671b126603b591b35a4615daa833a45cbe25fe817",
+  "size": 49916483,
+  "runtime": 47.0,
+  "frames": 2820,
+  "parts": [
+    {
+      "file": "T06.mp4.001",
+      "size": 11534336,
+      "sha256": "dca336c0bb42405f865713dcaf0710e32ffdb3dfa01fe3a87fd9e42867fd0427",
+      "blob": "8ab0cd561f96ef800481746e5be656026567f7ff"
+    },
+    {
+      "file": "T06.mp4.002",
+      "size": 11534336,
+      "sha256": "5e1b2640148fbfa0818f74ad461a46fd9cbe4fac460c5450bc903c1424fd0a0c",
+      "blob": "1bb347dd52fefdcf4af2f8cbc0c2cef9c33a66d6"
+    },
+    {
+      "file": "T06.mp4.003",
+      "size": 11534336,
+      "sha256": "ad222681915e1bdd045a005ac7b37ef84b3aad894a15e9d58dc086bab5a835d0",
+      "blob": "d77f8516347df560895960165425531961c2d6e6"
+    },
+    {
+      "file": "T06.mp4.004",
+      "size": 11534336,
+      "sha256": "628f8c383e2e2c9330c213ddd3bf1f1b0d4e1abf23334ce84cce81cd3484a05d",
+      "blob": "4c80eceb5ef682d46eef2a172de8f858c618412c"
+    },
+    {
+      "file": "T06.mp4.005",
+      "size": 3779139,
+      "sha256": "b9f30bb51f8d9381322c6722a2e0ad3b04b79c3c7f7757696c3283eb6a2f2899",
+      "blob": "a214ea19d948a38fcbdbfca8d10aabf7bb4d8ba7"
+    }
+  ]
+}

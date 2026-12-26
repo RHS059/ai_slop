@@ -1,0 +1,40 @@
+{
+  "file": "T17.mp4",
+  "title": "Something Rang in the Vault",
+  "sha256": "edf4b5b269e45b2f96de5ee89d07329857fbcfe3cce8b8ed1867017dbfef8f9c",
+  "size": 52082118,
+  "runtime": 46.0,
+  "frames": 2760,
+  "parts": [
+    {
+      "file": "T17.mp4.001",
+      "size": 11534336,
+      "sha256": "50e75a1add28742453af2b04c1a2981e7a95d9b3655b3ed5ee70431e95fdb2d5",
+      "blob": "47715f0201575328b40e32ec909386b034554a25"
+    },
+    {
+      "file": "T17.mp4.002",
+      "size": 11534336,
+      "sha256": "c9fb1a17b88a1e32a5d938ff51e2ca122b29b89c61e5d33a2a3b6c2e1ecd6898",
+      "blob": "3561bb243d9ea3bc5188c5589a9618767a4edc4d"
+    },
+    {
+      "file": "T17.mp4.003",
+      "size": 11534336,
+      "sha256": "d09caf15ec8fd5d709bd67eff273d7346331bb653b5e01807a3a5b22ffd1e553",
+      "blob": "2bd7732f04d383a314b5984f4a43139080e6b0b2"
+    },
+    {
+      "file": "T17.mp4.004",
+      "size": 11534336,
+      "sha256": "b315ed9b8fe3a446a822b04e41a291e84378fb6ac3e3e1c9954abd66ddb1e777",
+      "blob": "ff4e0fd658cb88245ff53ad051aa75622d08e2cf"
+    },
+    {
+      "file": "T17.mp4.005",
+      "size": 5944774,
+      "sha256": "6b89c13637522266e0d0f6cb38ea8da16e8636e0cf7b818d9ec1a601d83ebf02",
+      "blob": "8029dfbfc9e486ee527061ef59a57f7727da01de"
+    }
+  ]
+}

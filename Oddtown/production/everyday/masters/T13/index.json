@@ -1,0 +1,40 @@
+{
+  "file": "T13.mp4",
+  "title": "A Year Without Left Turns",
+  "sha256": "6cf12bf026e0b97c1bd3973c988dbbc1efdd77f41a8af3e44af4f198c9981036",
+  "size": 50531154,
+  "runtime": 47.0,
+  "frames": 2820,
+  "parts": [
+    {
+      "file": "T13.mp4.001",
+      "size": 11534336,
+      "sha256": "2618874e78c4d692403cae44928596e822e6c689b0e2fdaaf14adbca798630e7",
+      "blob": "a5484b56f54f1db863bde50aec67dc0936e7bec7"
+    },
+    {
+      "file": "T13.mp4.002",
+      "size": 11534336,
+      "sha256": "68e19e7b56d43992c0a90234ea038fc105fd099a1eef5f014924ca1f981cc5a1",
+      "blob": "1938fdf974cdb3fd143be4ff87c74c26d713367d"
+    },
+    {
+      "file": "T13.mp4.003",
+      "size": 11534336,
+      "sha256": "de157288744b575c8e00eae18a26ef997c2a2bcce7e3541cd1776c9e0314f01a",
+      "blob": "3bf2bac6c639c19e74417558731691b283f640f3"
+    },
+    {
+      "file": "T13.mp4.004",
+      "size": 11534336,
+      "sha256": "46ebe538bb5c5f1f41e6a45d3c037cc9fe28bcfaf572e24a03bc24d823f6f9ef",
+      "blob": "924ebb01c853f15e5525c76749e32260ca4f3705"
+    },
+    {
+      "file": "T13.mp4.005",
+      "size": 4393810,
+      "sha256": "b03ea28b0cd5bd1e1ac44aa4f517e5c5d9c0e021a94d242b1a273afcb1fe4a55",
+      "blob": "df0b970119e6d454eff64b2a47e111aa32b58e7d"
+    }
+  ]
+}

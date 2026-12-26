@@ -1,0 +1,34 @@
+{
+  "file": "T05.mp4",
+  "title": "A Note from My Sister",
+  "sha256": "04ed71874a92615efa4b5436ff0e1baa43cee11015e884854d35ba89c848fb2f",
+  "size": 36396103,
+  "runtime": 49.0,
+  "frames": 2940,
+  "parts": [
+    {
+      "file": "T05.mp4.001",
+      "size": 11534336,
+      "sha256": "b94f4546bf069f681ee11c30336d75984e90af84b291405e91d3365b7b9be94a",
+      "blob": "fb8973e510b2cb4945ae116af909a57a09ead02e"
+    },
+    {
+      "file": "T05.mp4.002",
+      "size": 11534336,
+      "sha256": "6814dec35298ec5a8c1e1c5d4ffdf3715839be658f94f0a2ebba32c602863bda",
+      "blob": "f61752088a4b87f32006e3c476d006fde7e89846"
+    },
+    {
+      "file": "T05.mp4.003",
+      "size": 11534336,
+      "sha256": "120ffb04eb07b115eddf117dc40c4625960ff0e6b83014d80016f4e7b96231b4",
+      "blob": "d4227a9fb0c39a3cfb777fb69ff39ecda44f2351"
+    },
+    {
+      "file": "T05.mp4.004",
+      "size": 1793095,
+      "sha256": "17e0f7c8afd71201dacb1e4c0a547f8c5b364333f47ed3d8ded0d37dd2f850e3",
+      "blob": "e4fd657e3ae4c5fe640d13788d8eba94fb50bb39"
+    }
+  ]
+}

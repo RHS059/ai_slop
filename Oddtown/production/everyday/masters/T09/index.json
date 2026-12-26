@@ -1,0 +1,34 @@
+{
+  "file": "T09.mp4",
+  "title": "No Standing",
+  "sha256": "42333d2a9d8d27e41cfc9a1918bba918d4553475dfc2e7a814fc64531e4d67aa",
+  "size": 46088275,
+  "runtime": 42.0,
+  "frames": 2520,
+  "parts": [
+    {
+      "file": "T09.mp4.001",
+      "size": 11534336,
+      "sha256": "2cda941be66a66fee3aa43d6edfb8b8fda5ed104d0766de1c141ee91e5abc986",
+      "blob": "78fb739bb7e597143efe1f467a1a07ab3e460534"
+    },
+    {
+      "file": "T09.mp4.002",
+      "size": 11534336,
+      "sha256": "3600656d6ca96ce34df0130feb8a91f388b85249e16eed0da9928d8b170e9f87",
+      "blob": "512d90582c6710647b7f0d03a2054903c18e2573"
+    },
+    {
+      "file": "T09.mp4.003",
+      "size": 11534336,
+      "sha256": "ce1f758b56cac6dab48464c8d438a1991e9592196e8bd164814957d387b3f1d5",
+      "blob": "52c413948e7dd01c67b981f2c3262e1a05d054da"
+    },
+    {
+      "file": "T09.mp4.004",
+      "size": 11485267,
+      "sha256": "ac844ae538b3fff4702734f210e0d01515628f07c98af84b38ac3ea0cd815e98",
+      "blob": "686a90afb0bb417af15d58a24bf2ceee3c65c4ff"
+    }
+  ]
+}

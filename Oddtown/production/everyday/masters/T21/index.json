@@ -1,0 +1,40 @@
+{
+  "file": "T21.mp4",
+  "title": "The Last Christmas Light",
+  "sha256": "7577995b9009555bb5c7a04fd7ddab7c6489f2b51dd345a4e448fc88d2513344",
+  "size": 52942049,
+  "runtime": 46.0,
+  "frames": 2760,
+  "parts": [
+    {
+      "file": "T21.mp4.001",
+      "size": 11534336,
+      "sha256": "0c4dfb6c724f8e756c2e0c100f8b158c87b1b9872fd6a942e5b5f307a9c3d900",
+      "blob": "0149421505f233c0ec744790ea5490cad859a966"
+    },
+    {
+      "file": "T21.mp4.002",
+      "size": 11534336,
+      "sha256": "abf0040efdf72e7ed271bc8f24c9735f8d083daab30fb9cd8905bb825e594217",
+      "blob": "aa5fe2a68294e729b4aa8cd28b40b37f002eeb2b"
+    },
+    {
+      "file": "T21.mp4.003",
+      "size": 11534336,
+      "sha256": "5d7f77a81fb762a8fe77cf23df5ec4dab9c8ea0370733859fb1c384ceae0978f",
+      "blob": "336f0c6c5a2044ff136cf924d9e21cbec9bf3890"
+    },
+    {
+      "file": "T21.mp4.004",
+      "size": 11534336,
+      "sha256": "9732af9a1527ed71bbce0198aa4e35b43ef0f710e0e5659ef21be78979cd98af",
+      "blob": "dd8987f01c88a5fb83a4a8c22f7786623b8ba128"
+    },
+    {
+      "file": "T21.mp4.005",
+      "size": 6804705,
+      "sha256": "decd82f5b31d42c8b73775675482e9e041c88eaa8757061677e030f62af430da",
+      "blob": "5fdaba94efe123566574e36f18b14c2613208109"
+    }
+  ]
+}

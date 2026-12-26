@@ -1,0 +1,46 @@
+{
+  "file": "T02.mp4",
+  "title": "The Ten-Step Tax",
+  "sha256": "4f821f3819b69a0d4ae9bb5204263fe7804a84ae6e491322a92a323d434bc01f",
+  "size": 61018446,
+  "runtime": 43.0,
+  "frames": 2580,
+  "parts": [
+    {
+      "file": "T02.mp4.001",
+      "size": 11534336,
+      "sha256": "48761694d583b1ee97673966468f2c560a2ea81b7e192aa9fbe34178729076b3",
+      "blob": "9c400cf154213c2197f6ee1351aba67cfdbb3330"
+    },
+    {
+      "file": "T02.mp4.002",
+      "size": 11534336,
+      "sha256": "5358750369e2b1db40ee84a020773aaee1e193b73e218217fc0f1ef72bae2976",
+      "blob": "038f317bf56fb2bacdb7f9cdd612d5d44ed6492f"
+    },
+    {
+      "file": "T02.mp4.003",
+      "size": 11534336,
+      "sha256": "8719594b2a4db5368018d1f6d9f4ca1aca7fa76aa318d46df5e3c002b3f14e4c",
+      "blob": "68a735474ab68649b789f00ef28530f72998839b"
+    },
+    {
+      "file": "T02.mp4.004",
+      "size": 11534336,
+      "sha256": "e0ea1e79ed3d473ae7a31c4ec25918da9de5e632362eb822a4df2524262e7a86",
+      "blob": "af1f9e37963057295ed6bc8ba2b759999f434fbc"
+    },
+    {
+      "file": "T02.mp4.005",
+      "size": 11534336,
+      "sha256": "cf1f9a18d4a38bbd211c9ee599e9d6bc507143862c3f36884a7217954c29899f",
+      "blob": "dbc5a6cb6e933211a8dd1040061a6093c2348849"
+    },
+    {
+      "file": "T02.mp4.006",
+      "size": 3346766,
+      "sha256": "febea696884a9dd8156b160c5fa7ff39ea02c7ed6d6f47b0da1d7a5a92e5fda5",
+      "blob": "9288c868662ad3866a7a42809f08dd47cc210c29"
+    }
+  ]
+}
