@@ -1,0 +1,57 @@
+{
+  "id": "E05",
+  "title": "Your Robots Quit on January 1st",
+  "fps": 60,
+  "duration": 45,
+  "frames": 2700,
+  "beats": [
+    {
+      "start": 0,
+      "end": 4,
+      "text": "You’re Dr. Eggman. Your entire army just handed in its notice.",
+      "action": "Open on a resignation letter. A taller stack drops and flattens Eggman’s breakfast."
+    },
+    {
+      "start": 4,
+      "end": 10,
+      "text": "Their New Year’s resolution? Find a job where Sonic won’t punch them.",
+      "action": "A dented Crabmeat points at its shell. The factory queue empties onto the street."
+    },
+    {
+      "start": 10,
+      "end": 16,
+      "text": "You laugh. Who’s going to hire a crab with two enormous claws?",
+      "action": "Eggman imitates the pincers. A shopkeeper measures the opening between them."
+    },
+    {
+      "start": 16,
+      "end": 22,
+      "text": "By lunch he’s cutting ribbons at grand openings. He’s booked through June.",
+      "action": "Snip a red ribbon. Repeat twice in two new storefronts. Flip through a full diary."
+    },
+    {
+      "start": 22,
+      "end": 28,
+      "text": "The flying ones deliver pizza. Even your wrecking ball got a job in demolition.",
+      "action": "Pass a box from air to street. Swing the ball clean through a condemned shed."
+    },
+    {
+      "start": 28,
+      "end": 34,
+      "text": "Meanwhile, you’re trying to open a jar. It’s been forty minutes.",
+      "action": "Return to the cold breakfast. Twist, brace, then sink slowly out of frame."
+    },
+    {
+      "start": 34,
+      "end": 40,
+      "text": "You call the crab. “How much for one more opening?”",
+      "action": "Cut from the phone to a steel claw turning the lid. Let the seal pop."
+    },
+    {
+      "start": 40,
+      "end": 45,
+      "text": "He charges double. Apparently, it’s a holiday.",
+      "action": "Tap the holiday rate on the bill. The same claw collects two stacks of rings."
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dr. Eggman · Rig inspection</title>
+<style>
+*{box-sizing:border-box}body{background:#10171e;color:#f4f2ec;margin:0;font:15px system-ui,sans-serif;min-height:100vh;display:grid;place-items:center}main{width:min(1120px,96vw);padding:22px}header,footer,.line,.controls{display:flex;justify-content:space-between;align-items:center;gap:10px}header{margin:0 0 18px}small,output,footer,.micro{font:12px ui-monospace,monospace;letter-spacing:.04em;color:#acc0cc}small{color:#ffca77;letter-spacing:.15em}h1{font-size:28px;margin:4px 0 0;letter-spacing:-1px}section{display:grid;grid-template-columns:minmax(0,1fr) 292px;gap:24px}.space{border:1px solid #4b6071;background:radial-gradient(ellipse at 50% 41%,#6b91a3,#293e50 77%,#213240);border-radius:6px;overflow:hidden;position:relative;display:grid;place-items:center;min-height:360px}canvas{image-rendering:pixelated;display:block;max-height:76vh;max-width:100%;width:auto;aspect-ratio:1;cursor:grab;touch-action:none}canvas:active{cursor:grabbing}aside{display:flex;flex-direction:column;gap:16px;justify-content:center}button,select{border:1px solid #394b59;border-radius:5px;padding:10px;color:inherit;background:#1e2b36;cursor:pointer;font:inherit;font-size:13px}button:hover{border-color:#90a8b7}button:disabled,input:disabled{opacity:.38;cursor:default}select{display:block;width:100%;margin-top:7px}button.primary{background:#ffca77;border-color:transparent;color:#161819;font-weight:700;min-width:84px}label{font-size:13px}input{accent-color:#ffca77;margin:0}input[type=range]{display:block;width:100%;margin:9px 0 0}hr{height:1px;background:#36444f;border:0;margin:0}.controls>*{flex:1}.controls{gap:5px}output{float:right}.checks{display:flex;align-items:center;gap:8px}.checks input{width:16px;height:16px}.hint{font-size:13px;color:#c1d1db;line-height:1.5;margin:0}.micro{position:absolute;top:15px;left:16px;color:#e4f2fc;pointer-events:none}footer{margin-top:18px;flex-wrap:wrap}.line{min-height:24px}kbd{border:1px solid #3d5361;padding:4px 8px;border-radius:4px}#main{width:100%;height:auto;max-width:76vh} @media(max-width:740px){section{grid-template-columns:1fr}main{padding:12px}.space{min-height:0}h1{font-size:23px}header .line{display:none}#main{max-height:54vh;max-width:54vh}aside{gap:13px}footer{font-size:10px}}
+</style></head><body><main>
+<header><div><small>ODDTOWN &nbsp; / &nbsp; SPRITE STACKS</small><h1>Dr. Eggman</h1></div><div class="line"><span class="hint">Drag to orbit</span><kbd>Space</kbd><span class="hint">Play / Pause</span></div></header>
+<section><div class="space"><canvas id="main" width="352" height="352" aria-label="Interactive model"></canvas><div class="micro" id="tag">Reading layers…</div></div>
+<aside><label>Isolate a stack<select id="isolate"><option value="-1">Whole character</option></select></label>
+<div class="controls"><button id="front">Front</button><button id="side">Side</button><button id="back">Back</button><button id="top">Top</button></div>
+<label>Yaw <output id="yo"></output><input id="yaw" type="range" min="-180" max="180" value="28"></label>
+<label>Elevation <output id="eo"></output><input id="elev" type="range" min="-90" max="90" value="6"></label>
+<label>Roll <output id="ro"></output><input id="roll" type="range" min="-180" max="180" value="0"></label>
+<hr><div class="line"><button id="play" class="primary">Play</button><button id="rest">Rest</button><button id="point">Point</button><button id="laugh">Laugh</button></div>
+<label>Blender frame <output id="fo"></output><input type="range" min="145" max="312" value="145" id="frame"></label>
+<hr><label>Drawing mode<select id="mode"><option value="4">Solid · 4 × 4 color vote</option><option value="1">Solid · Single sample</option><option value="flat">Flat · Stacked slices</option></select></label>
+<label class="checks"><input type="checkbox" id="line" checked>One-pixel outline</label>
+<p id="note" class="hint">The camera stays in your hands. Playback covers the gesture at frames 145–312.</p></aside></section>
+<footer><span id="stat">Preparing the model</span><span>ORTHOGRAPHIC &nbsp; / &nbsp; 24 FPS</span></footer>
+<script>
+const rig=__DATA__,src=__PNG__,motion=new Float32Array(Uint8Array.from(atob("__MOTION__"),c=>c.charCodeAt(0)).buffer);
+const $=id=>document.getElementById(id),cv=$("main"),ctx=cv.getContext('2d'),W=cv.width,target=ctx.createImageData(W,W);
+const img=target.data,parts=[],depth=new Float32Array(16*W*W),buf=new Uint32Array(depth.length),pix=new Uint32Array(W*W);
+let ready=false,playing=false,start=0,grab=null,queued=false;
+function packPart(n,im){
+ const [w,h,l]=n.size,g=new Uint32Array(w*h*l);
+ if(im.width!==w*l||im.height!==h)throw Error("Invalid slice dimensions");
+ const c=document.createElement('canvas');c.width=im.width;c.height=h;const p=c.getContext('2d');p.drawImage(im,0,0);
+ const a=p.getImageData(0,0,c.width,c.height).data,face=Array.from({length:7},()=>[]),b=n.origin.map((v,j)=>v-n.pivot[j]);let count=0;
+ for(let k=0;k<g.length;k++){
+  let x=k%w,y=Math.floor(k/w)%h,z=Math.floor(k/w/h),j=4*(y*w*l+z*w+x);
+  if(a[j+3]>=128)g[k]=0x1000000+(a[j]<<16)+(a[j+1]<<8)+a[j+2];
+ }
+ for(let k=0;k<g.length;k++){
+  if(!g[k])continue;count++;
+  let x=k%w,y=Math.floor(k/w)%h,z=Math.floor(k/w/h),rgb=g[k];
+  let X=b[0]+x,Y=b[1]+y,Z=b[2]+z;
+  if(x==w-1||!g[k+1])face[0].push(X+1,Y,Z,rgb);
+  if(!x||!g[k-1])face[1].push(X,Y,Z,rgb);
+  if(y==h-1||!g[k+w])face[2].push(X,Y+1,Z,rgb);
+  if(!y||!g[k-w])face[3].push(X,Y,Z,rgb);
+  if(z==l-1||!g[k+w*h])face[4].push(X,Y,Z+1,rgb);
+  if(!z||!g[k-w*h])face[5].push(X,Y,Z,rgb);
+  face[6].push(X,Y,Z+.5,rgb);
+ }
+ if(count!==n.count)throw Error("Occupancy mismatch");
+ return face.map(a=>new Float64Array(a));
+}
+function dot(a,b){return [0,1,2].map(i=>[0,1,2].map(j=>a[i][0]*b[0][j]+a[i][1]*b[1][j]+a[i][2]*b[2][j]))}
+function vec(a,v){return a.map(row=>row[0]*v[0]+row[1]*v[1]+row[2]*v[2])}
+function rot(i,t){let a=[[1,0,0],[0,1,0],[0,0,1]],j=(i+1)%3,k=(i+2)%3;t*=Math.PI/180;a[j][j]=a[k][k]=Math.cos(t);a[j][k]=-(a[k][j]=Math.sin(t));return a}
+function plot(face,m,t,u,v,w){
+ const ax=m[0][u],ay=m[1][u],az=m[2][u],bx=m[0][v],by=m[1][v],bz=m[2][v],det=ax*by-ay*bx;
+ if(Math.abs(det)<1e-7)return;
+ const l=Math.min(ax,0)+Math.min(bx,0),r=Math.max(ax,0)+Math.max(bx,0),top=Math.min(ay,0)+Math.min(by,0),bottom=Math.max(ay,0)+Math.max(by,0);
+ const ia=by/det,ib=-bx/det,ic=-ay/det,id=ax/det;
+ for(let k=0;k<face.length;k+=4){
+  const x=face[k],y=face[k+1],z=face[k+2],X=m[0][0]*x+m[0][1]*y+m[0][2]*z+t[0],Y=m[1][0]*x+m[1][1]*y+m[1][2]*z+t[1],Z=m[2][0]*x+m[2][1]*y+m[2][2]*z+t[2];
+  const x0=Math.max(0,Math.ceil(X+l-.500001)),x1=Math.min(w-1,Math.floor(X+r-.499999)),y0=Math.max(0,Math.ceil(Y+top-.500001)),y1=Math.min(w-1,Math.floor(Y+bottom-.499999));
+  for(let yy=y0;yy<=y1;yy++)for(let xx=x0;xx<=x1;xx++){
+   let dx=xx+.5-X,dy=yy+.5-Y,a=ia*dx+ib*dy,b=ic*dx+id*dy;
+   if(a<-.000001||b<-.000001||a>1.000001||b>1.000001)continue;
+   let d=Z+a*az+b*bz,idx=yy*w+xx;if(d>depth[idx]){depth[idx]=d;buf[idx]=face[k+3]}
+  }
+ }
+}
+function paint(S,w){
+ let colors=new Uint32Array(16),counts=new Uint8Array(16);
+ if(S==1)pix.set(buf.subarray(0,W*W));
+ else for(let y=0;y<W;y++)for(let x=0;x<W;x++){
+  let covered=0,used=0,max=0,best=0;
+  for(let dy=0;dy<S;dy++)for(let dx=0;dx<S;dx++){
+   let c=buf[(y*S+dy)*w+x*S+dx];if(!c)continue;covered++;
+   let i=0;while(i<used&&colors[i]!=c)i++;
+   if(i===used){colors[i]=c;counts[i]=0;used++}
+   let total=++counts[i];if(total>max||(total===max&&c<best)){max=total;best=c}
+  }
+  pix[y*W+x]=covered>=8?best:0;
+ }
+ const outline=$('line').checked;
+ for(let i=0;i<pix.length;i++){
+  let c=pix[i];if(!c&&outline&&(pix[i-1]||pix[i+1]||pix[i-W]||pix[i+W]))c=0x1080e1d;
+  img[i*4]=(c>>16)&255;img[i*4+1]=(c>>8)&255;img[i*4+2]=c&255;img[i*4+3]=c?255:0;
+ }
+ ctx.putImageData(target,0,0);
+}
+function render(){
+ if(!ready)return;
+ let yaw=+$('yaw').value,pitch=+$('elev').value,roll=+$('roll').value,f=+$('frame').value,sel=+$('isolate').value,flat=$('mode').value==='flat',S=+($('mode').value)||1,w=W*S;
+ $('yo').value=yaw+'°';$('eo').value=flat?'—':pitch+'°';$('ro').value=flat?'—':roll+'°';$('fo').value=flat?'145':f;
+ const whole=sel<0,n=rig.nodes[sel],span=whole?(flat?371:327):Math.hypot(...n.size)*1.05;
+ const camera=flat?dot([[1,0,0],[0,.75,-1],[0,0,1]],rot(2,yaw)):dot([[1,0,0],[0,0,-1],[0,-1,0]],dot(rot(0,pitch),dot(rot(2,yaw),rot(1,roll))));
+ for(let r=0;r<2;r++)for(let j=0;j<3;j++)camera[r][j]*=w/span;
+ depth.fill(-Infinity,0,w*w);buf.fill(0,0,w*w);
+ for(let id=2;id<rig.nodes.length;id++){
+  if(!whole&&sel!==id)continue;const node=rig.nodes[id];let k=((flat?0:f-145)*rig.nodes.length+id)*16;
+  const matrix=[0,1,2].map(i=>[motion[k+4*i],motion[k+4*i+1],motion[k+4*i+2]]),m=dot(camera,matrix);
+  const t=whole?vec(camera,[motion[k+3],motion[k+7],motion[k+11]-137]):vec(m,n.pivot.map((v,i)=>v-n.origin[i]-n.size[i]/2));
+  t[0]+=w/2;t[1]+=w/2;
+  if(flat)plot(parts[id][6],m,t,0,1,w);
+  else for(let j=0;j<3;j++)plot(parts[id][j*2+(m[2][j]<0?1:0)],m,t,(j+1)%3,(j+2)%3,w);
+ }
+ paint(S,w);$('tag').textContent=whole?'EGGMAN  /  '+(flat?'FLAT':'3D'):n.name.toUpperCase()+'  /  '+n.size[2]+' LAYERS';
+ $('stat').textContent=whole?'34 OBJECTS   ·   778,922 VOXELS':n.size.join(' × ')+'   ·   '+n.count.toLocaleString('en-US')+' VOXELS';
+}
+function queue(){if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;render()})}
+function stop(){playing=false;$('play').textContent='Play'}
+function tick(){if(!playing)return;$('frame').value=145+Math.floor((performance.now()-start)*.024)%168;render();requestAnimationFrame(tick)}
+function toggle(){if($('play').disabled)return;if(playing)return stop();playing=true;start=performance.now()-(+$('frame').value-145)*1000/24;$('play').textContent='Pause';tick()}
+function angle(y,e){$('yaw').value=y;$('elev').value=e;$('roll').value=0;queue()}
+for(const [s,y,e] of [['front',0,0],['side',90,0],['back',180,0],['top',0,90]])$(s).onclick=()=>angle(y,e);
+for(const [id,f] of [['rest',145],['point',203],['laugh',248]])$(id).onclick=()=>{stop();$('frame').value=f;queue()};
+$('play').onclick=toggle;
+$('mode').onchange=()=>{stop();const flat=$('mode').value==='flat';for(const id of ['frame','play','rest','point','laugh','top','elev','roll'])$(id).disabled=flat;
+ $('note').textContent=flat?'Yaw only at rest. Each horizontal slice sits one art pixel above the previous layer.':'The camera stays in your hands. Playback covers the gesture at frames 145–312.';queue()};
+$('frame').oninput=()=>{stop();queue()};
+for(const id of ['isolate','yaw','roll','elev','line'])$(id).oninput=queue;
+cv.onpointerdown=e=>{grab=[e.clientX,e.clientY,+$('yaw').value,+$('elev').value];cv.setPointerCapture(e.pointerId)};
+cv.onpointermove=e=>{if(!grab)return;$('yaw').value=((grab[2]+(e.clientX-grab[0])*.62)%360+540)%360-180;$('elev').value=grab[3]+(e.clientY-grab[1])*.42;queue()};
+cv.onlostpointercapture=()=>grab=null;
+window.onkeydown=e=>{if(e.code==='Space'&&e.target.tagName!=='SELECT'){e.preventDefault();if(!e.repeat)toggle()}};
+(async()=>{for(let i=2;i<rig.nodes.length;i++){
+ const n=rig.nodes[i],im=new Image();im.src='data:image/png;base64,'+src[n.strip];await im.decode();
+ parts[i]=packPart(n,im);$('isolate').add(new Option(n.name+'  ·  '+n.size[2]+' slices',i));
+}ready=true;render()})().catch(e=>{$('tag').textContent=e.message;console.error(e)});
+</script></main></body></html>

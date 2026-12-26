@@ -1,0 +1,2385 @@
+{
+ "unit": 0.01,
+ "palette": [
+  0,
+  330264,
+  593954,
+  1055027,
+  1648194,
+  2308183,
+  3296881,
+  4613773,
+  7575210,
+  725029,
+  1187385,
+  2044754,
+  2836579,
+  4284539,
+  5930130,
+  8628664,
+  11718870,
+  1450295,
+  2569551,
+  4678017,
+  6850979,
+  9548739,
+  12244442,
+  14478829,
+  16252922,
+  3612980,
+  6705505,
+  9994634,
+  12035489,
+  14009776,
+  16115145,
+  16774879,
+  16777208,
+  3215143,
+  5706282,
+  8722478,
+  11476784,
+  13839408,
+  15943475,
+  16739650,
+  16755302,
+  4268074,
+  6892833,
+  10045219,
+  13069091,
+  15308324,
+  16760633,
+  16768887,
+  16774587,
+  464694,
+  800343,
+  610936,
+  689049,
+  1160891,
+  2613716,
+  8124902,
+  14680050,
+  4786212,
+  9835567,
+  13244210,
+  16130356,
+  16728886,
+  16745811,
+  16761988,
+  16774850,
+  1051195,
+  1056875,
+  1392315,
+  1008879,
+  2723071,
+  5751295,
+  10218239,
+  16318463,
+  4662582,
+  7685423,
+  9986361,
+  11697997,
+  14068837,
+  15977865,
+  16769704,
+  16774350,
+  1642276,
+  3544616,
+  4857387,
+  7023146,
+  8928810,
+  10375471,
+  12547389,
+  14720606,
+  1122868,
+  1524022,
+  1340239,
+  633457,
+  2546546,
+  7993731,
+  12385721,
+  16383967,
+  3748170,
+  6575472,
+  9077145,
+  11840434,
+  13946822,
+  15262935,
+  16513000,
+  16777207,
+  3605792,
+  7605033,
+  11602475,
+  15275314,
+  16727888,
+  16741237,
+  16756385,
+  16777198,
+  2231108,
+  4919400,
+  7869356,
+  10428907,
+  13914879,
+  15830015,
+  16760831,
+  16776191,
+  5316889,
+  9715986,
+  14185481,
+  16099345,
+  16764426,
+  16772695,
+  16777119,
+  16777201,
+  3221335,
+  5259893,
+  8090785,
+  11118536,
+  13027573,
+  14540799,
+  15923199,
+  16777215,
+  400973,
+  21383,
+  32188,
+  44275,
+  2285564,
+  6419967,
+  10944255,
+  16777215
+ ],
+ "nodes": [
+  {
+   "group": "E1",
+   "name": "E1",
+   "parent": null,
+   "pivot": [
+    0,
+    0,
+    12
+   ]
+  },
+  {
+   "name": "E1 / Facet",
+   "group": "E1",
+   "parent": "E1",
+   "pivot": [
+    0,
+    0,
+    12
+   ],
+   "cell": 0.5,
+   "origin": [
+    -32,
+    -32,
+    0
+   ],
+   "size": [
+    64,
+    64,
+    48
+   ],
+   "count": 79432,
+   "strip": "E1-Facet.png"
+  },
+  {
+   "group": "E2",
+   "name": "E2",
+   "parent": null,
+   "pivot": [
+    0,
+    0,
+    12
+   ]
+  },
+  {
+   "name": "E2 / Facet",
+   "group": "E2",
+   "parent": "E2",
+   "pivot": [
+    0,
+    0,
+    12
+   ],
+   "cell": 0.5,
+   "origin": [
+    -32,
+    -32,
+    0
+   ],
+   "size": [
+    64,
+    64,
+    48
+   ],
+   "count": 79432,
+   "strip": "E2-Facet.png"
+  },
+  {
+   "group": "E3",
+   "name": "E3",
+   "parent": null,
+   "pivot": [
+    0,
+    0,
+    12
+   ]
+  },
+  {
+   "name": "E3 / Facet",
+   "group": "E3",
+   "parent": "E3",
+   "pivot": [
+    0,
+    0,
+    12
+   ],
+   "cell": 0.5,
+   "origin": [
+    -32,
+    -32,
+    0
+   ],
+   "size": [
+    64,
+    64,
+    48
+   ],
+   "count": 79432,
+   "strip": "E3-Facet.png"
+  },
+  {
+   "group": "E4",
+   "name": "E4",
+   "parent": null,
+   "pivot": [
+    0,
+    0,
+    12
+   ]
+  },
+  {
+   "name": "E4 / Facet",
+   "group": "E4",
+   "parent": "E4",
+   "pivot": [
+    0,
+    0,
+    12
+   ],
+   "cell": 0.5,
+   "origin": [
+    -32,
+    -32,
+    0
+   ],
+   "size": [
+    64,
+    64,
+    48
+   ],
+   "count": 79432,
+   "strip": "E4-Facet.png"
+  },
+  {
+   "group": "E5",
+   "name": "E5",
+   "parent": null,
+   "pivot": [
+    0,
+    0,
+    12
+   ]
+  },
+  {
+   "name": "E5 / Facet",
+   "group": "E5",
+   "parent": "E5",
+   "pivot": [
+    0,
+    0,
+    12
+   ],
+   "cell": 0.5,
+   "origin": [
+    -32,
+    -32,
+    0
+   ],
+   "size": [
+    64,
+    64,
+    48
+   ],
+   "count": 79432,
+   "strip": "E5-Facet.png"
+  },
+  {
+   "group": "E6",
+   "name": "E6",
+   "parent": null,
+   "pivot": [
+    0,
+    0,
+    12
+   ]
+  },
+  {
+   "name": "E6 / Facet",
+   "group": "E6",
+   "parent": "E6",
+   "pivot": [
+    0,
+    0,
+    12
+   ],
+   "cell": 0.5,
+   "origin": [
+    -32,
+    -32,
+    0
+   ],
+   "size": [
+    64,
+    64,
+    48
+   ],
+   "count": 79432,
+   "strip": "E6-Facet.png"
+  },
+  {
+   "group": "E7",
+   "name": "E7",
+   "parent": null,
+   "pivot": [
+    0,
+    0,
+    12
+   ]
+  },
+  {
+   "name": "E7 / Facet",
+   "group": "E7",
+   "parent": "E7",
+   "pivot": [
+    0,
+    0,
+    12
+   ],
+   "cell": 0.5,
+   "origin": [
+    -32,
+    -32,
+    0
+   ],
+   "size": [
+    64,
+    64,
+    48
+   ],
+   "count": 79432,
+   "strip": "E7-Facet.png"
+  },
+  {
+   "group": "J",
+   "name": "J",
+   "parent": null,
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "J / Binding",
+   "group": "J",
+   "parent": "J",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 0.5,
+   "origin": [
+    -37,
+    -11,
+    -1
+   ],
+   "size": [
+    71,
+    22,
+    93
+   ],
+   "count": 100362,
+   "strip": "J-Binding.png"
+  },
+  {
+   "name": "J / Cover",
+   "group": "J",
+   "parent": "J / Binding",
+   "pivot": [
+    -14,
+    -4,
+    23
+   ],
+   "cell": 0.5,
+   "origin": [
+    -31,
+    -15,
+    0
+   ],
+   "size": [
+    66,
+    9,
+    92
+   ],
+   "count": 31814,
+   "strip": "J-Cover.png"
+  },
+  {
+   "name": "J / Leaf",
+   "group": "J",
+   "parent": "J / Binding",
+   "pivot": [
+    -13,
+    -2.8,
+    23
+   ],
+   "cell": 0.5,
+   "origin": [
+    -27,
+    -7,
+    4
+   ],
+   "size": [
+    58,
+    2,
+    84
+   ],
+   "count": 9464,
+   "strip": "J-Leaf.png"
+  },
+  {
+   "group": "R",
+   "name": "R",
+   "parent": null,
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "R / Handset",
+   "group": "R",
+   "parent": "R",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 0.5,
+   "origin": [
+    -27,
+    -21,
+    -52
+   ],
+   "size": [
+    54,
+    41,
+    135
+   ],
+   "count": 115246,
+   "strip": "R-Handset.png"
+  },
+  {
+   "name": "R / Button",
+   "group": "R",
+   "parent": "R / Handset",
+   "pivot": [
+    -1.5,
+    0,
+    40
+   ],
+   "cell": 0.5,
+   "origin": [
+    -15,
+    -12,
+    78
+   ],
+   "size": [
+    24,
+    24,
+    16
+   ],
+   "count": 6720,
+   "strip": "R-Button.png"
+  },
+  {
+   "name": "R / Antenna",
+   "group": "R",
+   "parent": "R / Handset",
+   "pivot": [
+    8,
+    5,
+    36
+   ],
+   "cell": 0.5,
+   "origin": [
+    13,
+    5,
+    64
+   ],
+   "size": [
+    10,
+    10,
+    65
+   ],
+   "count": 2300,
+   "strip": "R-Antenna.png"
+  },
+  {
+   "group": "W",
+   "name": "W",
+   "parent": null,
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "W / Handle",
+   "group": "W",
+   "parent": "W",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 0.5,
+   "origin": [
+    -32,
+    -14,
+    -74
+   ],
+   "size": [
+    64,
+    28,
+    211
+   ],
+   "count": 103964,
+   "strip": "W-Handle.png"
+  },
+  {
+   "name": "W / Sliding jaw",
+   "group": "W",
+   "parent": "W / Handle",
+   "pivot": [
+    10,
+    0,
+    51
+   ],
+   "cell": 0.5,
+   "origin": [
+    -21,
+    -10,
+    98
+   ],
+   "size": [
+    53,
+    20,
+    36
+   ],
+   "count": 18296,
+   "strip": "W-Sliding_jaw.png"
+  },
+  {
+   "group": "Q",
+   "name": "Q",
+   "parent": null,
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Q / Case",
+   "group": "Q",
+   "parent": "Q",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 0.5,
+   "origin": [
+    -32,
+    -23,
+    -54
+   ],
+   "size": [
+    64,
+    45,
+    156
+   ],
+   "count": 164698,
+   "strip": "Q-Case.png"
+  },
+  {
+   "name": "Q / Sweep",
+   "group": "Q",
+   "parent": "Q / Case",
+   "pivot": [
+    0,
+    -11.6,
+    35
+   ],
+   "cell": 0.5,
+   "origin": [
+    -3,
+    -26,
+    67
+   ],
+   "size": [
+    18,
+    4,
+    22
+   ],
+   "count": 172,
+   "strip": "Q-Sweep.png"
+  },
+  {
+   "name": "Q / Whip",
+   "group": "Q",
+   "parent": "Q / Case",
+   "pivot": [
+    11,
+    0,
+    45
+   ],
+   "cell": 0.5,
+   "origin": [
+    17,
+    -6,
+    85
+   ],
+   "size": [
+    31,
+    12,
+    57
+   ],
+   "count": 2996,
+   "strip": "Q-Whip.png"
+  },
+  {
+   "group": "B",
+   "name": "B",
+   "parent": null,
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "B / Plinth",
+   "group": "B",
+   "parent": "B",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 1,
+   "origin": [
+    -25,
+    -25,
+    0
+   ],
+   "size": [
+    50,
+    50,
+    14
+   ],
+   "count": 23332,
+   "strip": "B-Plinth.png"
+  },
+  {
+   "name": "B / Rotator",
+   "group": "B",
+   "parent": "B / Plinth",
+   "pivot": [
+    0,
+    0,
+    13
+   ],
+   "cell": 1,
+   "origin": [
+    -18,
+    -18,
+    12
+   ],
+   "size": [
+    36,
+    36,
+    29
+   ],
+   "count": 25520,
+   "strip": "B-Rotator.png"
+  },
+  {
+   "group": "C",
+   "name": "C",
+   "parent": null,
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "C / Trunk",
+   "group": "C",
+   "parent": "C",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 1,
+   "origin": [
+    -57,
+    -41,
+    0
+   ],
+   "size": [
+    114,
+    82,
+    62
+   ],
+   "count": 270460,
+   "strip": "C-Trunk.png"
+  },
+  {
+   "name": "C / Lid",
+   "group": "C",
+   "parent": "C / Trunk",
+   "pivot": [
+    0,
+    37,
+    62
+   ],
+   "cell": 1,
+   "origin": [
+    -57,
+    -40,
+    59
+   ],
+   "size": [
+    114,
+    80,
+    18
+   ],
+   "count": 128260,
+   "strip": "C-Lid.png"
+  },
+  {
+   "name": "C / Latch.R",
+   "group": "C",
+   "parent": "C / Trunk",
+   "pivot": [
+    -34,
+    -38,
+    51
+   ],
+   "cell": 1,
+   "origin": [
+    -38,
+    -43,
+    48
+   ],
+   "size": [
+    8,
+    9,
+    22
+   ],
+   "count": 1232,
+   "strip": "C-Latch.R.png"
+  },
+  {
+   "name": "C / Latch.L",
+   "group": "C",
+   "parent": "C / Trunk",
+   "pivot": [
+    34,
+    -38,
+    51
+   ],
+   "cell": 1,
+   "origin": [
+    30,
+    -43,
+    48
+   ],
+   "size": [
+    8,
+    9,
+    22
+   ],
+   "count": 1232,
+   "strip": "C-Latch.L.png"
+  },
+  {
+   "name": "C / Handle",
+   "group": "C",
+   "parent": "C / Lid",
+   "pivot": [
+    0,
+    0,
+    77
+   ],
+   "cell": 1,
+   "origin": [
+    -20,
+    -3,
+    74
+   ],
+   "size": [
+    40,
+    6,
+    19
+   ],
+   "count": 1456,
+   "strip": "C-Handle.png"
+  },
+  {
+   "group": "D",
+   "name": "D",
+   "parent": null,
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "D / Armature",
+   "group": "D",
+   "parent": "D",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 1.5,
+   "origin": [
+    -74,
+    -74,
+    0
+   ],
+   "size": [
+    148,
+    148,
+    79
+   ],
+   "count": 840178,
+   "strip": "D-Armature.png"
+  },
+  {
+   "name": "D / Flux rotor",
+   "group": "D",
+   "parent": "D / Armature",
+   "pivot": [
+    0,
+    0,
+    100
+   ],
+   "cell": 1.5,
+   "origin": [
+    -24,
+    -24,
+    58
+   ],
+   "size": [
+    48,
+    48,
+    25
+   ],
+   "count": 40452,
+   "strip": "D-Flux_rotor.png"
+  },
+  {
+   "name": "D / Socket 1",
+   "group": "D",
+   "parent": "D / Armature",
+   "pivot": [
+    0,
+    -76,
+    117
+   ],
+   "cell": 1.5,
+   "origin": [
+    -11,
+    -61,
+    65
+   ],
+   "size": [
+    22,
+    21,
+    26
+   ],
+   "count": 5177,
+   "strip": "D-Socket_1.png"
+  },
+  {
+   "name": "D / Socket 2",
+   "group": "D",
+   "parent": "D / Armature",
+   "pivot": [
+    59,
+    -47,
+    117
+   ],
+   "cell": 1.5,
+   "origin": [
+    29,
+    -42,
+    65
+   ],
+   "size": [
+    21,
+    21,
+    26
+   ],
+   "count": 5187,
+   "strip": "D-Socket_2.png"
+  },
+  {
+   "name": "D / Socket 3",
+   "group": "D",
+   "parent": "D / Armature",
+   "pivot": [
+    74,
+    17,
+    117
+   ],
+   "cell": 1.5,
+   "origin": [
+    39,
+    1,
+    65
+   ],
+   "size": [
+    21,
+    21,
+    26
+   ],
+   "count": 5187,
+   "strip": "D-Socket_3.png"
+  },
+  {
+   "name": "D / Socket 4",
+   "group": "D",
+   "parent": "D / Armature",
+   "pivot": [
+    33,
+    68,
+    117
+   ],
+   "cell": 1.5,
+   "origin": [
+    11,
+    35,
+    65
+   ],
+   "size": [
+    22,
+    21,
+    26
+   ],
+   "count": 5177,
+   "strip": "D-Socket_4.png"
+  },
+  {
+   "name": "D / Socket 5",
+   "group": "D",
+   "parent": "D / Armature",
+   "pivot": [
+    -33,
+    68,
+    117
+   ],
+   "cell": 1.5,
+   "origin": [
+    -33,
+    35,
+    65
+   ],
+   "size": [
+    22,
+    21,
+    26
+   ],
+   "count": 5177,
+   "strip": "D-Socket_5.png"
+  },
+  {
+   "name": "D / Socket 6",
+   "group": "D",
+   "parent": "D / Armature",
+   "pivot": [
+    -74,
+    17,
+    117
+   ],
+   "cell": 1.5,
+   "origin": [
+    -60,
+    1,
+    65
+   ],
+   "size": [
+    21,
+    21,
+    26
+   ],
+   "count": 5152,
+   "strip": "D-Socket_6.png"
+  },
+  {
+   "name": "D / Socket 7",
+   "group": "D",
+   "parent": "D / Armature",
+   "pivot": [
+    -59,
+    -47,
+    117
+   ],
+   "cell": 1.5,
+   "origin": [
+    -50,
+    -42,
+    65
+   ],
+   "size": [
+    21,
+    21,
+    26
+   ],
+   "count": 5152,
+   "strip": "D-Socket_7.png"
+  },
+  {
+   "group": "T",
+   "name": "T",
+   "parent": null,
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "T / Pedestal",
+   "group": "T",
+   "parent": "T",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 1.5,
+   "origin": [
+    -67,
+    -42,
+    0
+   ],
+   "size": [
+    134,
+    79,
+    89
+   ],
+   "count": 563018,
+   "strip": "T-Pedestal.png"
+  },
+  {
+   "name": "T / Keyboard",
+   "group": "T",
+   "parent": "T / Pedestal",
+   "pivot": [
+    0,
+    -24,
+    127
+   ],
+   "cell": 1.5,
+   "origin": [
+    -55,
+    -31,
+    85
+   ],
+   "size": [
+    105,
+    27,
+    9
+   ],
+   "count": 19170,
+   "strip": "T-Keyboard.png"
+  },
+  {
+   "name": "T / Throttle",
+   "group": "T",
+   "parent": "T / Keyboard",
+   "pivot": [
+    58,
+    -26,
+    138
+   ],
+   "cell": 1.5,
+   "origin": [
+    30,
+    -21,
+    90
+   ],
+   "size": [
+    17,
+    7,
+    23
+   ],
+   "count": 905,
+   "strip": "T-Throttle.png"
+  },
+  {
+   "name": "T / Cabinet",
+   "group": "T",
+   "parent": "T / Pedestal",
+   "pivot": [
+    0,
+    22,
+    129
+   ],
+   "cell": 1.5,
+   "origin": [
+    -61,
+    -16,
+    89
+   ],
+   "size": [
+    122,
+    60,
+    75
+   ],
+   "count": 442510,
+   "strip": "T-Cabinet.png"
+  },
+  {
+   "name": "T / Vector CRT",
+   "group": "T",
+   "parent": "T / Cabinet",
+   "pivot": [
+    -9,
+    -17,
+    190
+   ],
+   "cell": 1.5,
+   "origin": [
+    -49,
+    -16,
+    102
+   ],
+   "size": [
+    86,
+    6,
+    49
+   ],
+   "count": 21244,
+   "strip": "T-Vector_CRT.png"
+  },
+  {
+   "group": "P",
+   "name": "P",
+   "parent": null,
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "P / Pressure vessel",
+   "group": "P",
+   "parent": "P",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 1.5,
+   "origin": [
+    -51,
+    -43,
+    0
+   ],
+   "size": [
+    102,
+    83,
+    178
+   ],
+   "count": 531916,
+   "strip": "P-Pressure_vessel.png"
+  },
+  {
+   "name": "P / Gauge needle",
+   "group": "P",
+   "parent": "P / Pressure vessel",
+   "pivot": [
+    0,
+    -64,
+    67
+   ],
+   "cell": 1.5,
+   "origin": [
+    -6,
+    -45,
+    42
+   ],
+   "size": [
+    8,
+    3,
+    9
+   ],
+   "count": 62,
+   "strip": "P-Gauge_needle.png"
+  },
+  {
+   "group": "L",
+   "name": "L",
+   "parent": null,
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "L / Return",
+   "group": "L",
+   "parent": "L",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 1.5,
+   "origin": [
+    -79,
+    -41,
+    1
+   ],
+   "size": [
+    156,
+    59,
+    15
+   ],
+   "count": 9839,
+   "strip": "L-Return.png"
+  },
+  {
+   "name": "L / Live",
+   "group": "L",
+   "parent": "L",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 1.5,
+   "origin": [
+    -79,
+    -33,
+    1
+   ],
+   "size": [
+    156,
+    59,
+    15
+   ],
+   "count": 9839,
+   "strip": "L-Live.png"
+  },
+  {
+   "name": "L / Coupler -1",
+   "group": "L",
+   "parent": "L",
+   "pivot": [
+    -110,
+    0,
+    18
+   ],
+   "cell": 1.5,
+   "origin": [
+    -90,
+    -11,
+    1
+   ],
+   "size": [
+    23,
+    22,
+    22
+   ],
+   "count": 6388,
+   "strip": "L-Coupler_-1.png"
+  },
+  {
+   "name": "L / Coupler 1",
+   "group": "L",
+   "parent": "L",
+   "pivot": [
+    110,
+    0,
+    18
+   ],
+   "cell": 1.5,
+   "origin": [
+    67,
+    -11,
+    1
+   ],
+   "size": [
+    23,
+    22,
+    22
+   ],
+   "count": 6388,
+   "strip": "L-Coupler_1.png"
+  },
+  {
+   "group": "A",
+   "name": "A",
+   "parent": null,
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "A / Turret foot",
+   "group": "A",
+   "parent": "A",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 2,
+   "origin": [
+    -43,
+    -43,
+    0
+   ],
+   "size": [
+    86,
+    86,
+    20
+   ],
+   "count": 95336,
+   "strip": "A-Turret_foot.png"
+  },
+  {
+   "name": "A / Traverse",
+   "group": "A",
+   "parent": "A / Turret foot",
+   "pivot": [
+    0,
+    0,
+    38
+   ],
+   "cell": 2,
+   "origin": [
+    -45,
+    -37,
+    18
+   ],
+   "size": [
+    90,
+    74,
+    65
+   ],
+   "count": 123736,
+   "strip": "A-Traverse.png"
+  },
+  {
+   "name": "A / Cradle",
+   "group": "A",
+   "parent": "A / Traverse",
+   "pivot": [
+    0,
+    0,
+    132
+   ],
+   "cell": 2,
+   "origin": [
+    -26,
+    -42,
+    44
+   ],
+   "size": [
+    52,
+    91,
+    47
+   ],
+   "count": 119270,
+   "strip": "A-Cradle.png"
+  },
+  {
+   "name": "A / Recoil",
+   "group": "A",
+   "parent": "A / Cradle",
+   "pivot": [
+    0,
+    -75,
+    132
+   ],
+   "cell": 2,
+   "origin": [
+    -18,
+    -121,
+    48
+   ],
+   "size": [
+    36,
+    98,
+    36
+   ],
+   "count": 64752,
+   "strip": "A-Recoil.png"
+  },
+  {
+   "group": "H",
+   "name": "H",
+   "parent": null,
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "H / Base",
+   "group": "H",
+   "parent": "H",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 1.5,
+   "origin": [
+    -32,
+    -32,
+    0
+   ],
+   "size": [
+    64,
+    64,
+    33
+   ],
+   "count": 72468,
+   "strip": "H-Base.png"
+  },
+  {
+   "name": "H / Shoulder",
+   "group": "H",
+   "parent": "H / Base",
+   "pivot": [
+    0,
+    0,
+    46
+   ],
+   "cell": 1.5,
+   "origin": [
+    -36,
+    -17,
+    29
+   ],
+   "size": [
+    50,
+    34,
+    82
+   ],
+   "count": 43269,
+   "strip": "H-Shoulder.png"
+  },
+  {
+   "name": "H / Boom",
+   "group": "H",
+   "parent": "H / Shoulder",
+   "pivot": [
+    -36,
+    0,
+    149
+   ],
+   "cell": 1.5,
+   "origin": [
+    -31,
+    -15,
+    92
+   ],
+   "size": [
+    101,
+    30,
+    47
+   ],
+   "count": 27452,
+   "strip": "H-Boom.png"
+  },
+  {
+   "name": "H / Wrist",
+   "group": "H",
+   "parent": "H / Boom",
+   "pivot": [
+    90,
+    0,
+    184
+   ],
+   "cell": 1.5,
+   "origin": [
+    47,
+    -13,
+    88
+   ],
+   "size": [
+    26,
+    26,
+    31
+   ],
+   "count": 7948,
+   "strip": "H-Wrist.png"
+  },
+  {
+   "name": "H / Finger -1",
+   "group": "H",
+   "parent": "H / Wrist",
+   "pivot": [
+    77,
+    0,
+    138
+   ],
+   "cell": 1.5,
+   "origin": [
+    37,
+    -10,
+    57
+   ],
+   "size": [
+    19,
+    20,
+    40
+   ],
+   "count": 2548,
+   "strip": "H-Finger_-1.png"
+  },
+  {
+   "name": "H / Finger 1",
+   "group": "H",
+   "parent": "H / Wrist",
+   "pivot": [
+    103,
+    0,
+    138
+   ],
+   "cell": 1.5,
+   "origin": [
+    64,
+    -10,
+    57
+   ],
+   "size": [
+    19,
+    20,
+    40
+   ],
+   "count": 2548,
+   "strip": "H-Finger_1.png"
+  },
+  {
+   "group": "V",
+   "name": "V",
+   "parent": null,
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "V / Hull",
+   "group": "V",
+   "parent": "V",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 1.5,
+   "origin": [
+    -76,
+    -88,
+    4
+   ],
+   "size": [
+    152,
+    174,
+    103
+   ],
+   "count": 836604,
+   "strip": "V-Hull.png"
+  },
+  {
+   "name": "V / Seat",
+   "group": "V",
+   "parent": "V / Hull",
+   "pivot": [
+    0,
+    33,
+    63
+   ],
+   "cell": 1.5,
+   "origin": [
+    -40,
+    -21,
+    37
+   ],
+   "size": [
+    80,
+    70,
+    100
+   ],
+   "count": 177552,
+   "strip": "V-Seat.png"
+  },
+  {
+   "name": "V / Dash",
+   "group": "V",
+   "parent": "V / Hull",
+   "pivot": [
+    0,
+    -85,
+    108
+   ],
+   "cell": 1.5,
+   "origin": [
+    -45,
+    -70,
+    69
+   ],
+   "size": [
+    90,
+    31,
+    47
+   ],
+   "count": 46570,
+   "strip": "V-Dash.png"
+  },
+  {
+   "name": "V / Yoke",
+   "group": "V",
+   "parent": "V / Dash",
+   "pivot": [
+    0,
+    -74,
+    124
+   ],
+   "cell": 1.5,
+   "origin": [
+    -23,
+    -53,
+    79
+   ],
+   "size": [
+    46,
+    28,
+    31
+   ],
+   "count": 4152,
+   "strip": "V-Yoke.png"
+  },
+  {
+   "name": "V / Vector jet -1",
+   "group": "V",
+   "parent": "V / Hull",
+   "pivot": [
+    -111,
+    12,
+    100
+   ],
+   "cell": 1.5,
+   "origin": [
+    -106,
+    -13,
+    12
+   ],
+   "size": [
+    41,
+    41,
+    79
+   ],
+   "count": 67022,
+   "strip": "V-Vector_jet_-1.png"
+  },
+  {
+   "name": "V / Vector jet 1",
+   "group": "V",
+   "parent": "V / Hull",
+   "pivot": [
+    111,
+    12,
+    100
+   ],
+   "cell": 1.5,
+   "origin": [
+    65,
+    -13,
+    12
+   ],
+   "size": [
+    41,
+    41,
+    79
+   ],
+   "count": 67022,
+   "strip": "V-Vector_jet_1.png"
+  },
+  {
+   "name": "V / Lift turbine",
+   "group": "V",
+   "parent": "V / Hull",
+   "pivot": [
+    0,
+    0,
+    9
+   ],
+   "cell": 1.5,
+   "origin": [
+    -29,
+    -29,
+    0
+   ],
+   "size": [
+    58,
+    58,
+    8
+   ],
+   "count": 11829,
+   "strip": "V-Lift_turbine.png"
+  },
+  {
+   "group": "F",
+   "name": "F",
+   "parent": null,
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "F / Stand",
+   "group": "F",
+   "parent": "F",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 1.5,
+   "origin": [
+    -73,
+    -37,
+    0
+   ],
+   "size": [
+    146,
+    74,
+    79
+   ],
+   "count": 280256,
+   "strip": "F-Stand.png"
+  },
+  {
+   "name": "F / Drawer",
+   "group": "F",
+   "parent": "F / Stand",
+   "pivot": [
+    0,
+    -46,
+    89
+   ],
+   "cell": 1.5,
+   "origin": [
+    -47,
+    -39,
+    52
+   ],
+   "size": [
+    94,
+    59,
+    15
+   ],
+   "count": 21774,
+   "strip": "F-Drawer.png"
+  },
+  {
+   "group": "GL",
+   "name": "GL",
+   "parent": null,
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "GL / Palm",
+   "group": "GL",
+   "parent": "GL",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 0.5,
+   "origin": [
+    -30,
+    -50,
+    -20
+   ],
+   "size": [
+    60,
+    70,
+    51
+   ],
+   "count": 91213,
+   "strip": "GL-Palm.png"
+  },
+  {
+   "name": "GL / Finger 0",
+   "group": "GL",
+   "parent": "GL / Palm",
+   "pivot": [
+    -10,
+    -16,
+    8
+   ],
+   "cell": 0.5,
+   "origin": [
+    -32,
+    -54,
+    5
+   ],
+   "size": [
+    21,
+    33,
+    37
+   ],
+   "count": 8757,
+   "strip": "GL-Finger_0.png"
+  },
+  {
+   "name": "GL / Finger 1",
+   "group": "GL",
+   "parent": "GL / Palm",
+   "pivot": [
+    -3,
+    -16,
+    8
+   ],
+   "cell": 0.5,
+   "origin": [
+    -16,
+    -57,
+    5
+   ],
+   "size": [
+    19,
+    36,
+    40
+   ],
+   "count": 9849,
+   "strip": "GL-Finger_1.png"
+  },
+  {
+   "name": "GL / Finger 2",
+   "group": "GL",
+   "parent": "GL / Palm",
+   "pivot": [
+    4,
+    -16,
+    8
+   ],
+   "cell": 0.5,
+   "origin": [
+    -1,
+    -54,
+    5
+   ],
+   "size": [
+    19,
+    33,
+    37
+   ],
+   "count": 8702,
+   "strip": "GL-Finger_2.png"
+  },
+  {
+   "name": "GL / Finger 3",
+   "group": "GL",
+   "parent": "GL / Palm",
+   "pivot": [
+    10.5,
+    -16,
+    8
+   ],
+   "cell": 0.5,
+   "origin": [
+    12,
+    -51,
+    5
+   ],
+   "size": [
+    21,
+    30,
+    35
+   ],
+   "count": 7668,
+   "strip": "GL-Finger_3.png"
+  },
+  {
+   "name": "GL / Thumb",
+   "group": "GL",
+   "parent": "GL / Palm",
+   "pivot": [
+    -11,
+    -7,
+    7
+   ],
+   "cell": 0.5,
+   "origin": [
+    -45,
+    -31,
+    3
+   ],
+   "size": [
+    38,
+    30,
+    52
+   ],
+   "count": 20955,
+   "strip": "GL-Thumb.png"
+  },
+  {
+   "group": "GR",
+   "name": "GR",
+   "parent": null,
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "GR / Palm",
+   "group": "GR",
+   "parent": "GR",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 0.5,
+   "origin": [
+    -31,
+    -40,
+    -27
+   ],
+   "size": [
+    53,
+    62,
+    58
+   ],
+   "count": 78872,
+   "strip": "GR-Palm.png"
+  },
+  {
+   "name": "GR / Finger 0",
+   "group": "GR",
+   "parent": "GR / Palm",
+   "pivot": [
+    -10,
+    -12,
+    -10.4
+   ],
+   "cell": 0.5,
+   "origin": [
+    -30,
+    -62,
+    -31
+   ],
+   "size": [
+    55,
+    48,
+    18
+   ],
+   "count": 15750,
+   "strip": "GR-Finger_0.png"
+  },
+  {
+   "name": "GR / Finger 1",
+   "group": "GR",
+   "parent": "GR / Palm",
+   "pivot": [
+    -10,
+    -12,
+    -3.25
+   ],
+   "cell": 0.5,
+   "origin": [
+    -31,
+    -63,
+    -17
+   ],
+   "size": [
+    57,
+    50,
+    19
+   ],
+   "count": 18703,
+   "strip": "GR-Finger_1.png"
+  },
+  {
+   "name": "GR / Finger 2",
+   "group": "GR",
+   "parent": "GR / Palm",
+   "pivot": [
+    -10,
+    -12,
+    4
+   ],
+   "cell": 0.5,
+   "origin": [
+    -30,
+    -62,
+    -3
+   ],
+   "size": [
+    56,
+    48,
+    20
+   ],
+   "count": 18242,
+   "strip": "GR-Finger_2.png"
+  },
+  {
+   "name": "GR / Finger 3",
+   "group": "GR",
+   "parent": "GR / Palm",
+   "pivot": [
+    -10,
+    -12,
+    10.7
+   ],
+   "cell": 0.5,
+   "origin": [
+    -30,
+    -62,
+    12
+   ],
+   "size": [
+    55,
+    48,
+    17
+   ],
+   "count": 15536,
+   "strip": "GR-Finger_3.png"
+  },
+  {
+   "name": "GR / Thumb",
+   "group": "GR",
+   "parent": "GR / Palm",
+   "pivot": [
+    4,
+    -7,
+    7
+   ],
+   "cell": 0.5,
+   "origin": [
+    -6,
+    -70,
+    -8
+   ],
+   "size": [
+    43,
+    74,
+    36
+   ],
+   "count": 33140,
+   "strip": "GR-Thumb.png"
+  }
+ ],
+ "groups": [
+  {
+   "id": "E1",
+   "label": "Ruby",
+   "pivot": [
+    0,
+    0,
+    12
+   ],
+   "cell": 0.5,
+   "desc": "Octagonal cut"
+  },
+  {
+   "id": "E2",
+   "label": "Sapphire",
+   "pivot": [
+    0,
+    0,
+    12
+   ],
+   "cell": 0.5,
+   "desc": "Octagonal cut"
+  },
+  {
+   "id": "E3",
+   "label": "Emerald",
+   "pivot": [
+    0,
+    0,
+    12
+   ],
+   "cell": 0.5,
+   "desc": "Octagonal cut"
+  },
+  {
+   "id": "E4",
+   "label": "Sun",
+   "pivot": [
+    0,
+    0,
+    12
+   ],
+   "cell": 0.5,
+   "desc": "Octagonal cut"
+  },
+  {
+   "id": "E5",
+   "label": "Frost",
+   "pivot": [
+    0,
+    0,
+    12
+   ],
+   "cell": 0.5,
+   "desc": "Octagonal cut"
+  },
+  {
+   "id": "E6",
+   "label": "Amethyst",
+   "pivot": [
+    0,
+    0,
+    12
+   ],
+   "cell": 0.5,
+   "desc": "Octagonal cut"
+  },
+  {
+   "id": "E7",
+   "label": "Silver",
+   "pivot": [
+    0,
+    0,
+    12
+   ],
+   "cell": 0.5,
+   "desc": "Octagonal cut"
+  },
+  {
+   "id": "J",
+   "label": "Gerald\u2019s diary",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 0.5,
+   "desc": "Opening cover and loose page"
+  },
+  {
+   "id": "R",
+   "label": "Override remote",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 0.5,
+   "desc": "Spring plunger and telescoping antenna"
+  },
+  {
+   "id": "W",
+   "label": "Service wrench",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 0.5,
+   "desc": "Insulated grip and sliding jaw"
+  },
+  {
+   "id": "Q",
+   "label": "Signal tracker",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 0.5,
+   "desc": "Sweeping dial and folding aerial"
+  },
+  {
+   "id": "B",
+   "label": "Alarm beacon",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 1,
+   "desc": "Revolving flashes"
+  },
+  {
+   "id": "C",
+   "label": "Transit case",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 1,
+   "desc": "Hinged lid, captive latches and carry bar"
+  },
+  {
+   "id": "D",
+   "label": "Emerald array",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 1.5,
+   "desc": "Seven independent lifters, split ring and ignition spindle"
+  },
+  {
+   "id": "T",
+   "label": "Orbital terminal",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 1.5,
+   "desc": "Tracking display, keyboard and flight lever"
+  },
+  {
+   "id": "P",
+   "label": "Plasma condenser",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 1.5,
+   "desc": "Pump block with removable cell and pressure gauge"
+  },
+  {
+   "id": "L",
+   "label": "Power umbilical",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 1.5,
+   "desc": "Paired flexible lines with quick release collars"
+  },
+  {
+   "id": "A",
+   "label": "Orbital cannon",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 2,
+   "desc": "Traverse, elevation and barrel recoil"
+  },
+  {
+   "id": "H",
+   "label": "Service manipulator",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 1.5,
+   "desc": "Swiveling pedestal with elbow, wrist and two moving jaws"
+  },
+  {
+   "id": "V",
+   "label": "Command skiff",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 1.5,
+   "desc": "Open flight deck with yoke, seat, twin vector jets and underside fan"
+  },
+  {
+   "id": "F",
+   "label": "Maintenance bench",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 1.5,
+   "desc": "Magnetic work surface and sliding tool drawer"
+  },
+  {
+   "id": "GL",
+   "label": "Cradle glove",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 0.5,
+   "desc": ""
+  },
+  {
+   "id": "GR",
+   "label": "Tool glove",
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "cell": 0.5,
+   "desc": ""
+  }
+ ]
+}

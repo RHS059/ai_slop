@@ -1,0 +1,57 @@
+{
+  "id": "E01",
+  "title": "Sonic Gives Your Trap One Star",
+  "fps": 60,
+  "duration": 45,
+  "frames": 2700,
+  "beats": [
+    {
+      "start": 0,
+      "end": 4,
+      "text": "You’re Dr. Eggman. Sonic just gave your death trap one star.",
+      "action": "Open on Sonic’s thumb hitting one gold star. Eggman’s grin drops in the reflection."
+    },
+    {
+      "start": 4,
+      "end": 10,
+      "text": "He’s still in the cage. You lean in. He points to the review. “Too short.”",
+      "action": "Rack focus through the bars to TOO SHORT. The seat belt clicks open."
+    },
+    {
+      "start": 10,
+      "end": 16,
+      "text": "You could leave him there. Instead, you get a pencil. “How much longer?”",
+      "action": "Plant both boots. Lower the key, flip over the blueprint and start taking notes."
+    },
+    {
+      "start": 16,
+      "end": 22,
+      "text": "He wants a second loop. You give him three, a tunnel and a gift shop.",
+      "action": "Trace three loops. Cut through a dark tunnel to a souvenir mug hitting the counter."
+    },
+    {
+      "start": 22,
+      "end": 28,
+      "text": "You strap him in yourself. This time you hear screaming. Beautiful, terrified screaming.",
+      "action": "Tug the belt twice. Let the scream rise as the car drops out of sight."
+    },
+    {
+      "start": 28,
+      "end": 34,
+      "text": "Then the car rolls in. He’s waving both arms. “Can my friends come?”",
+      "action": "Car brakes. Reveal a delighted Sonic, then a line of raised hands behind him."
+    },
+    {
+      "start": 34,
+      "end": 40,
+      "text": "By sunset, you’ve sold two hundred tickets. Finally, another review. Five stars!",
+      "action": "Stamp tickets to the beat. A receipt slides out. Fill all five stars in sequence."
+    },
+    {
+      "start": 40,
+      "end": 45,
+      "text": "For the ride. The little box marked “staff”? Still one.",
+      "action": "Tilt down to STAFF. Match his jab at the single star to the opening frame."
+    }
+  ]
+}

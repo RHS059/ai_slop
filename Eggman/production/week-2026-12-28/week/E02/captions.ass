@@ -1,0 +1,51 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.20,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}YOU’RE DR. EGGMAN.
+Dialogue: 0,0:00:01.46,0:00:02.11,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}{\c&H004BD9FF&}METAL{\c&H00FFFFFF&} {\c&H004BD9FF&}SONIC{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.11,0:00:02.68,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}BRAKES AN INCH
+Dialogue: 0,0:00:02.68,0:00:03.73,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}FROM VICTORY.
+Dialogue: 0,0:00:04.05,0:00:05.11,Town,,0,0,0,,{\an5\pos(511,1448)\fs66}{\c&H004BD9FF&}SONIC{\c&H00FFFFFF&}’S MILES BEHIND.
+Dialogue: 0,0:00:05.11,0:00:05.85,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU PUSH
+Dialogue: 0,0:00:06.31,0:00:07.71,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE THROTTLE.
+Dialogue: 0,0:00:07.71,0:00:08.30,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}METAL{\c&H00FFFFFF&} PUSHES
+Dialogue: 0,0:00:08.30,0:00:09.76,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IT {\c&H004BD9FF&}RIGHT{\c&H00FFFFFF&} BACK.
+Dialogue: 0,0:00:10.18,0:00:10.51,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU CHECK
+Dialogue: 0,0:00:10.51,0:00:11.30,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HIS ENGINE.
+Dialogue: 0,0:00:11.30,0:00:12.08,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}PERFECT.
+Dialogue: 0,0:00:12.08,0:00:12.95,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HIS BATTERY?
+Dialogue: 0,0:00:13.20,0:00:13.73,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}FULL.
+Dialogue: 0,0:00:14.26,0:00:14.65,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THEN HE POINTS
+Dialogue: 0,0:00:14.65,0:00:15.85,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}TO YOUR ORDERS.
+Dialogue: 0,0:00:16.36,0:00:17.28,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}“BEAT {\c&H004BD9FF&}SONIC{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:17.58,0:00:18.81,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}RETURN TO STORAGE.”
+Dialogue: 0,0:00:18.81,0:00:19.20,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU’D ALREADY
+Dialogue: 0,0:00:19.83,0:00:20.80,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HUNG UP HIS
+Dialogue: 0,0:00:20.80,0:00:21.73,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}DUST COVER.
+Dialogue: 0,0:00:22.16,0:00:22.58,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}NOW YOU
+Dialogue: 0,0:00:22.58,0:00:23.81,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HEAR SNEAKERS.
+Dialogue: 0,0:00:23.81,0:00:24.83,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ANY SECOND,
+Dialogue: 0,0:00:24.83,0:00:25.43,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOUR GREATEST
+Dialogue: 0,0:00:25.43,0:00:26.43,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}INVENTION IS ABOUT
+Dialogue: 0,0:00:26.43,0:00:27.78,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}TO THROW THE RACE.
+Dialogue: 0,0:00:28.25,0:00:29.31,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU GRAB A MARKER.
+Dialogue: 0,0:00:29.58,0:00:31.00,Town,,0,0,0,,{\an5\pos(511,1448)\fs65}CROSS OUT “STORAGE.”
+Dialogue: 0,0:00:31.00,0:00:32.51,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}WRITE, “PREPARE
+Dialogue: 0,0:00:32.51,0:00:33.71,Town,,0,0,0,,{\an5\pos(511,1448)\fs60}FOR TOMORROW’S RACE.”
+Dialogue: 0,0:00:34.13,0:00:34.88,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}ONE{\c&H00FFFFFF&} STEP.
+Dialogue: 0,0:00:34.88,0:00:36.16,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HE {\c&H004BD9FF&}WINS{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:36.16,0:00:37.63,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU HOLD UP
+Dialogue: 0,0:00:37.63,0:00:38.66,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}A FINGER.
+Dialogue: 0,0:00:38.66,0:00:39.66,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}“BEST OF {\c&H004BD9FF&}THREE{\c&H00FFFFFF&}?”
+Dialogue: 0,0:00:40.51,0:00:41.08,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}{\c&H004BD9FF&}METAL{\c&H00FFFFFF&} TAKES
+Dialogue: 0,0:00:41.08,0:00:41.88,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THE MARKER.
+Dialogue: 0,0:00:42.26,0:00:42.90,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}HE DRAWS
+Dialogue: 0,0:00:42.90,0:00:44.21,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}AN INFINITY {\c&H004BD9FF&}SIGN{\c&H00FFFFFF&}.

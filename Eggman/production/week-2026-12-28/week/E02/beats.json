@@ -1,0 +1,57 @@
+{
+  "id": "E02",
+  "title": "Metal Sonic Refuses to Win",
+  "fps": 60,
+  "duration": 45,
+  "frames": 2700,
+  "beats": [
+    {
+      "start": 0,
+      "end": 4,
+      "text": "You’re Dr. Eggman. Metal Sonic brakes an inch from victory.",
+      "action": "Open on hot skid marks ending a fingertip from the tape. Hold the gap."
+    },
+    {
+      "start": 4,
+      "end": 10,
+      "text": "Sonic’s miles behind. You push the throttle. Metal pushes it right back.",
+      "action": "Cut from a tiny blue speck on the monitor to the lever shoving Eggman’s hand off."
+    },
+    {
+      "start": 10,
+      "end": 16,
+      "text": "You check his engine. Perfect. His battery? Full. Then he points to your orders.",
+      "action": "Cut from twin green gauges to Metal pointing at the orders on his pit board."
+    },
+    {
+      "start": 16,
+      "end": 22,
+      "text": "“Beat Sonic. Return to storage.” You’d already hung up his dust cover.",
+      "action": "Underline STORAGE. Match Metal’s silhouette to the empty hanging cover."
+    },
+    {
+      "start": 22,
+      "end": 28,
+      "text": "Now you hear sneakers. Any second, your greatest invention is about to throw the race.",
+      "action": "Close the gap behind him. Keep the tape taut. Let sneaker strikes get louder."
+    },
+    {
+      "start": 28,
+      "end": 34,
+      "text": "You grab a marker. Cross out “storage.” Write, “Prepare for tomorrow’s race.”",
+      "action": "Scratch out the last line on the pit board. Metal turns his head to read it."
+    },
+    {
+      "start": 34,
+      "end": 40,
+      "text": "One step. He wins. You hold up a finger. “Best of three?”",
+      "action": "His toe tears the tape just ahead of Sonic. Cut the crowd for the offer."
+    },
+    {
+      "start": 40,
+      "end": 45,
+      "text": "Metal takes the marker. He draws an infinity sign.",
+      "action": "Follow the two loops in ink. Metal and Sonic toe the line again."
+    }
+  ]
+}

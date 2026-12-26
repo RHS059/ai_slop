@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.13,0:00:01.83,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}YOU’RE DR. EGGMAN.
+Dialogue: 0,0:00:01.83,0:00:02.50,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}IT’S BEEN {\c&H004BD9FF&}MIDNIGHT{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.50,0:00:04.05,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}FOR ELEVEN MINUTES.
+Dialogue: 0,0:00:04.05,0:00:04.98,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU ASKED {\c&H004BD9FF&}SHADOW{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.98,0:00:06.48,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}TO FREEZE {\c&H004BD9FF&}TIME{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.48,0:00:07.31,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}FOR {\c&H004BD9FF&}ONE{\c&H00FFFFFF&} PERFECT
+Dialogue: 0,0:00:07.31,0:00:08.23,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}PICTURE.
+Dialogue: 0,0:00:08.63,0:00:09.76,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}BIG MISTAKE.
+Dialogue: 0,0:00:10.13,0:00:11.08,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HE KEPT YOU
+Dialogue: 0,0:00:11.08,0:00:12.26,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}MOVING TO WORK
+Dialogue: 0,0:00:12.61,0:00:13.48,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE CAMERA.
+Dialogue: 0,0:00:13.48,0:00:14.56,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}NOW HE’S INSPECTING
+Dialogue: 0,0:00:14.56,0:00:16.03,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}EVERY FACE.
+Dialogue: 0,0:00:16.03,0:00:17.41,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}SONIC{\c&H00FFFFFF&}’S BLINKING.
+Dialogue: 0,0:00:17.41,0:00:18.30,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}TAILS HAS {\c&H004BD9FF&}CAKE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.30,0:00:19.35,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ON HIS NOSE.
+Dialogue: 0,0:00:19.61,0:00:20.61,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU FIX BOTH
+Dialogue: 0,0:00:20.61,0:00:21.86,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}WITH SUNGLASSES.
+Dialogue: 0,0:00:22.20,0:00:23.21,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU TRY AGAIN.
+Dialogue: 0,0:00:23.51,0:00:24.26,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}SHADOW{\c&H00FFFFFF&} SHAKES
+Dialogue: 0,0:00:24.26,0:00:25.05,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HIS HEAD.
+Dialogue: 0,0:00:25.93,0:00:26.65,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}“THERE’S STILL
+Dialogue: 0,0:00:26.65,0:00:27.73,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SOMEBODY {\c&H004BD9FF&}MISSING{\c&H00FFFFFF&}.”
+Dialogue: 0,0:00:28.26,0:00:29.68,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU COUNT TWICE.
+Dialogue: 0,0:00:30.11,0:00:31.31,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THEN HE TAKES
+Dialogue: 0,0:00:31.31,0:00:32.36,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE CAMERA OUT
+Dialogue: 0,0:00:32.36,0:00:33.56,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}OF YOUR HANDS.
+Dialogue: 0,0:00:34.08,0:00:35.18,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HE SETS THE TIMER
+Dialogue: 0,0:00:35.18,0:00:35.78,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}AND MAKES
+Dialogue: 0,0:00:35.78,0:00:36.96,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ROOM FOR YOU.
+Dialogue: 0,0:00:38.45,0:00:38.66,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}NOBODY’S EVER
+Dialogue: 0,0:00:38.66,0:00:39.73,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}DONE THAT.
+Dialogue: 0,0:00:40.06,0:00:40.91,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}{\c&H004BD9FF&}TIME{\c&H00FFFFFF&} STARTS.
+Dialogue: 0,0:00:40.91,0:00:41.58,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}FLASH.
+Dialogue: 0,0:00:41.58,0:00:42.66,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}IT’S PERFECT.
+Dialogue: 0,0:00:43.00,0:00:43.21,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}EXCEPT NOW
+Dialogue: 0,0:00:43.21,0:00:44.28,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}YOU’RE BLINKING.

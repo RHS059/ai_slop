@@ -1,0 +1,57 @@
+{
+  "id": "E06",
+  "title": "Tails Found a Loose Screw",
+  "fps": 60,
+  "duration": 45,
+  "frames": 2700,
+  "beats": [
+    {
+      "start": 0,
+      "end": 4,
+      "text": "You’re Dr. Eggman. Tails just picked up a screw under your mech.",
+      "action": "Open low. A shiny screw rolls from beneath the machine into Tails’ glove."
+    },
+    {
+      "start": 4,
+      "end": 10,
+      "text": "He holds it up. “You sure you want to take off?”",
+      "action": "Let the engines flare, then cough out. Eggman glances from the screw to the wing."
+    },
+    {
+      "start": 10,
+      "end": 16,
+      "text": "Of course you’re sure. You built every inch of this magnificent machine.",
+      "action": "Pat the red hull with pride. Linger on a hairline seam by the engine."
+    },
+    {
+      "start": 16,
+      "end": 22,
+      "text": "Still, you check the wing. Then the engine. Then the other wing.",
+      "action": "Ratchet left, down and right. Tails quietly pulls up a folding chair."
+    },
+    {
+      "start": 22,
+      "end": 28,
+      "text": "Three hours later, the entire mech is arranged alphabetically on the runway.",
+      "action": "Cut to neat rows of parts. Track from AXLE to WING. One cup holds every screw."
+    },
+    {
+      "start": 28,
+      "end": 34,
+      "text": "You count every screw on the plans. Twice. You’ve got one extra.",
+      "action": "Pair the screws with circles on the blueprint. Leave one gleaming in the cup."
+    },
+    {
+      "start": 34,
+      "end": 40,
+      "text": "Tails points behind you. “Doctor, did you check your chair?”",
+      "action": "Follow his finger to Eggman’s rolling workshop chair. One caster wobbles."
+    },
+    {
+      "start": 40,
+      "end": 45,
+      "text": "You sit down. Four wheels go east. You go west.",
+      "action": "Send the wheels right and Eggman left. Roll the spare screw back into frame."
+    }
+  ]
+}

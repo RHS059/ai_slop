@@ -1,0 +1,57 @@
+{
+  "id": "E04",
+  "title": "Shadow Stops New Year’s Eve",
+  "fps": 60,
+  "duration": 45,
+  "frames": 2700,
+  "beats": [
+    {
+      "start": 0,
+      "end": 4,
+      "text": "You’re Dr. Eggman. It’s been midnight for eleven minutes.",
+      "action": "Open on a frozen firework. Beside it, a timer in Eggman’s hand hits eleven minutes."
+    },
+    {
+      "start": 4,
+      "end": 10,
+      "text": "You asked Shadow to freeze time for one perfect picture. Big mistake.",
+      "action": "Flash back to the shutter timer. Shadow lifts an Emerald. Even the confetti stops."
+    },
+    {
+      "start": 10,
+      "end": 16,
+      "text": "He kept you moving to work the camera. Now he’s inspecting every face.",
+      "action": "Track Shadow from the lens to the lineup. Only his feet and Eggman’s hands move."
+    },
+    {
+      "start": 16,
+      "end": 22,
+      "text": "Sonic’s blinking. Tails has cake on his nose. You fix both with sunglasses.",
+      "action": "Slide shades over Sonic’s closed eyes. Use the second pair to hide the icing."
+    },
+    {
+      "start": 22,
+      "end": 28,
+      "text": "You try again. Shadow shakes his head. “There’s still somebody missing.”",
+      "action": "Tap the shutter. Shadow points past the lens. The clock stays pinned at twelve."
+    },
+    {
+      "start": 28,
+      "end": 34,
+      "text": "You count twice. Then he takes the camera out of your hands.",
+      "action": "Count the heads with a gloved finger. Pass the camera across the frame."
+    },
+    {
+      "start": 34,
+      "end": 40,
+      "text": "He sets the timer and makes room for you. Nobody’s ever done that.",
+      "action": "Place the camera on the rail. Shadow steps aside. Eggman smooths his jacket."
+    },
+    {
+      "start": 40,
+      "end": 45,
+      "text": "Time starts. Flash. It’s perfect. Except now you’re blinking.",
+      "action": "Release the confetti. Hold the photo. Close on shut eyes behind tilted glasses."
+    }
+  ]
+}

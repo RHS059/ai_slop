@@ -1,0 +1,57 @@
+{
+  "id": "E07",
+  "title": "Sage Won’t Delete Your Worst Defeat",
+  "fps": 60,
+  "duration": 45,
+  "frames": 2700,
+  "beats": [
+    {
+      "start": 0,
+      "end": 4,
+      "text": "You’re Dr. Eggman. Sage refuses to erase your most embarrassing defeat.",
+      "action": "Open on DELETE beneath a soaked Eggman. Sage slides a window over the button."
+    },
+    {
+      "start": 4,
+      "end": 10,
+      "text": "You try again. She makes a backup. Then a backup of the backup.",
+      "action": "Duplicate the file twice beneath his tapping finger. Let the last copy squeak."
+    },
+    {
+      "start": 10,
+      "end": 16,
+      "text": "It’s the day Sonic wrecked your flagship. You escaped in an inflatable duck.",
+      "action": "Open the file. A bright yellow duck drifts out of the smoke with Eggman aboard."
+    },
+    {
+      "start": 16,
+      "end": 22,
+      "text": "“That duck was regulation size.” Sage rewinds six seconds.",
+      "action": "Hold Eggman’s offended stare. Pull the duck backward past the smoking rail."
+    },
+    {
+      "start": 22,
+      "end": 28,
+      "text": "There’s one waterproof case. You’ve got your blueprints in one hand. Her drive in the other.",
+      "action": "Frame both hands above the open case. Match the drive’s red light to Sage’s eyes."
+    },
+    {
+      "start": 28,
+      "end": 34,
+      "text": "You drop twenty years of work into the sea. You save her.",
+      "action": "Let the drawings fan out over the water. Click the lid shut around the drive."
+    },
+    {
+      "start": 34,
+      "end": 40,
+      "text": "She’s watched that part four hundred times. You take your hand off Delete.",
+      "action": "Show the replay count. Release the mouse. Let the projector hum through a pause."
+    },
+    {
+      "start": 40,
+      "end": 45,
+      "text": "You make a new folder. “Wins.” And put the duck in it.",
+      "action": "Drag the clip into WINS. Leave the duck thumbnail in view for one soft squeak."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+__pycache__/
+*.so
+*.pyc
+*.blend1
+.venv/
+week/_egg/*/layers/*.png
+week/_egg/props/actor/*.png
+week/_egg/*/review/
+week/_egg/*/out/
+week/_egg/*-qa.jpg
+week/E*/render/
+week/E*/mix.wav
+week/E*/*.mp4

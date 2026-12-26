@@ -1,0 +1,52 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.16,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}YOU’RE DR. EGGMAN.
+Dialogue: 0,0:00:01.16,0:00:01.86,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}{\c&H004BD9FF&}SONIC{\c&H00FFFFFF&} JUST
+Dialogue: 0,0:00:01.86,0:00:02.76,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}GAVE YOUR DEATH
+Dialogue: 0,0:00:02.76,0:00:03.70,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}{\c&H004BD9FF&}TRAP{\c&H00FFFFFF&} {\c&H004BD9FF&}ONE{\c&H00FFFFFF&} {\c&H004BD9FF&}STAR{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:04.13,0:00:04.48,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HE’S STILL
+Dialogue: 0,0:00:04.48,0:00:05.60,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IN THE CAGE.
+Dialogue: 0,0:00:05.60,0:00:07.03,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU LEAN IN.
+Dialogue: 0,0:00:07.03,0:00:07.26,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HE POINTS
+Dialogue: 0,0:00:07.26,0:00:08.95,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}TO THE REVIEW.
+Dialogue: 0,0:00:08.95,0:00:09.73,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}“TOO SHORT.”
+Dialogue: 0,0:00:10.06,0:00:10.91,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU COULD LEAVE
+Dialogue: 0,0:00:10.91,0:00:12.15,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HIM THERE.
+Dialogue: 0,0:00:12.15,0:00:13.18,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}INSTEAD, YOU
+Dialogue: 0,0:00:13.18,0:00:14.58,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}GET A PENCIL.
+Dialogue: 0,0:00:14.58,0:00:15.68,Town,,0,0,0,,{\an5\pos(511,1448)\fs67}“HOW MUCH LONGER?”
+Dialogue: 0,0:00:16.15,0:00:16.81,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HE WANTS
+Dialogue: 0,0:00:16.81,0:00:17.85,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}A SECOND LOOP.
+Dialogue: 0,0:00:18.13,0:00:18.88,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU GIVE HIM
+Dialogue: 0,0:00:18.88,0:00:20.48,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}THREE{\c&H00FFFFFF&}, A TUNNEL
+Dialogue: 0,0:00:20.48,0:00:21.68,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}AND A GIFT SHOP.
+Dialogue: 0,0:00:22.10,0:00:22.88,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU STRAP HIM
+Dialogue: 0,0:00:22.88,0:00:23.70,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IN YOURSELF.
+Dialogue: 0,0:00:23.70,0:00:24.66,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THIS {\c&H004BD9FF&}TIME{\c&H00FFFFFF&} YOU
+Dialogue: 0,0:00:24.66,0:00:25.35,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HEAR SCREAMING.
+Dialogue: 0,0:00:25.35,0:00:26.61,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}BEAUTIFUL,
+Dialogue: 0,0:00:26.61,0:00:27.73,Town,,0,0,0,,{\an5\pos(511,1448)\fs67}TERRIFIED SCREAMING.
+Dialogue: 0,0:00:28.06,0:00:29.15,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THEN THE {\c&H004BD9FF&}CAR{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.15,0:00:30.10,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ROLLS IN.
+Dialogue: 0,0:00:30.10,0:00:30.68,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HE’S WAVING
+Dialogue: 0,0:00:30.68,0:00:32.11,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}BOTH ARMS.
+Dialogue: 0,0:00:32.11,0:00:33.66,Town,,0,0,0,,{\an5\pos(511,1448)\fs59}“CAN MY FRIENDS COME?”
+Dialogue: 0,0:00:34.03,0:00:34.91,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}BY {\c&H004BD9FF&}SUNSET{\c&H00FFFFFF&},
+Dialogue: 0,0:00:34.91,0:00:35.63,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU’VE SOLD {\c&H004BD9FF&}TWO{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.63,0:00:36.81,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HUNDRED TICKETS.
+Dialogue: 0,0:00:36.81,0:00:37.71,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}FINALLY,
+Dialogue: 0,0:00:37.71,0:00:38.73,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ANOTHER REVIEW.
+Dialogue: 0,0:00:38.73,0:00:39.78,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}FIVE {\c&H004BD9FF&}STARS{\c&H00FFFFFF&}!
+Dialogue: 0,0:00:40.03,0:00:41.28,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}FOR THE RIDE.
+Dialogue: 0,0:00:41.28,0:00:41.93,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THE LITTLE {\c&H004BD9FF&}BOX{\c&H00FFFFFF&}
+Dialogue: 0,0:00:41.93,0:00:43.21,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}MARKED “STAFF”?
+Dialogue: 0,0:00:43.51,0:00:44.31,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}STILL {\c&H004BD9FF&}ONE{\c&H00FFFFFF&}.

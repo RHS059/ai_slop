@@ -1,0 +1,49 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.43,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}YOU’RE DR. EGGMAN.
+Dialogue: 0,0:00:01.43,0:00:01.83,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}SAGE REFUSES
+Dialogue: 0,0:00:01.83,0:00:02.86,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}TO ERASE YOUR MOST
+Dialogue: 0,0:00:02.86,0:00:04.13,Town,,0,0,0,,{\an5\pos(511,1544)\fs65}EMBARRASSING DEFEAT.
+Dialogue: 0,0:00:04.13,0:00:05.48,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU TRY AGAIN.
+Dialogue: 0,0:00:05.48,0:00:07.20,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SHE MAKES A BACKUP.
+Dialogue: 0,0:00:07.20,0:00:08.13,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THEN A BACKUP
+Dialogue: 0,0:00:08.13,0:00:09.73,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}OF THE BACKUP.
+Dialogue: 0,0:00:10.41,0:00:11.23,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IT’S THE DAY
+Dialogue: 0,0:00:11.23,0:00:11.96,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}SONIC{\c&H00FFFFFF&} WRECKED
+Dialogue: 0,0:00:11.96,0:00:13.48,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOUR FLAGSHIP.
+Dialogue: 0,0:00:13.48,0:00:14.20,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU ESCAPED
+Dialogue: 0,0:00:14.20,0:00:15.93,Town,,0,0,0,,{\an5\pos(511,1448)\fs63}IN AN INFLATABLE {\c&H004BD9FF&}DUCK{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:16.31,0:00:17.60,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}“THAT {\c&H004BD9FF&}DUCK{\c&H00FFFFFF&} WAS
+Dialogue: 0,0:00:17.60,0:00:18.98,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}REGULATION SIZE.”
+Dialogue: 0,0:00:19.40,0:00:20.41,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SAGE REWINDS
+Dialogue: 0,0:00:20.41,0:00:21.80,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SIX SECONDS.
+Dialogue: 0,0:00:22.13,0:00:22.88,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THERE’S {\c&H004BD9FF&}ONE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.88,0:00:23.86,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}WATERPROOF CASE.
+Dialogue: 0,0:00:23.86,0:00:24.46,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU’VE GOT
+Dialogue: 0,0:00:24.46,0:00:25.20,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOUR BLUEPRINTS
+Dialogue: 0,0:00:25.20,0:00:26.16,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IN {\c&H004BD9FF&}ONE{\c&H00FFFFFF&} HAND.
+Dialogue: 0,0:00:26.16,0:00:26.65,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HER DRIVE
+Dialogue: 0,0:00:26.65,0:00:27.83,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IN THE OTHER.
+Dialogue: 0,0:00:28.58,0:00:29.36,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU DROP TWENTY
+Dialogue: 0,0:00:29.36,0:00:30.16,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YEARS OF WORK
+Dialogue: 0,0:00:30.16,0:00:31.20,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}INTO THE SEA.
+Dialogue: 0,0:00:31.58,0:00:32.66,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU SAVE HER.
+Dialogue: 0,0:00:34.06,0:00:34.81,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}SHE’S WATCHED
+Dialogue: 0,0:00:34.81,0:00:35.98,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THAT PART {\c&H004BD9FF&}FOUR{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.98,0:00:36.90,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HUNDRED TIMES.
+Dialogue: 0,0:00:37.65,0:00:38.81,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU TAKE YOUR HAND
+Dialogue: 0,0:00:38.81,0:00:39.83,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}OFF DELETE.
+Dialogue: 0,0:00:40.21,0:00:40.78,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}YOU MAKE
+Dialogue: 0,0:00:40.78,0:00:41.58,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}A {\c&H004BD9FF&}NEW{\c&H00FFFFFF&} FOLDER.
+Dialogue: 0,0:00:41.58,0:00:42.11,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}“{\c&H004BD9FF&}WINS{\c&H00FFFFFF&}.”
+Dialogue: 0,0:00:42.11,0:00:42.55,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}AND PUT
+Dialogue: 0,0:00:43.03,0:00:44.31,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}THE {\c&H004BD9FF&}DUCK{\c&H00FFFFFF&} IN IT.

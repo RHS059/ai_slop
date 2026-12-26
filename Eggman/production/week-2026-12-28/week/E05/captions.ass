@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.08,0:00:01.41,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}YOU’RE DR. EGGMAN.
+Dialogue: 0,0:00:01.41,0:00:01.83,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}YOUR ENTIRE
+Dialogue: 0,0:00:01.83,0:00:02.76,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}ARMY JUST HANDED
+Dialogue: 0,0:00:02.76,0:00:04.06,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}IN ITS NOTICE.
+Dialogue: 0,0:00:04.06,0:00:04.63,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THEIR {\c&H004BD9FF&}NEW{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.63,0:00:06.06,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YEAR’S RESOLUTION?
+Dialogue: 0,0:00:06.06,0:00:07.46,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}FIND A JOB WHERE
+Dialogue: 0,0:00:07.46,0:00:08.53,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}SONIC{\c&H00FFFFFF&} WON’T
+Dialogue: 0,0:00:08.53,0:00:09.78,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}PUNCH THEM.
+Dialogue: 0,0:00:10.16,0:00:11.46,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU LAUGH.
+Dialogue: 0,0:00:11.46,0:00:13.05,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}WHO’S GOING TO HIRE
+Dialogue: 0,0:00:13.05,0:00:14.28,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}A CRAB WITH {\c&H004BD9FF&}TWO{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.28,0:00:15.78,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}ENORMOUS CLAWS?
+Dialogue: 0,0:00:16.20,0:00:17.00,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}BY LUNCH HE’S
+Dialogue: 0,0:00:17.00,0:00:18.13,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}CUTTING RIBBONS
+Dialogue: 0,0:00:18.13,0:00:19.43,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}AT GRAND OPENINGS.
+Dialogue: 0,0:00:19.43,0:00:20.51,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}HE’S BOOKED
+Dialogue: 0,0:00:20.51,0:00:21.73,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THROUGH JUNE.
+Dialogue: 0,0:00:22.08,0:00:23.01,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE FLYING ONES
+Dialogue: 0,0:00:23.01,0:00:24.48,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}DELIVER PIZZA.
+Dialogue: 0,0:00:24.48,0:00:25.38,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}EVEN YOUR WRECKING
+Dialogue: 0,0:00:25.38,0:00:26.66,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}BALL GOT A JOB
+Dialogue: 0,0:00:26.66,0:00:27.75,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IN DEMOLITION.
+Dialogue: 0,0:00:28.28,0:00:29.60,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}MEANWHILE, YOU’RE
+Dialogue: 0,0:00:29.60,0:00:31.31,Town,,0,0,0,,{\an5\pos(511,1448)\fs67}TRYING TO OPEN A JAR.
+Dialogue: 0,0:00:31.61,0:00:32.28,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IT’S BEEN
+Dialogue: 0,0:00:32.28,0:00:33.48,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}FORTY MINUTES.
+Dialogue: 0,0:00:34.05,0:00:36.35,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU CALL THE CRAB.
+Dialogue: 0,0:00:36.35,0:00:37.80,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}“HOW MUCH FOR {\c&H004BD9FF&}ONE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:37.80,0:00:39.43,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}MORE OPENING?”
+Dialogue: 0,0:00:40.11,0:00:41.66,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}HE CHARGES DOUBLE.
+Dialogue: 0,0:00:41.66,0:00:42.78,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}APPARENTLY, IT’S
+Dialogue: 0,0:00:43.10,0:00:44.23,Town,,0,0,0,,{\an5\pos(511,1544)\fs68}A HOLIDAY.
