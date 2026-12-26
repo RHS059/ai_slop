@@ -1,0 +1,57 @@
+{
+  "id": "T43",
+  "title": "The Second Finish Line",
+  "fps": 60,
+  "duration": 38,
+  "frames": 2280,
+  "beats": [
+    {
+      "start": 0,
+      "end": 6,
+      "text": "In this town, the finish line runs away from whoever’s in first place.",
+      "action": "Joe lunges for a ribbon that retreats."
+    },
+    {
+      "start": 6,
+      "end": 10.1,
+      "text": "I sprint. The ribbon gets faster.",
+      "action": "Sprinting sends the ribbon ahead."
+    },
+    {
+      "start": 10.1,
+      "end": 13.7,
+      "text": "I stop. It stops.",
+      "action": "Both stop short."
+    },
+    {
+      "start": 13.7,
+      "end": 18.7,
+      "text": "I turn around and start running the other way.",
+      "action": "Joe pivots and runs back."
+    },
+    {
+      "start": 18.7,
+      "end": 24,
+      "text": "The ribbon chases me right across the start.",
+      "action": "The finish ribbon crosses the start."
+    },
+    {
+      "start": 24,
+      "end": 28.5,
+      "text": "I win the race backward.",
+      "action": "Joe looks over one shoulder."
+    },
+    {
+      "start": 28.5,
+      "end": 33.4,
+      "text": "My medal goes on my back.",
+      "action": "A medal swings between his shoulders."
+    },
+    {
+      "start": 33.4,
+      "end": 38,
+      "text": "How would you catch that ribbon?",
+      "action": "The ribbon tries another escape."
+    }
+  ]
+}

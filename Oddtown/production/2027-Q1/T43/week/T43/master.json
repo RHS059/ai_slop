@@ -1,0 +1,19 @@
+{
+  "episode": "T43",
+  "title": "The Second Finish Line",
+  "seconds": 38,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "capture": [
+    540,
+    960
+  ],
+  "frames": 2280,
+  "shots": 20,
+  "captions": 23,
+  "renderer": "Oddtown Three.js r180",
+  "sha256": "d7f72f99f176fb2e889ee2a360b6fa3f44fb09e65fa5b8065ab65b381ee39d60",
+  "bytes": 27997085,
+  "file": "T43-The-Second-Finish-Line.mp4"
+}

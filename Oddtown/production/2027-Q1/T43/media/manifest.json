@@ -1,0 +1,32 @@
+{
+  "file": "T43-The-Second-Finish-Line.mp4",
+  "bytes": 27997085,
+  "sha256": "d7f72f99f176fb2e889ee2a360b6fa3f44fb09e65fa5b8065ab65b381ee39d60",
+  "parts": [
+    {
+      "name": "T43-The-Second-Finish-Line.mp4.001",
+      "bytes": 6000000,
+      "sha256": "b26a9a38df7b7dea62eca1d5369444b4a39033a3a8b381258e50a969bd86ea3d"
+    },
+    {
+      "name": "T43-The-Second-Finish-Line.mp4.002",
+      "bytes": 6000000,
+      "sha256": "eccdb55486f1bbcb9469aacc66ae1579b194fd3303db29cb5209e30930f44e1e"
+    },
+    {
+      "name": "T43-The-Second-Finish-Line.mp4.003",
+      "bytes": 6000000,
+      "sha256": "2e48725ca652566d2734b1ed9f06cf3c5f1d3eb6891e8f4572f3b0d8f9322e8f"
+    },
+    {
+      "name": "T43-The-Second-Finish-Line.mp4.004",
+      "bytes": 6000000,
+      "sha256": "91f5ad4fd4e6a807ffb99026bb0b0e85bd3afdb644bb9cb3fda36c3f0d5677e0"
+    },
+    {
+      "name": "T43-The-Second-Finish-Line.mp4.005",
+      "bytes": 3997085,
+      "sha256": "ef4099588664f54387342bf42c801286601c81efa1ac4ad612b1ac1488401023"
+    }
+  ]
+}

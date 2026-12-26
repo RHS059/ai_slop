@@ -1,0 +1,10 @@
+{
+  "id": "T43",
+  "date": "2027-01-09",
+  "time": "09:00",
+  "timezone": "America/Chicago",
+  "status": "awaiting_upload",
+  "reason": "youtube_daily_limit",
+  "earliest_attempt": "2026-12-27T12:35:00-06:00",
+  "master_sha256": "d7f72f99f176fb2e889ee2a360b6fa3f44fb09e65fa5b8065ab65b381ee39d60"
+}
