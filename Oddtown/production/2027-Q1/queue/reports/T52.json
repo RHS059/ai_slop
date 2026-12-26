@@ -1,1 +1,14 @@
-{"id":"T52","status":"in_progress"}
+{
+  "id": "T52",
+  "status": "blocked",
+  "master": {
+    "file": "T52-The-Towns-Smallest-Traffic-Jam.mp4",
+    "bytes": 19428234,
+    "frames": 2340,
+    "fps": 60,
+    "sha256": "397918aea80e1e4ac25dafa1132cf44ad6b778f64ba1e2f3325b442092666e41"
+  },
+  "blockers": [
+    "youtube_daily_limit"
+  ]
+}

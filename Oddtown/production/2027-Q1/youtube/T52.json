@@ -1,0 +1,10 @@
+{
+  "id": "T52",
+  "date": "2027-01-12",
+  "time": "09:00",
+  "timezone": "America/Chicago",
+  "status": "awaiting_upload",
+  "reason": "youtube_daily_limit",
+  "earliest_attempt": "2026-12-27T12:35:00-06:00",
+  "master_sha256": "397918aea80e1e4ac25dafa1132cf44ad6b778f64ba1e2f3325b442092666e41"
+}

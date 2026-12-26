@@ -1,0 +1,27 @@
+{
+  "file": "T52-The-Towns-Smallest-Traffic-Jam.mp4",
+  "bytes": 19428234,
+  "sha256": "397918aea80e1e4ac25dafa1132cf44ad6b778f64ba1e2f3325b442092666e41",
+  "parts": [
+    {
+      "name": "T52-The-Towns-Smallest-Traffic-Jam.mp4.001",
+      "bytes": 6000000,
+      "sha256": "e557242ca9d863a0063eb379e7bbaa63a8070111c3b478139cc163ba7afe517b"
+    },
+    {
+      "name": "T52-The-Towns-Smallest-Traffic-Jam.mp4.002",
+      "bytes": 6000000,
+      "sha256": "9a8b85ba6ad74a771b0f8aab5a038ef29e40cecca0ff766c30c742991ccdb5d7"
+    },
+    {
+      "name": "T52-The-Towns-Smallest-Traffic-Jam.mp4.003",
+      "bytes": 6000000,
+      "sha256": "54dcf8b8ab782d0fc210057d10327eeb8fb48de5d91bb6bfea3e4b41d5567644"
+    },
+    {
+      "name": "T52-The-Towns-Smallest-Traffic-Jam.mp4.004",
+      "bytes": 1428234,
+      "sha256": "dbeadecbf379586549f76e8d395a57b041f4798f06fe76d432ac4698a1489793"
+    }
+  ]
+}

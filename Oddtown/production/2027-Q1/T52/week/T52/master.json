@@ -1,0 +1,19 @@
+{
+  "episode": "T52",
+  "title": "The Town’s Smallest Traffic Jam",
+  "seconds": 39,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "capture": [
+    540,
+    960
+  ],
+  "frames": 2340,
+  "shots": 16,
+  "captions": 29,
+  "renderer": "Oddtown Three.js r180",
+  "sha256": "397918aea80e1e4ac25dafa1132cf44ad6b778f64ba1e2f3325b442092666e41",
+  "bytes": 19428234,
+  "file": "T52-The-Towns-Smallest-Traffic-Jam.mp4"
+}
