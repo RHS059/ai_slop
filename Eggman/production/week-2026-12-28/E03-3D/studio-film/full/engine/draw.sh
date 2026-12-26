@@ -14,7 +14,7 @@ for shot in "$@"; do
   node engine/run.mjs "$dir" "$width" all 2>"$output.log" | ffmpeg -nostdin -v error -threads 1 -f rawvideo -s "${width}x${height}" -pix_fmt rgba -r 60 -i - -filter_threads 1 -vf 'vflip,format=yuv444p' -threads 1 -c:v libx264 -preset ultrafast -crf 9 -g 60 -y "$output.tmp.mp4"
   sha256sum --quiet -c "$output.tmp.sha"
   n=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 "$output.tmp.mp4")
-  [ "$n" -eq "$(python3 -c "import json; q=json.load(open('timeline.json'))[$shot-1]; print(q['end']-q['start'])")" ]
+  [ "$n" -eq "$(python3 -c "import json; print(len(json.load(open('$dir/manifest.json'))['frames']))")" ]
   mv "$output.tmp.mp4" "$output.mp4"
   mv "$output.tmp.sha" "$output.sha"
   tail -1 "$output.log"

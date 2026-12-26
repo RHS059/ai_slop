@@ -151,27 +151,15 @@
   },
   {
     "start": 1705,
-    "end": 1734,
-    "text": "You turn",
+    "end": 1766,
+    "text": "You turn around.",
     "y": 1490
   },
   {
-    "start": 1734,
-    "end": 1800,
-    "text": "around so fast",
-    "y": 1490
-  },
-  {
-    "start": 1800,
-    "end": 1865,
-    "text": "the sandwich hits",
-    "y": 1490
-  },
-  {
-    "start": 1865,
-    "end": 1927,
-    "text": "you in the face.",
-    "y": 1490
+    "start": 1914,
+    "end": 1993,
+    "text": "You hit the winch.",
+    "y": 1560
   },
   {
     "start": 2040,

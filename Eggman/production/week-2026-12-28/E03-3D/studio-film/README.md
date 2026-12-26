@@ -2,9 +2,9 @@
 
 [![Thirty-two frames from the finished episode](proof/shot-proof.jpg)](proof/shot-proof.jpg)
 
-The film runs 45 seconds at 60 fps. The Oddtown Shorts Studio renderer drew 2,700 frames with Three.js r180 at 540 × 960. FFmpeg scaled the picture to 1080 × 1920 with Lanczos, burned in 38 captions at that size and added 48 kHz stereo audio.
+The film runs 45 seconds at 60 fps. The Oddtown Shorts Studio renderer drew 2,700 frames with Three.js r180 at 540 × 960. FFmpeg scaled the picture to 1080 × 1920 with Lanczos, burned in 36 captions at that size and added 48 kHz stereo audio.
 
-## Watch the original export
+## Watch the revised export
 
 Download this folder including all eight [video parts](media/). Run the following command inside `studio-film`. It verifies the parts, joins them without re-encoding and checks the complete file against the [export report](proof/verify.json). It preserves any existing file.
 
@@ -12,11 +12,11 @@ Download this folder including all eight [video parts](media/). Run the followin
 python3 restore.py
 ```
 
-Open `E03-Knuckles-and-the-Master-Emerald.mp4`. The file has 86,055,168 bytes. To check the entire GitHub release, run `sha256sum -c SHA256SUMS`.
+Open `E03-Knuckles-and-the-Master-Emerald.mp4`. The file has 86,068,163 bytes. To check the entire GitHub release, run `sha256sum -c SHA256SUMS`.
 
 ## Edit the shots
 
-[The timeline](full/timeline.json) gives the inclusive first frame and exclusive end frame of each shot group. [film.py](full/director/film.py) reads the Blender meshes and opening motion curves. [action.py](full/director/action.py) stages the remaining action, including the ship, articulated hangar crew, sandwich and handoff.
+[The timeline](full/timeline.json) gives the inclusive first frame and exclusive end frame of each shot group. [film.py](full/director/film.py) reads the Blender meshes and opening motion curves. [action.py](full/director/action.py) stages the remaining action, including the ship, dancing pilots, winch reversal and ticket handoff.
 
 | Group | Seconds | Action |
 | --- | --- | --- |
@@ -24,9 +24,17 @@ Open `E03-Knuckles-and-the-Master-Emerald.mp4`. The file has 86,055,168 bytes. T
 | 04–06 | 10–16 | Lift the Emerald, drop the shrine into the gorge and cut back to Eggman |
 | 07 | 16–22 | Crane down from the high shrine to the Egg Carrier |
 | 08–09 | 22–28 | Sound the evacuation alarm and reveal the party in the hangar |
-| 10 | 28–34 | Bank the Egg Mobile and launch the sandwich |
+| 10 | 28–30.60 | Bank the Egg Mobile and pull the jammed winch twice |
+| 14 | 30.60–31.85 | Cut back to the party in the hangar |
+| 15 | 31.85–34 | Force the winch into reverse and dive toward the shrine |
 | 11–12 | 34–40 | Seat the Emerald and stop the rock just above the bridge |
 | 13 | 40–45 | Hand over the ticket and reveal the reserved sign |
+
+## Adjust the highlights
+
+The [lighting shader](full/engine/shader.mjs) sets `specularScale` to `0.60`. This reduces the previous linear specular contribution by 40% before tone mapping. The [environment passes](full/engine/passes.mjs) apply the same factor to metallic reflections, rim highlights and sun glints. Diffuse lighting, emission and exposure remain unchanged.
+
+[Compare four matched frames](proof/highlights.jpg). Each pair shows the original and revised lighting from left to right. The cameras and geometry match within each pair.
 
 ## Rebuild from source
 
@@ -36,7 +44,7 @@ The build uses Blender 4.3.2, Node.js 24 with npm, Mesa EGL and GLES, g++ with O
 
 ```sh
 bash prepare.sh
-bash full/director/export 1 2 3 4 5 6 7 8 9 10 11 12 13
+bash full/director/export 1 2 3 4 5 6 7 8 9 10 14 15 11 12 13
 LP_NUM_THREADS=3 node full/engine/run.mjs full/shot02 360 check
 ```
 
@@ -48,11 +56,11 @@ Place the three [released FLAC stems](full/audio/) in `full/audio` if using the 
 
 ```sh
 python3 full/audio/sum.py
-bash full/engine/draw.sh 1 2 3 4 5 6 7 8 9 10 11 12
+bash full/engine/draw.sh 1 2 3 4 5 6 7 8 9 10 14 15 11 12
 bash full/engine/split.sh
 python3 full/engine/finish.py
 ```
 
-The split script renders the last 300 frames in three 100-frame jobs. Use `bash full/engine/draw.sh 13` for a single job on smaller systems. The final check decodes all frames and compares audio against the mix. Rebuilds write to `full/` and preserve the restored original in the folder above. Driver, shader and encoder changes can alter the output bytes. Use the original eight parts for the exact master.
+The split script renders the last 300 frames in three 100-frame jobs. Use `bash full/engine/draw.sh 13` for a single job on smaller systems. The final check decodes all frames and compares audio against the mix. Rebuilds write to `full/` and preserve the restored master in the folder above. Driver, shader and encoder changes can alter the output bytes. Use the eight distributed parts for the exact master.
 
 [Render evidence](proof/verify.json) includes each group’s renderer, frame count, triangle count, moving batches and render timings, along with image contrast, sampled duplicate frames, audio correlation and file hashes.

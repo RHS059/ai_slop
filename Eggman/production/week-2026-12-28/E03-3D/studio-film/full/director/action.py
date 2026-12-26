@@ -1,8 +1,8 @@
 """Story beats after the original paint and ratchet animation."""
 def extra(index):
     if index in (7,12):return island()
-    if index in (3,6,8,10):return flight()
-    if index==9:return party()
+    if index in (3,6,8,10,15):return flight()
+    if index in (9,14):return party()
     if index==5:return gorge()
     if index in (4,11):return lift()
     if index==13:return finale()
@@ -107,19 +107,6 @@ def paint_fx(o):
     if o.type=='MESH' and n not in ('Eye','Pupil'):
         a=o.modifiers.new('Smooth','SMOOTH');a.factor=.62;a.iterations=2 if n in ('Nose','Glasses','Goggles') else 5
     return m
-def sandwich():
-    tag='sandwich'
-    for j in (-1,1):
-        block((0,0,j*.06),(.43,.39,.071),mat('Toast crust','b66019'),tag,.033)
-        block((0,0,j*.074),(.396,.367,.052),mat('Sourdough','ffdd9b'),tag,.024)
-    block((.009,-.011,.001),(.392,.395,.019),mat('Aged cheddar','ffbc19'),tag,.012,(0,0,16))
-    block((0,.003,.021),(.386,.382,.031),mat('Pepper ham','db4053'),tag,.013,(0,0,-6))
-    for j in range(13):
-        a=tau*j/13
-        ball((.158*cos(a),.161*sin(a),-.013+sin(a*3)*.005),(.08,.071,.021),mat('Butter lettuce','7cc82e'),tag,(8*sin(a),7*cos(a),j*31))
-    for j in range(19):
-        a=tau*j/19
-        ball((random.uniform(-.175,.175),random.uniform(-.162,.162),.1005),(.012,.006,.0046),mat('Sesame','c08031'),tag,(0,0,j*37))
 def flight():
     load('stage/src/scenes/Eggman-Winch.blend','flight')
     scene.frame_set(1 if shot==3 else 96)
@@ -131,7 +118,6 @@ def flight():
         cat=group(o)
         if cat=='Eggman':pilot.bind(o,mat=paint_fx(o))
         elif cat=='Set':bind(o,'vehicle','airframe',mat('V | Egg Mobile',r=.38,m=.24))
-        elif cat in ('Lunch','Provisions'):bind(o,'hero','lid' if o.name=='Lunch.028' and shot==10 else 'airframe',mat('V | Lunch'))
         elif cat=='Winch':
             if o.animation_data:pilot.bind(o,mat=mat('V | Lever',r=.31,m=.2))
             else:bind(o,'hero','airframe',mat('V | Winch',r=.32,m=.35))
@@ -139,6 +125,40 @@ def flight():
     for i in (-1,1):
         tube((1.11*i,.12,.5),(1.11*i,.12,-.43),.176,mat('Thruster core','55cdff',e=2.8),'thrust',.006)
         tube((1.11*i,.12,.5),(1.11*i,.12,-.27),.186,mat('Thruster rim','017ebe',e=.79),'thrust',.002)
+    if shot in (10,15):
+        # Small annunciator on the existing winch plate.
+        for key,text,color in (('fault','JAMMED','c60018'),('down','REVERSE','007551')):
+            block((.48,-.761,1.61),(.459,.033,.147),mat(key+' bezel','121932',.26,.38),key,.006)
+            block((.48,-.783,1.61),(.443,.012,.127),mat(key+' LED',color,.31,.16,1.04),key,.003)
+            label((.48,-.792,1.61),text,.309,mat('Indicator letters','fffceb',.31,.11,1.85),key,.001)
+        for i in range(3):
+            for side in [-1,1]:
+                for j in (-1,1):block((.48+.191*j+side*.013,-.796,1.643-.033*i),(.035,.005,.012),
+                      mat('Down indicators','adff86',e=2.1),'chevron%d'%i,.005,(0,-side*31,0))
+        arm=['UpperArm.L','LowerArm.L','Hand.L']
+        shoulder,elbow,wrist=[items[x].matrix_world.translation.copy() for x in arm]
+        handle=items['Winch.023'].matrix_world.translation.copy()
+        pivot=(.48,-.56,1.60)
+        def grip(fk,m,angle):
+            # Rotate the lever as a single assembly. Keep the fingers on the grip
+            # using a two-link arm of constant length and an outboard elbow.
+            hinge=about(pivot,rot(angle))
+            for name in actions:
+                if name.startswith('Winch.'):move(name,m@hinge)
+            palm=about(handle,rot(8-12*angle/84))
+            hand=m@T((hinge@handle)-handle)@palm
+            dest=hand@wrist
+            source=fk(arm[0]).translation
+            axis=dest-source;length=axis.length;axis.normalize()
+            upper=elbow-shoulder;fore=wrist-elbow
+            along=(upper.length_squared-fore.length_squared+length*length)/(2*length)
+            pole=m.to_3x3()@V((.81,0,-1))
+            pole=(pole-axis*axis.dot(pole)).normalized()
+            joint=source+along*axis+sqrt(max(0,upper.length_squared-along*along))*pole
+            for key,a,b,u,v in ((arm[0],shoulder,elbow,source,joint),(arm[1],elbow,wrist,joint,dest)):
+                q=(b-a).rotation_difference(v-u).to_matrix().to_4x4()
+                move(key,T(u)@q@T(-a))
+            move(arm[2],hand)
     if shot==8:
         block((0,-.821,1.306),(1.02,.108,.256),mat('Terminal','24223c',.3,.34),'alarm',.024)
         block((0,-.88,1.306),(.984,.024,.221),mat('Alarm red','c10823',e=.53),'alarm',.012)
@@ -146,7 +166,6 @@ def flight():
         for side in (-1,1):
             for i in range(3):
                 hoop((0,0,0),.082+.057*i,.013,mat('Signal pulse','ff401e',e=1.5),'signal%d'%side,(90,0,0))
-    if shot==10:sandwich()
     def animate():
         elapsed=t-start;u=elapsed/(end-start)
         m=T((.035*sin(t*3),0,.035*sin(t*4)))@about((0,0,1.23),rot(.85*cos(4*t),1.72*sin(3*t),1.8*cos(2.3*t)))
@@ -171,36 +190,61 @@ def flight():
                 if alarm<.01:hide('signal%d'%i)
                 else:move('signal%d'%i,m@T((i*.748,-.21,2.087))@sca(alarm*(1+.26*sin(15*t))))
             cam(tween((.65,-3.78,3.21),(-.4,-3.47,2.62),u),(0,-.38,1.688),31+4*u,(0,-.57,1.75),2.2*sin(4*u))
-        if shot==10:
-            a=S(28.15,30.36);bank=sin(pi*a);hit=A(30.825,31.005,31.15,31.63)
-            fall=S(32.15,33.4)
-            m=T((-.12+.25*a,.25-.59*bank,.34*bank+.04*sin(4*t)))@about((0,0,1.24),rot(-9*bank,32*bank,72-142*a+70*S(30.35,31.1)))
-            if t>=30.36:m=T((.015*sin(4*t),0,.018*sin(5*t)))@about((0,0,1.24),rot(.6*sin(t*7),1.8*sin(4*t),-7+8*S(30.36,31.5)))
-            overrides={'Body':rot(-5*hit+6*bank,-10*bank),'Head':rot(-10*hit+10*fall,4*hit,-24*bank+15*sin(9*t)*fall),'Moustache':rot(7*sin(17*t)+9*hit)}
-            if t<30.36:
-                cam(tween((-1.33,-6.16,3.75),(.96,-5.6,2.14),a),(0,0,1.2+.35*bank),35+3*a,(0,0,1.2),-7*bank)
-            elif t<31.93:
-                b=ease(30.36,31.93)
-                cam(tween((-.63,-2.42,2.23),(.46,-1.99,2.18),b),(-.132+.132*S(30.36,30.87),-.33,1.997),38+9*b,(0,-.4,2.0),4*hit)
+        if shot in (10,15):
+            # Two failed throws, a cut to the party, then a full 84-degree reversal.
+            bank=S(28.05,29.49);swoop=sin(pi*bank)
+            a=A(29.47,29.77,29.79,30.02)
+            b=A(30.04,30.27,30.30,30.55)
+            c=A(31.88,32.07,32.14,32.45)
+            lock=S(32.47,32.88)
+            jam=a+.83*b+1.1*c
+            effort=jam+lock
+            impact=A(32.81,32.89,32.93,33.25)
+            buzz=(A(29.74,29.78,29.82,29.98)+A(30.24,30.28,30.34,30.54)+A(32.03,32.08,32.11,32.34)+impact)
+            sting=sin(t*82)*buzz
+            dive=S(33.49,34.15)
+            m=T((-.38+.46*bank+.008*sting,.31-.81*swoop-.44*dive,
+                  .35*swoop+.018*sin(t*6)+.014*sting-.58*dive))@about((0,0,1.24),
+                  rot(-8*swoop+3*impact+15*dive,33*swoop+2*sin(t*5)-7*impact-9*dive,
+                      77-117*bank+37*S(29.03,29.56)+2*cos(t*4)))
+            brace=A(29.28,29.64,33.05,33.49)
+            overrides={'Body':rot(7+7*brace+7*effort+2*sting+5*dive,-8*swoop+3*effort,3*jam),
+                       'Head':rot(5+17*brace+5*jam+3*sting-15*impact,9*jam-9*swoop,
+                                  5+32*brace-33*swoop+7*sin(19*t)*jam-16*lock),
+                       'Moustache':rot(10*sin(30*t)+14*effort+8*sting),
+                       'UpperArm.R':rot(-5-30*brace-20*jam+23*lock,12*brace,6*brace),
+                       'LowerArm.R':rot(-8-30*brace-32*jam+25*lock,-6*brace,6*jam)}
+            if t<29.43:
+                cam(tween((-1.32,-6.32,3.47),(.76,-5.33,2.55),bank),
+                    (0,0,1.21+.34*swoop),34+3*bank,(0,0,1.16),-5.4*swoop)
+            elif t<30.6:
+                w=ease(29.43,30.6)
+                cam(tween((1.51,-2.37,2.53),(.85,-1.87,2.26),w),
+                    tween((.38,-.46,1.774),(.483,-.55,1.722),w),43+5*w,(.50,-.59,1.7),-5+7*w+1.3*sting)
+            elif t<32.43:
+                w=ease(31.85,32.43)
+                cam(tween((.28,-2.73,2.52),(.91,-2.11,2.36),w),
+                    (.24,-.25,1.917),39+3*w,(.18,-.24,1.93),3-6*w+1.5*sting)
+            elif t<33.54:
+                w=ease(32.43,33.54)
+                cam(tween((1.96,-1.86,2.72),(1.15,-1.87,2.58),w),
+                    (.53,-.55,1.73-.043*lock),50+3*w-4*impact,(.49,-.67,1.70),-6+8*lock+2*sting)
             else:
-                b=ease(31.93,34)
-                cam(tween((.44,-2.01,2.13),(-.42,-2.43,2.27),b),(0,-.31,1.97-.108*fall),46-8*b,(0,-.4,1.95),1.3*sin(b*pi))
+                w=ease(33.54,34)
+                cam(tween((-.62,-3.64,2.32),(.42,-4.44,2.8),w),
+                    (0,-.15,1.52-.18*dive),34,(0,-.32,1.71),1+4*w)
         move('airframe',m)
         move('thrust',m@about((0,0,.43),sca(1,1,1+.12*sin(65*t)+.18*cos(18*t))))
         fk=pilot.pose(overrides,m)
-        if shot==10:
-            launch=S(29.58,30.36)
-            move('lid',m@about((-.63,-.395,1.855),rot(-126*S(29.48,29.98))))
-            if t<29.58:hide('sandwich')
-            elif t<30.36:
-                p=tween((-.63,-.48,1.771),(-.415,-.59,2.269),launch);p.z+=.093*sin(pi*launch)
-                move('sandwich',m@T(p)@rot(15*launch,368*launch,30*launch))
-            else:
-                b=S(30.36,30.86)
-                p=tween((-.46,-.62,2.271),fk('Nose').translation+V((0,-.147,.011)),b)
-                p.z+=.122*sin(pi*b)-.95*fall
-                p.y-=.275*fall
-                move('sandwich',T(p)@rot(15+75*b-51*fall,16*(1-b)+8*sin(14*t)*fall,17*(1-b)-6+27*fall)@sca(1,1,1-.26*hit))
+        if shot in (10,15):
+            grip(fk,m,23*jam+84*lock+2.4*sting)
+            for name in ('fault','down'):
+                if (name=='fault' and 29.75<=t<32.865) or (name=='down' and t>=32.865):move(name,m)
+                else:hide(name)
+            for i in range(3):
+                name='chevron%d'%i
+                if t<32.88+.066*i:hide(name)
+                else:move(name,m)
     return animate
 def weather_debris(o):
     """Separate the disconnected boulders, chip their faces, then clear the bridge's silhouette."""
@@ -248,7 +292,7 @@ def party():
         elif c.startswith(('Birthday','Hero cake')):bind(o,'base')
         else:bind(o,'land')
     def animate():
-        dt=t-start;u=dt/(end-start)
+        dt=t-24.1;u=(t-start)/(end-start)
         bones={}
         for i in (1,2,3):
             pre='P%d • '%i
@@ -276,7 +320,14 @@ def party():
             move(n,m)
         for n,p in flames:
             move(n,about(p,rot(0,10*sin(26*t+5*p.x),0)@sca(1,1,1+.16*sin(31*t+4*p.x))))
-        if t<25.96:
+        if shot==14:
+            # The same dance continues while the flight deck is in trouble.
+            # Push past the candlelight into a close shot of the pilot on the right.
+            a=ease(30.60,31.85)
+            cam(tween((-.64,-4.03,1.70),(.56,-2.30,1.29),a),
+                tween((.06,.32,1.73),(.975,.05,1.31),a),22+4*a,
+                tween((.3,.05,1.6),(.975,-.13,1.28),a),-4+9*a)
+        elif t<25.96:
             a=ease(24.1,25.96)
             cam(tween((-.42,-4.87,2.15),(.24,-4.02,1.78),a),(0,.21,1.85),22,(0,0,1.34),-1.5+2*a)
         elif t<27.02:

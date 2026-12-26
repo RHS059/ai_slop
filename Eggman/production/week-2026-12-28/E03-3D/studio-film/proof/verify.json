@@ -1,6 +1,6 @@
 {
   "file": "E03-Knuckles-and-the-Master-Emerald.mp4",
-  "bytes": 86055168,
+  "bytes": 86068163,
   "width": 1080,
   "height": 1920,
   "frames": 2700,
@@ -8,16 +8,17 @@
   "duration": 45.0,
   "sourceWidth": 540,
   "sourceHeight": 960,
+  "specularScale": 0.6,
   "codec": "h264",
   "audio": "aac",
   "sampleRate": 48000,
-  "audioCorrelation": 0.9997583031654358,
-  "captionCount": 38,
-  "sha256": "d9e62f7a77a8653991d8df87d29c8864a65ee4bbac8f1770ee791a42bf7c3894",
-  "md5": "4a1a4bf188f37efdbee52f05afedd0b7",
-  "minimumLuma": 95.20594618055556,
-  "maximumLuma": 176.99891493055554,
-  "minimumContrast": 43.03028627048332,
+  "audioCorrelation": 0.9997508525848389,
+  "captionCount": 36,
+  "sha256": "f3cfb2b0abfccb928a4a285da2cb0c8baf7d7c528128c0fef71d7077df9171a7",
+  "md5": "3f8b56c669c1e44aeda3658e3c5bca95",
+  "minimumLuma": 85.74609375,
+  "maximumLuma": 172.23090277777777,
+  "minimumContrast": 42.447540422023316,
   "longestLowMotionFrames": 5,
   "duplicateSamples": 0,
   "capturedFrames": [
@@ -41,9 +42,9 @@
     1516,
     1595,
     1650,
-    1764,
-    1879,
-    2005,
+    1795,
+    1894,
+    1993,
     2064,
     2113,
     2206,
@@ -55,11 +56,17 @@
     2697
   ],
   "inputs": {
-    "audio/mix.wav": "ee40063e45a8709580279326c70e981b08ed8f2458745573c7b28c8e01b572f6",
-    "audio/captions.ass": "89c3134ea6d4d6acdf15509b5404aae8047a15ce9b2176679ae01c21f34ca4fd"
+    "audio/mix.wav": "4066fa34c70ea202bbca7d539fbde9dacd09ba32a0b9c803b5e3cfcd559665e9",
+    "audio/captions.ass": "62156d099a0d0d0e85ca4983944ea64224a06b7c994661570be05599325470eb",
+    "timeline.json": "3c9bd36c179d596e5785f57cdc386fb9facc24706b65bc5d6a0f2dc0a8ccbaa4",
+    "director/film.py": "70ab7b27f828f255dcb5d652efb561f72cd18a8ad9cbb0bb54049ba603be6b97",
+    "director/action.py": "743f2ff4966eacd4c53f6b9b27c6a1d48408d268d03737009d223db7553c4033",
+    "engine/run.mjs": "f7f06e15d63599445f349f8a0c5f019fc18e9fb0073bac6e18a97f8037786374",
+    "engine/shader.mjs": "b7e462802626fb82e3a98cda73e75194ac3213c9dc8e72b0ba010b0ef3dd4835",
+    "engine/passes.mjs": "5aab1b6ff48ed611c7eb2ddf4145f930a8fd8be86f58602ad518f8dc44cef021"
   },
-  "exportSeconds": 26.850007899000047,
-  "decodeCheckSeconds": 7.914662221999606,
+  "exportSeconds": 34.30426210600001,
+  "decodeCheckSeconds": 9.439338657000008,
   "renderShots": [
     {
       "shot": "shot01",
@@ -70,9 +77,9 @@
       "width": 540,
       "height": 960,
       "frames": 240,
-      "ms": 101859.63171,
-      "median": 390.2914690000034,
-      "p95": 591.5011519999998
+      "ms": 122182.465486,
+      "median": 460.2680769999861,
+      "p95": 733.8062009999994
     },
     {
       "shot": "shot02",
@@ -83,22 +90,22 @@
       "width": 540,
       "height": 960,
       "frames": 264,
-      "ms": 113460.85627,
-      "median": 394.136525000009,
-      "p95": 542.940977000002
+      "ms": 168215.97804699998,
+      "median": 579.8001019999974,
+      "p95": 948.5859899999923
     },
     {
       "shot": "shot03",
       "renderer": "Oddtown Three.js r180",
       "environment": "flight",
-      "triangles": 758288,
-      "moving": 29,
+      "triangles": 756696,
+      "moving": 28,
       "width": 540,
       "height": 960,
       "frames": 96,
-      "ms": 43856.144335000005,
-      "median": 441.6995930000012,
-      "p95": 589.7003159999986
+      "ms": 73748.483958,
+      "median": 694.7589790000002,
+      "p95": 1209.7605850000036
     },
     {
       "shot": "shot04",
@@ -109,9 +116,9 @@
       "width": 540,
       "height": 960,
       "frames": 114,
-      "ms": 50314.356178,
-      "median": 402.88282100000015,
-      "p95": 654.216007
+      "ms": 53878.43217,
+      "median": 422.56244400000287,
+      "p95": 642.8992419999995
     },
     {
       "shot": "shot05",
@@ -122,22 +129,22 @@
       "width": 540,
       "height": 960,
       "frames": 147,
-      "ms": 50998.87694,
-      "median": 298.94791400000395,
-      "p95": 629.7124039999981
+      "ms": 69195.285093,
+      "median": 424.67033100000117,
+      "p95": 637.801152
     },
     {
       "shot": "shot06",
       "renderer": "Oddtown Three.js r180",
       "environment": "flight",
-      "triangles": 758288,
-      "moving": 29,
+      "triangles": 756696,
+      "moving": 28,
       "width": 540,
       "height": 960,
       "frames": 99,
-      "ms": 44873.257726,
-      "median": 413.64929200000006,
-      "p95": 663.5746949999993
+      "ms": 50381.425193999996,
+      "median": 462.20321499999955,
+      "p95": 718.799097000001
     },
     {
       "shot": "shot07",
@@ -148,22 +155,22 @@
       "width": 540,
       "height": 960,
       "frames": 360,
-      "ms": 78316.083665,
-      "median": 194.44040300000052,
-      "p95": 283.99555299999975
+      "ms": 97564.773442,
+      "median": 242.74293099998613,
+      "p95": 403.16513300000224
     },
     {
       "shot": "shot08",
       "renderer": "Oddtown Three.js r180",
       "environment": "flight",
-      "triangles": 766212,
-      "moving": 34,
+      "triangles": 764620,
+      "moving": 33,
       "width": 540,
       "height": 960,
       "frames": 126,
-      "ms": 63008.315667,
-      "median": 464.0194069999998,
-      "p95": 658.58367
+      "ms": 70892.66882199999,
+      "median": 507.56754999999976,
+      "p95": 791.4949730000008
     },
     {
       "shot": "shot09",
@@ -174,22 +181,48 @@
       "width": 540,
       "height": 960,
       "frames": 234,
-      "ms": 185022.66844900002,
-      "median": 741.6016419999942,
-      "p95": 1095.9517720000003
+      "ms": 213963.37137399998,
+      "median": 845.5489860000089,
+      "p95": 1357.025966000001
     },
     {
       "shot": "shot10",
       "renderer": "Oddtown Three.js r180",
       "environment": "flight",
-      "triangles": 768632,
-      "moving": 36,
+      "triangles": 763260,
+      "moving": 37,
       "width": 540,
       "height": 960,
-      "frames": 360,
-      "ms": 154109.642856,
-      "median": 403.18870700000116,
-      "p95": 633.9332289999875
+      "frames": 156,
+      "ms": 76349.167157,
+      "median": 471.4778230000011,
+      "p95": 674.7597830000013
+    },
+    {
+      "shot": "shot14",
+      "renderer": "Oddtown Three.js r180",
+      "environment": "hangar",
+      "triangles": 1877884,
+      "moving": 244,
+      "width": 540,
+      "height": 960,
+      "frames": 75,
+      "ms": 59718.904850000006,
+      "median": 720.387276999998,
+      "p95": 1101.8702510000003
+    },
+    {
+      "shot": "shot15",
+      "renderer": "Oddtown Three.js r180",
+      "environment": "flight",
+      "triangles": 763260,
+      "moving": 37,
+      "width": 540,
+      "height": 960,
+      "frames": 129,
+      "ms": 74916.332138,
+      "median": 541.5076310000004,
+      "p95": 835.0999069999962
     },
     {
       "shot": "shot11",
@@ -200,9 +233,9 @@
       "width": 540,
       "height": 960,
       "frames": 120,
-      "ms": 57500.300631,
-      "median": 426.65283400000044,
-      "p95": 751.685469
+      "ms": 64874.596858,
+      "median": 482.57570900000064,
+      "p95": 864.1348929999986
     },
     {
       "shot": "shot12",
@@ -213,9 +246,9 @@
       "width": 540,
       "height": 960,
       "frames": 240,
-      "ms": 41092.378526,
-      "median": 163.3805399999983,
-      "p95": 233.48609299999953
+      "ms": 48644.064168000004,
+      "median": 191.50061699999787,
+      "p95": 305.07714099999976
     },
     {
       "shot": "shot13",
@@ -226,10 +259,9 @@
       "width": 540,
       "height": 960,
       "frames": 300,
-      "ms": 42703.064891,
-      "median": 386.9171610000012,
-      "p95": 578.6177080000016,
-      "segments": 3
+      "ms": 173312.953862,
+      "median": 520.2744140000141,
+      "p95": 890.6382160000067
     }
   ]
 }

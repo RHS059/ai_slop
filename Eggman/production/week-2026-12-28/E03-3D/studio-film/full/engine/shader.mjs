@@ -10,6 +10,8 @@ export const depth=`
 void main(){float z=gl_FragCoord.z*255.;gl_FragColor=vec4(floor(z)/255.,fract(z),0.,1.);}
 `;
 export const light=`
+// Linear specular energy only. Diffuse, emission and exposure retain their original levels.
+const float specularScale = 0.60;
 varying vec3 posW,normW,pigment;
 uniform vec3 low,high;
 uniform float metal,rough,emission,tag,layer;
@@ -44,7 +46,7 @@ float visible(vec3 p,vec3 n){
 vec3 lamp(vec3 L,vec3 V,vec3 N,vec3 base,vec3 power,float r){
  float t=clamp(dot(N,L),0.,1.);
  float b=mix(115.,8.,r);
- float h=pow(max(dot(normalize(L+V),N),0.),b);
+ float h=specularScale*pow(max(dot(normalize(L+V),N),0.),b);
  return power*(base*t+mix(vec3(1.),base,metal)*h*(.055+.31*metal+pow(1.-r,4.)*.7)*smoothstep(-.05,.21,t));
 }
 vec3 mapColor(vec3 c){
@@ -78,17 +80,17 @@ void main(){
     vec3 bounce=vec3(-.12,-.53,1.14)-P;
     float e=clamp(.035/(dot(bounce,bounce)+.021),0.,1.1);
     c+=vec3(.015,1.,.39)*e*(.25+.85*albedo)*max(.2,dot(normalize(bounce),N));
-    c+=edgeF*vec3(.10,.17,.25)*(.6+.4*R.z);
+    c+=specularScale*edgeF*vec3(.10,.17,.25)*(.6+.4*R.z);
     c*=.55+.45*vis;
     if(tag==1.){
        float upper=smoothstep(1.66,2.03,P.z);
        c*=mix(vec3(.75,.66,.61),vec3(1.3,1.26,1.21),upper);
        float torso=1.-smoothstep(1.28,1.55,P.z);
        c*=1.-.66*torso*(1.-smoothstep(.16,.385,abs(P.x)));
-       c+=vec3(1.05,.75,.57)*pow(max(dot(R,normalize(vec3(-.76,.33,.52))),.0),20.);
-       c+=vec3(.09,.31,.61)*pow(max(dot(R,normalize(vec3(.92,.05,.29))),.0),19.);
+       c+=specularScale*vec3(1.05,.75,.57)*pow(max(dot(R,normalize(vec3(-.76,.33,.52))),.0),20.);
+       c+=specularScale*vec3(.09,.31,.61)*pow(max(dot(R,normalize(vec3(.92,.05,.29))),.0),19.);
        c+=vec3(.35,.075,.065)*smoothstep(1.83,2.09,P.z); 
-       c+=vec3(1.3,.83,.54)*pow(max(dot(normalize(vec3(-.86,-.21,.45)),R),0.),10.)*.52;
+       c+=specularScale*vec3(1.3,.83,.54)*pow(max(dot(normalize(vec3(-.86,-.21,.45)),R),0.),10.)*.52;
     }
     if(tag==2.){
        c=albedo*(1.09+.65*vis)+vec3(.014);
@@ -102,16 +104,16 @@ void main(){
        float planar=.43+.57*clamp(.4+.46*sin(N.x*8.1+N.y*14.6+N.z*4.8),0.,1.);
        c*=planar;
        float bevel=smoothstep(.892,.998,dot(normalize(vec3(N.x,N.y,.25)),normalize(vec3(-.546,-.82,.31))));
-       c+=vec3(.21,.84,.46)*bevel*smoothstep(.07,.50,N.z);
+       c+=specularScale*vec3(.21,.84,.46)*bevel*smoothstep(.07,.50,N.z);
        c+=vec3(.022,.178,.096)*under;
        vec3 pL=P-vec3(0.,-.28,.626);
        c+=vec3(.18,4.51,.87)*exp(-18.*max(0.,pL.z));
-       c+=vec3(.36,.95,.58)*smoothstep(.1,.27,abs(N.x))*pow(max(0.,R.z),24.);
+       c+=specularScale*vec3(.36,.95,.58)*smoothstep(.1,.27,abs(N.x))*pow(max(0.,R.z),24.);
        c+=vec3(.28,.24,.029)*max(.0,-N.x)*max(.0,-N.z);
-       c+=vec3(.32,.74,.58)*pow(max(dot(R,normalize(vec3(-.06,-.17,.99))),.0),24.);
-       c+=vec3(.24,.69,.39)*(edgeF+.04)*(.33+.59*max(R.z,0.));
-       c+=vec3(.84,.98,.92)*pow(max(dot(R,normalize(vec3(-.86,-.19,.68))),.0),33.)*2.;
-       c+=vec3(.2,.74,.47)*smoothstep(.74,.91,R.z)*.42;
+       c+=specularScale*vec3(.32,.74,.58)*pow(max(dot(R,normalize(vec3(-.06,-.17,.99))),.0),24.);
+       c+=specularScale*vec3(.24,.69,.39)*(edgeF+.04)*(.33+.59*max(R.z,0.));
+       c+=specularScale*vec3(.84,.98,.92)*pow(max(dot(R,normalize(vec3(-.86,-.19,.68))),.0),33.)*2.;
+       c+=specularScale*vec3(.2,.74,.47)*smoothstep(.74,.91,R.z)*.42;
     }
     if(tag==4.) c*=.47;
     if(tag==0. && metal<.16 && rough>.54){

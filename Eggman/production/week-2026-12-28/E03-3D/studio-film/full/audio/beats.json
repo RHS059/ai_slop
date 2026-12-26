@@ -15,7 +15,7 @@
       "start": 4,
       "end": 10,
       "text": "You tell Knuckles the straps will hold it together. He tightens them. You hit the winch.",
-      "action": "Knuckles tightens the straps to protect the Emerald. Eggman hits the winch with his own lunch bag beside him."
+      "action": "Knuckles tightens the straps to protect the Emerald. Eggman hits the winch."
     },
     {
       "start": 10,
@@ -38,8 +38,8 @@
     {
       "start": 28,
       "end": 34,
-      "text": "You turn around so fast the sandwich hits you in the face.",
-      "action": "Eggman banks hard. His sandwich flies out of the lunch bag and hits him in the face."
+      "text": "You turn around. You hit the winch.",
+      "action": "Eggman banks hard. Two failed pulls light up the red JAMMED warning. The pilots keep dancing and blowing party horns. Eggman forces the lever into REVERSE and the cable unspools."
     },
     {
       "start": 34,
@@ -51,7 +51,7 @@
       "start": 40,
       "end": 45,
       "text": "Knuckles hands you a parking ticket. “You’re still in my spot.”",
-      "action": "Ticket flaps against the windshield. Reveal a tiny reserved sign far below."
+      "action": "Knuckles hands Eggman a 500 parking ticket. The camera pulls back to reveal the reserved sign."
     }
   ]
 }

@@ -47,6 +47,16 @@
   {
     "shot": "shot10",
     "start": 1680,
+    "end": 1836
+  },
+  {
+    "shot": "shot14",
+    "start": 1836,
+    "end": 1911
+  },
+  {
+    "shot": "shot15",
+    "start": 1911,
     "end": 2040
   },
   {

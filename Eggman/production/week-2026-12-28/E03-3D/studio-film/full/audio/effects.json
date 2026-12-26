@@ -66,37 +66,61 @@
     "gain_db": 2.5
   },
   {
-    "event": "turn",
-    "source": [
-      29.71,
-      30.54
-    ],
-    "original_peak": 30.26,
+    "event": "bank",
+    "frame": 1734,
+    "time": 28.9,
+    "layers": [
+      "Air pass, turbine sweep",
+      "Turn sound from 29.74–30.58 s of the R8 effects stem"
+    ]
+  },
+  {
+    "event": "first blocked throw",
+    "frame": 1786,
+    "time": 29.767,
+    "layers": [
+      "Winch catch, stop and short fault buzzer"
+    ]
+  },
+  {
+    "event": "second blocked throw",
     "frame": 1816,
-    "time": 30.27,
-    "gain_db": 4.75
+    "time": 30.267,
+    "layers": [
+      "Winch catch, stop and short fault buzzer"
+    ]
   },
   {
-    "event": "sandwich",
-    "source": [
-      32.2,
-      32.78
-    ],
-    "original_peak": 32.45,
-    "frame": 1855,
-    "time": 30.92,
-    "gain_db": 9.1
+    "event": "party horns",
+    "frame": 1837,
+    "time": 30.617,
+    "layers": [
+      "Paper horns, fluttering reeds and scattered claps"
+    ]
   },
   {
-    "event": "bread slap",
-    "source": [
-      9.302,
-      9.432
-    ],
-    "original_peak": 9.36,
-    "frame": 1855,
-    "time": 30.91,
-    "gain_db": 4.5
+    "event": "strain",
+    "frame": 1924,
+    "time": 32.067,
+    "layers": [
+      "Lever hits the end stop again"
+    ]
+  },
+  {
+    "event": "reverse engaged",
+    "frame": 1973,
+    "time": 32.883,
+    "layers": [
+      "Release, status chime and low hit from the R8 lift effect"
+    ]
+  },
+  {
+    "event": "cable pays out",
+    "frame": 1995,
+    "time": 33.25,
+    "layers": [
+      "Electric motor spin-up, accelerating ratchet and dive"
+    ]
   },
   {
     "event": "emerald",

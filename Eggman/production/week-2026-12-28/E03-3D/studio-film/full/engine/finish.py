@@ -3,7 +3,7 @@ E03 picture finishing in the Town-Source export format.
 Run python3 full/engine/finish.py for the verified 45-second master or add test for a short proof.
 """
 from pathlib import Path
-import sys, subprocess as sp, hashlib, json, time, os
+import sys, subprocess as sp, hashlib, json, time, os, re
 from datetime import datetime
 import numpy as np
 base=Path(__file__).resolve().parents[1]
@@ -43,7 +43,10 @@ cc_text=cc.read_text()
 assert 'PlayResX: 1080' in cc_text and 'PlayResY: 1920' in cc_text and cc_text.count('Dialogue:')>20
 sources_path=work/('proof.txt' if test else 'inputs.txt')
 sources_path.write_text(''.join(sources))
-pinned={str(p):digest(p) for p in (sfx,cc)}
+# Record the exact timeline, scene director, shader and packed audio used for this master.
+inputs=(sfx,cc,Path('timeline.json'),Path('director/film.py'),Path('director/action.py'),Path('engine/run.mjs'),Path('engine/shader.mjs'),Path('engine/passes.mjs'))
+pinned={str(p):digest(p) for p in inputs}
+scale=float(re.search(r'const float specularScale = ([0-9.]+)',Path('engine/shader.mjs').read_text()).group(1))
 log('rendering captions',count,'frames')
 vf='setpts=N/(60*TB),scale=1080:1920:flags=lanczos:in_color_matrix=bt601:out_color_matrix=bt709,setsar=1,format=yuv420p,ass='+str(cc)
 t0=time.perf_counter()
@@ -52,7 +55,7 @@ if 'check' not in sys.argv:
         '-map','0:v:0','-map','1:a:0','-t',total,'-vf',vf,'-c:v','libx264','-threads','5','-preset','superfast','-crf','16',
         '-maxrate','14900k','-bufsize','18M','-g','120','-r','60','-profile:v','high','-level:v','4.2','-color_primaries','bt709','-colorspace','bt709','-color_trc','bt709',
         '-c:a','aac','-ar','48000','-ac','2','-b:a','192k','-movflags','+faststart','-metadata','title=You Trick Knuckles Into Helping You Steal the Master Emerald','-y',temp)
-    assert all(digest(path)==v for path,v in pinned.items()),'Mix or captions changed during export'
+    assert all(digest(path)==v for path,v in pinned.items()),'An input changed during export'
     assert temp.stat().st_size<100*1024**2
     temp.replace(out)
 v,a=probe(out)
@@ -61,7 +64,7 @@ assert int(v['nb_frames'])==count and abs(float(v['duration'])-total)<.001
 assert a['codec_name']=='aac' and a['sample_rate']=='48000' and a['channels']==2 and abs(float(a['duration'])-total)<.015
 encode=time.perf_counter()-t0
 log('full file decode',out.stat().st_size,'bytes',encode,'mux seconds')
-stamps=[.56,2.47,3.66,4.92,6.6,7.85,8.88,9.66,10.94,11.79,12.54,14.16,15.32,16.9,19.33,21.14,23.13,25.26,26.58,27.5,29.4,31.31,33.41,34.4,35.21,36.76,37.5,39.14,40.52,42.5,44.56,44.95]
+stamps=[.56,2.47,3.66,4.92,6.6,7.85,8.88,9.66,10.94,11.79,12.54,14.16,15.32,16.9,19.33,21.14,23.13,25.26,26.58,27.5,29.92,31.57,33.21,34.4,35.21,36.76,37.5,39.14,40.52,42.5,44.56,44.95]
 samples=[round(s*60) for s in stamps if round(s*60)<count]
 w=3 if test else 8
 h=(len(samples)+w-1)//w
@@ -82,7 +85,7 @@ c1,c2=a1[:n],a2[:n]
 corr=float((c1*c2).sum()/np.sqrt((c1*c1).sum()*(c2*c2).sum()))
 assert corr>.97,corr
 record=dict(file=out.name,bytes=out.stat().st_size,width=v['width'],height=v['height'],frames=count,fps=60,duration=total,sourceWidth=540,sourceHeight=960,
-       codec=v['codec_name'],audio=a['codec_name'],sampleRate=int(a['sample_rate']),audioCorrelation=corr,captionCount=cc_text.count('Dialogue:'),
+       specularScale=scale,codec=v['codec_name'],audio=a['codec_name'],sampleRate=int(a['sample_rate']),audioCorrelation=corr,captionCount=cc_text.count('Dialogue:'),
        sha256=digest(out),md5=hashlib.md5(out.read_bytes()).hexdigest(),minimumLuma=float(min(luma)),maximumLuma=float(max(luma)),minimumContrast=float(min(spread)),
        longestLowMotionFrames=int(max(holds)),duplicateSamples=int(sum(diffs==0)),capturedFrames=samples,inputs=pinned,
        exportSeconds=encode,decodeCheckSeconds=time.perf_counter()-t0-encode,renderShots=timings)

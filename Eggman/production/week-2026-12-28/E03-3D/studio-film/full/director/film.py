@@ -12,7 +12,10 @@ root=dst.parent
 orig=root/'stage/src/scenes'
 bounds=[0,4,8.4,10,11.9,14.35,16,22,24.1,28,34,36,40,45]
 cuts=[dict(shot='shot%02d'%i,start=round(a*60),end=round(b*60)) for i,(a,b) in enumerate(zip(bounds,bounds[1:]),1)]
-(dst/'timeline.json').write_text(json.dumps(cuts,indent=2))
+# Leave the original shot IDs stable while intercutting a return to the hangar.
+cuts[9]['end']=1836
+cuts.extend([dict(shot='shot14',start=1836,end=1911),dict(shot='shot15',start=1911,end=2040)])
+(dst/'timeline.json').write_text(json.dumps(sorted(cuts,key=lambda cut:cut['start']),indent=2))
 I=Matrix.Identity(4); T=Matrix.Translation
 def sca(x,y=None,z=None):return Matrix.Diagonal((x,x if y is None else y,x if z is None else z,1.))
 def rot(x=0,y=0,z=0):return Euler(tuple(rad(j)for j in (x,y,z))).to_matrix().to_4x4()

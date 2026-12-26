@@ -34,10 +34,8 @@ Dialogue: 0,0:00:24.13,0:00:25.13,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}EVERY PI
 Dialogue: 0,0:00:25.13,0:00:25.70,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}IN THE HANGAR
 Dialogue: 0,0:00:25.70,0:00:26.60,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}AT YOUR SURPRISE
 Dialogue: 0,0:00:26.60,0:00:27.86,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}{\c&H004BD9FF&}VICTORY{\c&H00FFFFFF&} PARTY.
-Dialogue: 0,0:00:28.41,0:00:28.90,Town,,0,0,0,,{\an5\pos(511,1490)\fs68}YOU TURN
-Dialogue: 0,0:00:28.90,0:00:30.00,Town,,0,0,0,,{\an5\pos(511,1490)\fs68}AROUND SO FAST
-Dialogue: 0,0:00:30.00,0:00:31.08,Town,,0,0,0,,{\an5\pos(511,1490)\fs68}THE {\c&H004BD9FF&}SANDWICH{\c&H00FFFFFF&} HITS
-Dialogue: 0,0:00:31.08,0:00:32.11,Town,,0,0,0,,{\an5\pos(511,1490)\fs68}YOU IN THE FACE.
+Dialogue: 0,0:00:28.41,0:00:29.43,Town,,0,0,0,,{\an5\pos(511,1490)\fs68}YOU TURN {\c&H004BD9FF&}AROUND{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:31.90,0:00:33.21,Town,,0,0,0,,{\an5\pos(511,1560)\fs68}YOU HIT THE {\c&H004BD9FF&}WINCH{\c&H00FFFFFF&}.
 Dialogue: 0,0:00:34.00,0:00:34.75,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}YOU SLAM
 Dialogue: 0,0:00:34.75,0:00:36.00,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE {\c&H004BD9FF&}EMERALD{\c&H00FFFFFF&} BACK.
 Dialogue: 0,0:00:36.30,0:00:37.51,Town,,0,0,0,,{\an5\pos(511,1448)\fs68}THE ISLAND STOPS
