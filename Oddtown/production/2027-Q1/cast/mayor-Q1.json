@@ -1,0 +1,74 @@
+{
+  "T35": {
+    "beats": "Mayor Gilt wants a penny for every photo of his statue. He holds out his hat. The statue does too. I aim my camera at a fly on his nose.",
+    "payoff": "He swats. The giant hat tips over. A hundred pennies roll back to the crowd. I get a perfect picture of his face.",
+    "camera": "Match the two tilted hats. Stay low for the rolling pennies, then freeze on Gilt’s photo.",
+    "sound": "Single penny ping, fly buzz, shower of coins and a camera click.",
+    "closing": "What would you make the statue do?"
+  },
+  "T65": {
+    "beats": "Mayor Gilt wrote that rule. He gets half of every sale. The baker bids two buttons for a dough kneader. I bid my whole jar.",
+    "payoff": "Gilt wakes up with half my buttons. I hand him a needle and Dad’s coat. He’s still sewing at dinner.",
+    "camera": "Show Gilt’s signature on the sign. Track one brass button from the jar to his needle.",
+    "sound": "Noon chime, sleepy snort, rattling buttons and thread pulling tight."
+  },
+  "T95": {
+    "beats": "Mayor Gilt steps on a fin. A tail fills the square. I draw a river to the fountain. He hops aboard with a roll of tickets.",
+    "payoff": "He sells every seat on the whale. I draw a little boat behind it. The whale buys a ticket to ride in my boat.",
+    "camera": "Follow the chalk river into a wide reveal of the tiny boat beside the whale.",
+    "sound": "Chalk drag, tail slap, rapid ticket tears and one very low whale call.",
+    "closing": "What would you draw for the whale?"
+  },
+  "T100": {
+    "beats": "Mayor Gilt rents out ladders. Just as I reach the top, he adds a tall hat. I point to a shiny penny beside his shoe.",
+    "payoff": "He bends down. The fog sinks. Everybody walks home for free. He spends ten minutes trying to pick up a penny I drew in chalk.",
+    "camera": "Track up the ladder, then drop with the fog. End level with the chalk penny.",
+    "sound": "Ladder creaks, hat pop, chalk scratch and a fingernail tapping stone."
+  },
+  "T133": {
+    "beats": "Mayor Gilt charges a penny per corner. I round the lid. He points to my sandwich. I point to his ticket. Four corners.",
+    "payoff": "He pays me four pennies. I point to his book of tickets. He hands me the whole bag.",
+    "camera": "Count the corners with a finger. Pull back from one ticket to a thick pad in Gilt’s hand.",
+    "sound": "Four pencil taps, four penny pings and a heavy coin bag landing.",
+    "closing": "What else would you fine him for?"
+  },
+  "T137": {
+    "beats": "I spot two top hats under the model bank. We lift the roof. Mayor Gilt and his tiny double are tugging on the same penny.",
+    "payoff": "I offer two smaller coins. Both mayors reach for the bigger one. The penny rolls off to a tiny kid buying a full-size ice cream.",
+    "camera": "Start tight on two matching hats. Follow the loose penny down the model street to the towering cone.",
+    "sound": "Two grunts an octave apart, a coin wobble and an ice cream bell.",
+    "closing": "What could a tiny kid buy with one penny?"
+  },
+  "T154": {
+    "beats": "Mayor Gilt gets a penny for every minute he speaks. That’s his seventh welcome. A pigeon’s standing on REPEAT. I toss a crumb.",
+    "payoff": "One step to the right. Three hours of speeches come out in a squeak. His meter hasn’t reached a minute.",
+    "camera": "Keep the meter beside his shoulder. Cut to the pigeon stepping onto fast-forward, then back to zero.",
+    "sound": "Slow meter tick, two pigeon steps, fast speech squeak and an empty cash drawer."
+  },
+  "T182": {
+    "beats": "Mayor Gilt pins the gold medal on himself. The carpet slips away under a locked door. I look through the mail slot. A mop is riding on it.",
+    "payoff": "The janitor’s been polishing the hall since dawn. The carpet brings him onstage. Gilt hands him the medal. The janitor hands Gilt the mop.",
+    "camera": "Start on the medal. Follow the carpet to the mop, then frame the whole handoff in one shot.",
+    "sound": "Medal clasp, carpet flutter, squeaky wheels and the first wet swish."
+  },
+  "T206": {
+    "hook": "In this town, every road has a tiny copy inside the mayor’s hat. Our bus just passed my house three times.",
+    "beats": "Mayor Gilt tied our street into a loop so we’d keep paying his toll. I lift the brim and slip the knot loose.",
+    "payoff": "Our bus gets to school. His toll booth lands in his driveway. Now he pays every time he backs out.",
+    "camera": "Match the passing bus to the loop under Gilt’s hat. Hold on the tiny gate blocking his bumper.",
+    "sound": "Three identical bus horns, one knot snapping free and a toll arm clunk.",
+    "closing": "Where would you move his toll booth?"
+  },
+  "T245": {
+    "beats": "Mayor Gilt wants the red for his sash. My friend needs his scarf. I remember the blue ice pop I just ate and stick out my tongue.",
+    "payoff": "The bridge takes blue. My friend gets his scarf. Gilt likes his new purple sash so much he orders another ice pop.",
+    "camera": "Keep the scarf red in frame as the blue travels from tongue to sash.",
+    "sound": "Turnstile clack, icy slurp, a color swoosh and a second wrapper tearing."
+  },
+  "T272": {
+    "beats": "Mayor Gilt puts a gold chin on the ballot. Grandma enters hers for free. When the ribbon slips, she holds it under her chin so I can tie the bow.",
+    "payoff": "Grandma wins. Gilt tries her chin on. One perfect bow. I give him the spool. Six hundred to go.",
+    "camera": "Cut from the gold chin to Grandma catching the ribbon. Pull back from Gilt’s first bow to the full spool.",
+    "sound": "Gold clink, ribbon zip, one tight knot and a spool rolling away."
+  }
+}
