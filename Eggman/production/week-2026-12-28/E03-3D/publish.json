@@ -1,0 +1,23 @@
+{
+  "episode": "E03",
+  "platform": "YouTube Shorts",
+  "video_id": "1Woyqnsg5YU",
+  "url": "https://youtube.com/shorts/1Woyqnsg5YU",
+  "channel": "Oddtown",
+  "channel_id": "UCH7IPf3Oj065JVC_ZXHOuaQ",
+  "published_date": "2026-12-26",
+  "timezone": "America/Chicago",
+  "visibility": "public",
+  "checks": "Completed with no issues",
+  "title": "You Trick Knuckles Into Helping You Steal the Master Emerald #Shorts",
+  "description": "You’re Dr. Eggman. You’ve tricked Knuckles into lifting the Master Emerald. There’s just one problem. Where did you park the Egg Carrier?\n\nUnofficial Sonic fan animation with AI-assisted narration. #Sonic #Knuckles #Eggman",
+  "hashtags": [
+    "#Shorts",
+    "#Sonic",
+    "#Knuckles",
+    "#Eggman"
+  ],
+  "file_sha256": "f3cfb2b0abfccb928a4a285da2cb0c8baf7d7c528128c0fef71d7077df9171a7",
+  "source_commit": "ad87cd7c92feaaa45a40b76419ec8129fcb6e20e",
+  "render_report": "studio-film/proof/verify.json"
+}
