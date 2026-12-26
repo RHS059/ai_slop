@@ -1,0 +1,72 @@
+{
+  "file": "E08-Sonic-Needs-You-to-Slow-Down.mp4",
+  "bytes": 76210834,
+  "sha256": "3642be4f453644ea681396f7bdb095ae0a45f46837e3d8320c08f3fcf91a903d",
+  "parts": [
+    {
+      "name": "E08-Sonic-Needs-You-to-Slow-Down.mp4.001",
+      "bytes": 6000000,
+      "sha256": "492e320ef70c465b583d8a3560196a5cbd138e4af286c8f960ae0d0dac46b8ff"
+    },
+    {
+      "name": "E08-Sonic-Needs-You-to-Slow-Down.mp4.002",
+      "bytes": 6000000,
+      "sha256": "5991a13b19229d4d0f39d0c0c47f73583a80c78f1e14363f689d10afb84e7f25"
+    },
+    {
+      "name": "E08-Sonic-Needs-You-to-Slow-Down.mp4.003",
+      "bytes": 6000000,
+      "sha256": "570498db70c1fa6a6b4125477e62ffabd48663f5fc41ae9e5a56946221242597"
+    },
+    {
+      "name": "E08-Sonic-Needs-You-to-Slow-Down.mp4.004",
+      "bytes": 6000000,
+      "sha256": "a7a9acd09210129d2ffc505bdc6ea06ae3291fa8af28f20f52e7d65cefcc6d25"
+    },
+    {
+      "name": "E08-Sonic-Needs-You-to-Slow-Down.mp4.005",
+      "bytes": 6000000,
+      "sha256": "99a676dfdf03f2a22b6019a5f03dab11afd2822dab477561af45546c5e94438e"
+    },
+    {
+      "name": "E08-Sonic-Needs-You-to-Slow-Down.mp4.006",
+      "bytes": 6000000,
+      "sha256": "5440cb53028952d9626af4b02aacd18c17150262a1f3eec4de7b2156955137bd"
+    },
+    {
+      "name": "E08-Sonic-Needs-You-to-Slow-Down.mp4.007",
+      "bytes": 6000000,
+      "sha256": "4a4004800f103ea9a91e959ecd713e2a00e93590ef6282fcaa90da07106ec525"
+    },
+    {
+      "name": "E08-Sonic-Needs-You-to-Slow-Down.mp4.008",
+      "bytes": 6000000,
+      "sha256": "09623803c66473f9d28544b6e3f6eba765727892816cc875573a9b07438e6f30"
+    },
+    {
+      "name": "E08-Sonic-Needs-You-to-Slow-Down.mp4.009",
+      "bytes": 6000000,
+      "sha256": "dea5c739d910dafd4f8162faa49fa99729d4c4186c129d9530aabec5c6d3d3bc"
+    },
+    {
+      "name": "E08-Sonic-Needs-You-to-Slow-Down.mp4.010",
+      "bytes": 6000000,
+      "sha256": "622c881358bf6c147171b47a2f05fbb81d9d8ffd4f82ad91f80acbcf9cd848ba"
+    },
+    {
+      "name": "E08-Sonic-Needs-You-to-Slow-Down.mp4.011",
+      "bytes": 6000000,
+      "sha256": "52a37202f1e7059709d87989cf716383d178bc7dfb1a52697627c98a92b25d44"
+    },
+    {
+      "name": "E08-Sonic-Needs-You-to-Slow-Down.mp4.012",
+      "bytes": 6000000,
+      "sha256": "0b27df621a8b8d2af307e295be26c76768f766bb6029248903b7093c540c6727"
+    },
+    {
+      "name": "E08-Sonic-Needs-You-to-Slow-Down.mp4.013",
+      "bytes": 4210834,
+      "sha256": "25c6916087902858e9adadd7bac5a85ef303b62d46cf97d3eb88548e971fb5cb"
+    }
+  ]
+}
