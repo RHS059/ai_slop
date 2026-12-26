@@ -1,0 +1,19 @@
+{
+  "episode": "T50",
+  "title": "I Hired a Puddle",
+  "seconds": 40,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "capture": [
+    540,
+    960
+  ],
+  "frames": 2400,
+  "shots": 22,
+  "captions": 32,
+  "renderer": "Oddtown Three.js r180",
+  "sha256": "d52d5ae7d704687bbdae99f9911e16baf826dfc29671d325b1535dd979036de3",
+  "bytes": 28681155,
+  "file": "T50-I-Hired-a-Puddle.mp4"
+}

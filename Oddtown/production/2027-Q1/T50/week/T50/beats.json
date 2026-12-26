@@ -1,0 +1,81 @@
+{
+  "id": "T50",
+  "title": "I Hired a Puddle",
+  "fps": 60,
+  "duration": 40,
+  "frames": 2400,
+  "beats": [
+    {
+      "start": 0,
+      "end": 4.8,
+      "text": "In this town, puddles copy one thing for a penny.",
+      "action": "A penny glints above the puddle."
+    },
+    {
+      "start": 4.8,
+      "end": 7.7,
+      "text": "I need two clean shoes.",
+      "action": "Joe holds up the clean left shoe."
+    },
+    {
+      "start": 7.7,
+      "end": 12.1,
+      "text": "I put my good shoe by the water and toss in a penny.",
+      "action": "The penny sinks beside the shoe."
+    },
+    {
+      "start": 12.1,
+      "end": 15.1,
+      "text": "Out comes another left shoe.",
+      "action": "The two sets of toes point the same way."
+    },
+    {
+      "start": 15.1,
+      "end": 18.4,
+      "text": "I wave my right hand at the mirror.",
+      "action": "Joe raises his right hand."
+    },
+    {
+      "start": 18.4,
+      "end": 21.4,
+      "text": "My reflection waves its left.",
+      "action": "The left hand rises in the mirror."
+    },
+    {
+      "start": 21.4,
+      "end": 23.4,
+      "text": "Wait a minute.",
+      "action": "Joe turns toward the puddle."
+    },
+    {
+      "start": 23.4,
+      "end": 27.4,
+      "text": "I set the mirror beside the puddle.",
+      "action": "The mirror sits level with the water."
+    },
+    {
+      "start": 27.4,
+      "end": 31.3,
+      "text": "This time, I pay it to copy the reflection.",
+      "action": "A second penny lands beneath the reflected shoe."
+    },
+    {
+      "start": 31.3,
+      "end": 33.6,
+      "text": "One right shoe!",
+      "action": "Joe slips the new shoe onto his right foot."
+    },
+    {
+      "start": 33.6,
+      "end": 36.7,
+      "text": "The puddle keeps the extra left as a boat.",
+      "action": "The spare left shoe bobs away."
+    },
+    {
+      "start": 36.7,
+      "end": 40,
+      "text": "What would you copy for a penny?",
+      "action": "Joe points at the floating shoe."
+    }
+  ]
+}

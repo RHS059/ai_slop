@@ -1,1 +1,14 @@
-{"id":"T50","status":"in_progress"}
+{
+  "id": "T50",
+  "status": "blocked",
+  "master": {
+    "file": "T50-I-Hired-a-Puddle.mp4",
+    "bytes": 28681155,
+    "frames": 2400,
+    "fps": 60,
+    "sha256": "d52d5ae7d704687bbdae99f9911e16baf826dfc29671d325b1535dd979036de3"
+  },
+  "blockers": [
+    "youtube_daily_limit"
+  ]
+}

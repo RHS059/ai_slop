@@ -1,0 +1,32 @@
+{
+  "file": "T50-I-Hired-a-Puddle.mp4",
+  "bytes": 28681155,
+  "sha256": "d52d5ae7d704687bbdae99f9911e16baf826dfc29671d325b1535dd979036de3",
+  "parts": [
+    {
+      "name": "T50-I-Hired-a-Puddle.mp4.001",
+      "bytes": 6000000,
+      "sha256": "239aadcc91e9ceaa84d85990d85ae93c322a102af4fd3c2c0def0b8e56055efa"
+    },
+    {
+      "name": "T50-I-Hired-a-Puddle.mp4.002",
+      "bytes": 6000000,
+      "sha256": "610d74770b62b79f187c67bc4dff582ddeedfa30b348e3a5b5cf79704a3817f1"
+    },
+    {
+      "name": "T50-I-Hired-a-Puddle.mp4.003",
+      "bytes": 6000000,
+      "sha256": "033ac41d76fbd919724193c7b627a5e86c377fb75f1e2517ab58b03cee98c108"
+    },
+    {
+      "name": "T50-I-Hired-a-Puddle.mp4.004",
+      "bytes": 6000000,
+      "sha256": "f7b37b2a8d5f29dbde835c3cdc3c44814df6686197d51175a8ddda902d96a554"
+    },
+    {
+      "name": "T50-I-Hired-a-Puddle.mp4.005",
+      "bytes": 4681155,
+      "sha256": "b17c88aeb51eee115c6f05aa7025c4d078ed960b54add6040ed235bbfc6edb84"
+    }
+  ]
+}

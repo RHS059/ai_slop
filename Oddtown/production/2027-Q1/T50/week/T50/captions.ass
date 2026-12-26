@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.87,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN THIS {\c&H004BD9FF&}TOWN{\c&H00FFFFFF&},
+Dialogue: 0,0:00:00.87,0:00:01.95,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}PUDDLES{\c&H00FFFFFF&} {\c&H004BD9FF&}COPY{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.95,0:00:02.48,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ONE THING
+Dialogue: 0,0:00:02.48,0:00:04.70,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}FOR A {\c&H004BD9FF&}PENNY{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:04.70,0:00:05.58,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I NEED TWO
+Dialogue: 0,0:00:05.58,0:00:07.70,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}CLEAN {\c&H004BD9FF&}SHOES{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:07.70,0:00:08.35,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I PUT MY
+Dialogue: 0,0:00:08.35,0:00:08.83,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}GOOD {\c&H004BD9FF&}SHOE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.83,0:00:09.57,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}BY THE WATER
+Dialogue: 0,0:00:09.57,0:00:10.52,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AND TOSS IN
+Dialogue: 0,0:00:10.52,0:00:12.10,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}A {\c&H004BD9FF&}PENNY{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:12.10,0:00:12.82,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}OUT COMES
+Dialogue: 0,0:00:12.82,0:00:13.27,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ANOTHER
+Dialogue: 0,0:00:13.27,0:00:15.08,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}LEFT{\c&H00FFFFFF&} {\c&H004BD9FF&}SHOE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:15.08,0:00:15.68,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I WAVE MY
+Dialogue: 0,0:00:15.68,0:00:16.12,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}RIGHT{\c&H00FFFFFF&} {\c&H004BD9FF&}HAND{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.12,0:00:18.23,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AT THE {\c&H004BD9FF&}MIRROR{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:18.23,0:00:19.23,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}MY {\c&H004BD9FF&}REFLECTION{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.23,0:00:21.43,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WAVES ITS {\c&H004BD9FF&}LEFT{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:21.43,0:00:23.38,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WAIT A MINUTE.
+Dialogue: 0,0:00:23.38,0:00:24.47,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}I SET THE {\c&H004BD9FF&}MIRROR{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.47,0:00:27.22,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}BESIDE THE PUDDLE.
+Dialogue: 0,0:00:27.22,0:00:27.92,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THIS TIME,
+Dialogue: 0,0:00:27.92,0:00:28.95,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I PAY IT TO
+Dialogue: 0,0:00:28.95,0:00:29.55,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}COPY{\c&H00FFFFFF&} THE
+Dialogue: 0,0:00:29.55,0:00:31.33,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}REFLECTION{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:31.33,0:00:33.58,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ONE {\c&H004BD9FF&}RIGHT{\c&H00FFFFFF&} {\c&H004BD9FF&}SHOE{\c&H00FFFFFF&}!
+Dialogue: 0,0:00:33.58,0:00:34.73,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}THE PUDDLE KEEPS
+Dialogue: 0,0:00:34.73,0:00:35.50,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE EXTRA {\c&H004BD9FF&}LEFT{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.50,0:00:37.05,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AS A {\c&H004BD9FF&}BOAT{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:37.05,0:00:37.67,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WHAT WOULD YOU
+Dialogue: 0,0:00:37.67,0:00:40.00,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}{\c&H004BD9FF&}COPY{\c&H00FFFFFF&} FOR A {\c&H004BD9FF&}PENNY{\c&H00FFFFFF&}?
