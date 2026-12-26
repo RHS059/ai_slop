@@ -1,0 +1,19 @@
+{
+  "episode": "T26",
+  "title": "My Tooth Paid Rent",
+  "seconds": 42,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "capture": [
+    540,
+    960
+  ],
+  "frames": 2520,
+  "shots": 21,
+  "captions": 32,
+  "renderer": "Oddtown Three.js r180",
+  "sha256": "a05b88ab77fba612bf4b2e072a3153fbdf5b54dcea27508edcaea0ebbedebba8",
+  "bytes": 28429627,
+  "file": "T26-My-Tooth-Paid-Rent.mp4"
+}

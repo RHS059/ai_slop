@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.17,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN THIS TOWN,
+Dialogue: 0,0:00:01.17,0:00:01.93,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}LOOSE TEETH{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.93,0:00:02.68,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}GET THEIR OWN
+Dialogue: 0,0:00:02.68,0:00:04.65,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}BANK ACCOUNTS{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:04.65,0:00:05.43,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}MINE JUST
+Dialogue: 0,0:00:05.43,0:00:07.42,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}PAID RENT{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:07.42,0:00:07.93,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I FOLLOW
+Dialogue: 0,0:00:07.93,0:00:09.22,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE {\c&H004BD9FF&}RECEIPT{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.22,0:00:11.50,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}TO {\c&H004BD9FF&}BOX SIX{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:11.50,0:00:12.28,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}BEHIND ITS
+Dialogue: 0,0:00:12.28,0:00:13.98,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}LITTLE {\c&H004BD9FF&}CURTAIN{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.98,0:00:15.37,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}SITS MY {\c&H004BD9FF&}TOOTH{\c&H00FFFFFF&},
+Dialogue: 0,0:00:15.37,0:00:17.23,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}READING A {\c&H004BD9FF&}PAPER{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:17.23,0:00:18.03,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IT EVEN HAS
+Dialogue: 0,0:00:18.03,0:00:20.27,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}A TINY {\c&H004BD9FF&}LAMP{\c&H00FFFFFF&}!
+Dialogue: 0,0:00:20.27,0:00:20.87,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I SLIDE
+Dialogue: 0,0:00:20.87,0:00:22.02,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}A {\c&H004BD9FF&}MOVING BOX{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.02,0:00:24.18,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}UNDER THE DOOR.
+Dialogue: 0,0:00:24.18,0:00:24.82,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IT PACKS
+Dialogue: 0,0:00:24.82,0:00:26.12,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE {\c&H004BD9FF&}PAPER{\c&H00FFFFFF&},
+Dialogue: 0,0:00:26.12,0:00:27.55,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE {\c&H004BD9FF&}LAMP{\c&H00FFFFFF&},
+Dialogue: 0,0:00:27.55,0:00:28.97,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AND ONE {\c&H004BD9FF&}SOCK{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:28.97,0:00:29.77,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THEN IT MOVES
+Dialogue: 0,0:00:29.77,0:00:30.87,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}INTO THE {\c&H004BD9FF&}GAP{\c&H00FFFFFF&}
+Dialogue: 0,0:00:30.87,0:00:31.63,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN {\c&H004BD9FF&}GRANDMA{\c&H00FFFFFF&}’S
+Dialogue: 0,0:00:31.63,0:00:33.93,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}GRIN{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:33.93,0:00:34.80,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}SHE SENDS ME
+Dialogue: 0,0:00:34.80,0:00:35.33,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE {\c&H004BD9FF&}FIRST{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.33,0:00:38.57,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}MONTH’S {\c&H004BD9FF&}RENT{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:38.57,0:00:39.37,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WHAT WOULD
+Dialogue: 0,0:00:39.37,0:00:40.03,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}A {\c&H004BD9FF&}TOOTH{\c&H00FFFFFF&}
+Dialogue: 0,0:00:40.03,0:00:42.00,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}BUY {\c&H004BD9FF&}FIRST{\c&H00FFFFFF&}?

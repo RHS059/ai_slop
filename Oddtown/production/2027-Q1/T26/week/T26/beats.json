@@ -1,0 +1,69 @@
+{
+  "id": "T26",
+  "title": "My Tooth Paid Rent",
+  "fps": 60,
+  "duration": 42,
+  "frames": 2520,
+  "beats": [
+    {
+      "start": 0,
+      "end": 4.7,
+      "text": "In this town, loose teeth get their own bank accounts.",
+      "action": "A molar springs up by Joe’s cheek outside the bank. He catches a receipt."
+    },
+    {
+      "start": 4.7,
+      "end": 7.4,
+      "text": "Mine just paid rent.",
+      "action": "The rent receipt spins into view."
+    },
+    {
+      "start": 7.4,
+      "end": 11.5,
+      "text": "I follow the receipt to box six.",
+      "action": "Joe follows the clue into the vault. Drawer six opens."
+    },
+    {
+      "start": 11.5,
+      "end": 16.8,
+      "text": "Behind its little curtain sits my tooth, reading a paper.",
+      "action": "The camera travels between velvet curtains. A tiny reader lowers its newspaper."
+    },
+    {
+      "start": 16.8,
+      "end": 19.9,
+      "text": "It even has a tiny lamp!",
+      "action": "The molar clicks on the brass desk lamp."
+    },
+    {
+      "start": 19.9,
+      "end": 24.1,
+      "text": "I slide a moving box under the door.",
+      "action": "Joe sends a flat moving carton under the curtain. Its sides unfold."
+    },
+    {
+      "start": 24.1,
+      "end": 28.6,
+      "text": "It packs the paper, the lamp, and one sock.",
+      "action": "Newspaper, lamp and a striped sock jump into the moving box."
+    },
+    {
+      "start": 28.6,
+      "end": 33.3,
+      "text": "Then it moves into the gap in Grandma’s grin.",
+      "action": "The tooth leaps into the gap in Grandma’s smile."
+    },
+    {
+      "start": 33.3,
+      "end": 38.4,
+      "text": "She sends me the first month’s rent.",
+      "action": "A coin rolls across the counter to Joe."
+    },
+    {
+      "start": 38.4,
+      "end": 42,
+      "text": "What would a tooth buy first?",
+      "action": "A tiny tenant with a new pair of striped socks waves goodbye."
+    }
+  ]
+}

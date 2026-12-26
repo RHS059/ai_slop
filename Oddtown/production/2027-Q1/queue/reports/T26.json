@@ -1,4 +1,11 @@
 {
   "id": "T26",
-  "status": "in_progress"
+  "status": "ready_for_review",
+  "master": {
+    "file": "T26-My-Tooth-Paid-Rent.mp4",
+    "bytes": 28429627,
+    "frames": 2520,
+    "fps": 60,
+    "sha256": "a05b88ab77fba612bf4b2e072a3153fbdf5b54dcea27508edcaea0ebbedebba8"
+  }
 }
