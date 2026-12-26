@@ -1,0 +1,42 @@
+{
+  "file": "T24-The-Wrong-Wish-Came-True.mp4",
+  "bytes": 39087803,
+  "sha256": "0e6932f9926a52caa2b9f6d262fea1a970ce72a2bcf6d5ded87eadafd8ef4d2e",
+  "parts": [
+    {
+      "name": "T24-The-Wrong-Wish-Came-True.mp4.001",
+      "bytes": 6000000,
+      "sha256": "d10cb85c2f71cb06c537a5e6434825cea62548d1994b106bd1b5cd380f72077f"
+    },
+    {
+      "name": "T24-The-Wrong-Wish-Came-True.mp4.002",
+      "bytes": 6000000,
+      "sha256": "01c60e77b98cb64324f5d5b8c2394e75dff784f9af9719b0683bb61423c79d7f"
+    },
+    {
+      "name": "T24-The-Wrong-Wish-Came-True.mp4.003",
+      "bytes": 6000000,
+      "sha256": "aa2c8c70f7eb949b4b1932c6e774c828637edf32844acee873b378b6434f963e"
+    },
+    {
+      "name": "T24-The-Wrong-Wish-Came-True.mp4.004",
+      "bytes": 6000000,
+      "sha256": "7a9546d2b08035b1237f93bf869e5349318df5bf507dd291a0fce26c7c29eac8"
+    },
+    {
+      "name": "T24-The-Wrong-Wish-Came-True.mp4.005",
+      "bytes": 6000000,
+      "sha256": "3438d1547a1106c402404b8e49ce6284433253e503b165c78c1c75b660d6d133"
+    },
+    {
+      "name": "T24-The-Wrong-Wish-Came-True.mp4.006",
+      "bytes": 6000000,
+      "sha256": "a7a23c61d9a713e710b654548ce4a1f02261b02a3af7023ccb766eb5dd242208"
+    },
+    {
+      "name": "T24-The-Wrong-Wish-Came-True.mp4.007",
+      "bytes": 3087803,
+      "sha256": "0c15f93312f72750faa9b8af25388574f47be11bc198d6bfa04d7ca0580c6069"
+    }
+  ]
+}

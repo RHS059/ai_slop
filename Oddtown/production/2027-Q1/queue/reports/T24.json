@@ -1,4 +1,11 @@
 {
   "id": "T24",
-  "status": "in_progress"
+  "status": "ready_for_review",
+  "master": {
+    "file": "T24-The-Wrong-Wish-Came-True.mp4",
+    "bytes": 39087803,
+    "sha256": "0e6932f9926a52caa2b9f6d262fea1a970ce72a2bcf6d5ded87eadafd8ef4d2e",
+    "frames": 2580,
+    "fps": 60
+  }
 }
