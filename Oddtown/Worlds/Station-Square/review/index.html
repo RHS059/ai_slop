@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Station Square · 3D review · Shorts Studio</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="./review.css">
+</head>
+<body>
+<header>
+ <a class="brand" href="#station/loop-map" aria-label="Station Square map"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M2 7l9-5v22l-9 5zm11 0l9-5v22l-9 5zm11 0l6-3v21l-6 4z"/></svg><b>Shorts Studio</b></a>
+ <span class="divider"></span><span class="episode">Station Square</span><span class="kind">3D review</span>
+ <button id="still" title="Save this camera as a 4K PNG" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Save 4K</button>
+ <button id="guide" aria-label="Controls and credits" title="Controls and credits">?</button>
+</header>
+<nav id="groups" aria-label="Review sections"></nav>
+<main>
+ <section id="stage" aria-label="3D viewport">
+  <div id="window">
+   <div id="picture"><img id="cover" alt="Station Square overview" src="./station/review/overview.webp"><canvas id="scene" tabindex="0" aria-label="3D model. Drag to orbit, scroll to zoom, Shift and drag to pan." hidden></canvas><div id="map" hidden role="group" aria-label="Visit a location"><svg aria-hidden="true"></svg></div></div>
+  </div>
+  <div id="walkbar" hidden>
+   <div class="walkhead"><b id="walktitle">Beach walk</b><span id="walkhelp">Drag the slider to move. Drag the view to look around.</span><button id="play" hidden>Play</button><button id="hood" hidden aria-pressed="false">Hood view</button><button id="leave">Exit walk</button></div>
+   <input id="trail" type="range" min="0" max="1000" value="0" step="1" aria-label="Position on route">
+   <div id="waypoints"></div>
+  </div>
+  <div id="bar">
+   <div class="modes" role="group" aria-label="Framing"><button id="wide" aria-pressed="true">16:9</button><button id="tall" aria-pressed="false">9:16</button></div>
+   <div class="actions" id="environment"><button id="traffic" title="Run traffic in this camera" aria-pressed="false">Traffic</button>
+    <div class="modes" id="lighting" role="group" aria-label="Time of day">
+     <button id="day" aria-pressed="true" title="Daylight (1)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>Day</button>
+     <button id="dusk" aria-pressed="false" title="Vaporwave dusk (2)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 15h20M5 15a7 7 0 0 1 14 0M12 2v2M3 6l1.6 1.6M21 6l-1.6 1.6M5 18h14M8 21h8"/></svg>Dusk</button>
+     <button id="night" aria-pressed="false" title="Cyberpunk night (3)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/><path d="M17 3v6m-3-3h6"/></svg>Night</button>
+    </div>
+   </div>
+   <span id="state" role="status">Loading 3D…</span>
+   <div class="actions"><button id="reset" title="Reset camera (R)">Reset</button><button id="full" title="Expand viewport (F)" aria-label="Expand viewport"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button></div>
+  </div>
+ </section>
+ <aside>
+  <div id="hub">
+   <div class="walkoptions"><button id="drive" aria-pressed="false">Drive</button><button id="resort" aria-pressed="false">Beach walk</button><button id="city" aria-pressed="false">City walk</button><button id="flight" aria-pressed="false" hidden>Bridge walk</button><button id="cross" aria-pressed="false" hidden>Wing walk</button></div>
+   <div class="places"><label id="areaLabel" for="area">District</label><select id="area" aria-label="District"></select></div>
+  </div>
+  <div id="info">
+   <div class="topline"><span id="section">Station Square</span><span id="count"></span></div>
+   <h1 id="label">Station Square</h1><p id="description"></p>
+   <div class="nav"><button id="prev">Previous</button><button id="next">Next view</button></div>
+  </div>
+  <div id="strip" aria-label="Camera positions"></div>
+ </aside>
+</main>
+<dialog id="help">
+ <h2>Inspect a scene</h2>
+ <p>Pick a location or model, then choose a camera. The controls change the review view only.</p>
+ <dl>
+  <dt>Drive</dt><dd>Use Traffic to run the cars from a fixed camera. Choose Drive to follow the red convertible through the city and along the coast. Play or pause with Space, jump to any stop and switch between chase and hood views. Select the names on the circuit map to visit each location.</dd>
+  <dt>Walk</dt><dd>Choose a route in Station Square or aboard the carrier. Use the slider, W/S or the named stops. Drag the view to look around.</dd>
+  <dt>Save 4K</dt><dd>Save this camera and lighting as a 3840 × 2160 PNG, or 2160 × 3840 in vertical framing. The image excludes the controls.</dd>
+  <dt>Lighting</dt><dd>Choose Day, Dusk or Night in Station Square. Press 1, 2 or 3 to switch while driving, walking or framing a shot. Your camera and position stay in place.</dd>
+  <dt>Orbit</dt><dd>Drag with one finger or a mouse.</dd>
+  <dt>Pan</dt><dd>Use two fingers or Shift and drag.</dd>
+  <dt>Zoom</dt><dd>Pinch or scroll.</dd>
+  <dt>Move</dt><dd>In orbit mode W, A, S and D move the camera. Q and E change height.</dd>
+  <dt>Views</dt><dd>Left and right arrow keys step through the cameras.</dd>
+  <dt>Reset</dt><dd>Press R or double-click the viewport.</dd>
+ </dl>
+ <p>Station Square and the Egg Carrier share a single scene. The ship sits 384 units below the plaza, with its own sky. In the wide Overhead plan, select a room label to go inside. Reset restores the labels after you move. Choose Exterior for the full hull.</p>
+ <p class="credits">Oddtown · Station Square<br>Station Square and the E03 Egg Carrier hangar use the original production sources. Rendered with <a href="./vendor/three-license.txt">Three.js</a>.</p>
+ <form method="dialog"><button class="primary">Done</button></form>
+</dialog>
+<script type="module" src="./review.mjs"></script>
+</body></html>
