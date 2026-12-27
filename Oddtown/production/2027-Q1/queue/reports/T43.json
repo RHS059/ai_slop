@@ -10,5 +10,9 @@
   },
   "blockers": [
     "youtube_daily_limit"
-  ]
+  ],
+  "reason": "youtube_daily_limit",
+  "last_upload_attempt": "2026-12-27T12:55:00-06:00",
+  "earliest_attempt": "2026-12-28T12:56:00-06:00",
+  "studio_message": "Daily upload limit reached. Upload more videos daily after a one-time verification or wait 24 hours."
 }
