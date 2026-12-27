@@ -3,8 +3,8 @@
   "date": "2027-01-08",
   "time": "09:00",
   "timezone": "America/Chicago",
-  "status": "awaiting_upload",
-  "reason": "youtube_daily_limit",
-  "earliest_attempt": "2026-12-27T12:35:00-06:00",
-  "master_sha256": "6db16fb0abd0efadc858e6a9edf494944b6ec09026464eb7f20546035cc3cfae"
+  "status": "scheduled",
+  "master_sha256": "6db16fb0abd0efadc858e6a9edf494944b6ec09026464eb7f20546035cc3cfae",
+  "video_id": "RuulVbBFixQ",
+  "url": "https://youtube.com/shorts/RuulVbBFixQ"
 }
