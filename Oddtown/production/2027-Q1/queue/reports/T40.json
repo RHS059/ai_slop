@@ -1,6 +1,6 @@
 {
   "id": "T40",
-  "status": "blocked",
+  "status": "complete",
   "master": {
     "file": "T40-I-Woke-Up-on-Page-Six.mp4",
     "bytes": 19532604,
@@ -8,7 +8,9 @@
     "fps": 60,
     "sha256": "6db16fb0abd0efadc858e6a9edf494944b6ec09026464eb7f20546035cc3cfae"
   },
-  "blockers": [
-    "youtube_daily_limit"
-  ]
+  "date": "2027-01-08",
+  "time": "09:00",
+  "timezone": "America/Chicago",
+  "video_id": "RuulVbBFixQ",
+  "url": "https://youtube.com/shorts/RuulVbBFixQ"
 }
