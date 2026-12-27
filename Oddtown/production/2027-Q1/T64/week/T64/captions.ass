@@ -1,0 +1,40 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.88,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN THIS {\c&H004BD9FF&}TOWN{\c&H00FFFFFF&},
+Dialogue: 0,0:00:00.88,0:00:01.67,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}EVERY {\c&H004BD9FF&}FIB{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.67,0:00:02.27,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}TURNS INTO
+Dialogue: 0,0:00:02.27,0:00:02.92,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}A {\c&H004BD9FF&}PEARL{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:02.92,0:00:03.92,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}MY {\c&H004BD9FF&}DENTIST{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.92,0:00:04.53,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}JUST FOUND
+Dialogue: 0,0:00:04.53,0:00:06.50,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}A {\c&H004BD9FF&}NECKLACE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:06.50,0:00:07.38,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I TOLD HIM
+Dialogue: 0,0:00:07.38,0:00:09.70,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I {\c&H004BD9FF&}FLOSSED{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:09.70,0:00:11.50,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}TWICE{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:11.50,0:00:13.50,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}EVERY {\c&H004BD9FF&}DAY{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:13.50,0:00:16.10,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}EVEN ON {\c&H004BD9FF&}VACATION{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:16.10,0:00:16.77,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}MY {\c&H004BD9FF&}CHEEKS{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.77,0:00:17.63,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}PUFF UP WITH
+Dialogue: 0,0:00:17.63,0:00:20.20,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}EVERY WORD.
+Dialogue: 0,0:00:20.20,0:00:21.02,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}OKAY, HERE’S
+Dialogue: 0,0:00:21.02,0:00:21.67,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}WHAT I REALLY DO
+Dialogue: 0,0:00:21.67,0:00:24.50,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WITH THE {\c&H004BD9FF&}FLOSS{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:24.50,0:00:27.10,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I FLY {\c&H004BD9FF&}KITES{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:27.10,0:00:27.88,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE {\c&H004BD9FF&}PEARLS{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.88,0:00:28.80,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ALL DROP INTO
+Dialogue: 0,0:00:28.80,0:00:31.10,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}HIS {\c&H004BD9FF&}TRAY{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:31.10,0:00:32.17,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}OUT IN THE MEADOW,
+Dialogue: 0,0:00:32.17,0:00:33.32,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}HE STRINGS THEM
+Dialogue: 0,0:00:33.32,0:00:34.15,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ONTO HIS OWN
+Dialogue: 0,0:00:34.15,0:00:37.00,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}KITE{\c&H00FFFFFF&} {\c&H004BD9FF&}TAIL{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:37.00,0:00:37.42,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}HOW LONG
+Dialogue: 0,0:00:37.42,0:00:37.87,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WOULD YOUR
+Dialogue: 0,0:00:37.87,0:00:40.00,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}NECKLACE{\c&H00FFFFFF&} BE?

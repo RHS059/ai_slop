@@ -1,0 +1,75 @@
+{
+  "id": "T64",
+  "title": "My Dentist Found a Pearl",
+  "fps": 60,
+  "duration": 40,
+  "frames": 2400,
+  "beats": [
+    {
+      "start": 0,
+      "end": 6.5,
+      "text": "In this town, every fib turns into a pearl. My dentist just found a necklace.",
+      "action": "Look into the round dentist’s mirror as the first pearl appears."
+    },
+    {
+      "start": 6.5,
+      "end": 9.7,
+      "text": "I told him I flossed.",
+      "action": "Tilt to a spool of floss by the chair."
+    },
+    {
+      "start": 9.7,
+      "end": 11.5,
+      "text": "Twice.",
+      "action": "Show two pearls side by side."
+    },
+    {
+      "start": 11.5,
+      "end": 13.5,
+      "text": "Every day.",
+      "action": "Widen to show one cheek starting to swell."
+    },
+    {
+      "start": 13.5,
+      "end": 16.1,
+      "text": "Even on vacation.",
+      "action": "Let the second cheek catch up."
+    },
+    {
+      "start": 16.1,
+      "end": 20.2,
+      "text": "My cheeks puff up with every word.",
+      "action": "Hold on the pair of bulging cheeks."
+    },
+    {
+      "start": 20.2,
+      "end": 24.5,
+      "text": "Okay, here’s what I really do with the floss.",
+      "action": "Let the narrator point at the loose floss."
+    },
+    {
+      "start": 24.5,
+      "end": 27.1,
+      "text": "I fly kites.",
+      "action": "Follow the dangling strand toward a paper kite."
+    },
+    {
+      "start": 27.1,
+      "end": 31.1,
+      "text": "The pearls all drop into his tray.",
+      "action": "Run along the curve of the pearls in the metal tray."
+    },
+    {
+      "start": 31.1,
+      "end": 36.8,
+      "text": "Out in the meadow, he strings them onto his own kite tail.",
+      "action": "Match the same curve to a decorated kite tail lifting over the meadow."
+    },
+    {
+      "start": 36.8,
+      "end": 40,
+      "text": "How long would your necklace be?",
+      "action": "Follow the last pearl into the sky."
+    }
+  ]
+}

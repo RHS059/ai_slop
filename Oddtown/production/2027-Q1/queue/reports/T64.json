@@ -1,1 +1,14 @@
-{"id":"T64","status":"in_progress"}
+{
+  "id": "T64",
+  "status": "blocked",
+  "master": {
+    "file": "T64-My-Dentist-Found-a-Pearl.mp4",
+    "bytes": 28086343,
+    "frames": 2400,
+    "fps": 60,
+    "sha256": "94043bc7972ec9d69324f78ee415460b945f20593477d891c23f56f806021454"
+  },
+  "blockers": [
+    "youtube_upload"
+  ]
+}

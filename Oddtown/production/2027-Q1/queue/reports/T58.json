@@ -1,1 +1,14 @@
-{"id":"T58","status":"in_progress"}
+{
+  "id": "T58",
+  "status": "blocked",
+  "master": {
+    "file": "T58-The-Loudest-Haircut.mp4",
+    "bytes": 27608756,
+    "frames": 2460,
+    "fps": 60,
+    "sha256": "92b38965858855b71d1a6e2a0ab0e810c594de545ac13aac10628f89924641ce"
+  },
+  "blockers": [
+    "youtube_upload"
+  ]
+}

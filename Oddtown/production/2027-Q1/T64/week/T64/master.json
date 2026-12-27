@@ -1,0 +1,19 @@
+{
+  "episode": "T64",
+  "title": "My Dentist Found a Pearl",
+  "seconds": 40,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "capture": [
+    540,
+    960
+  ],
+  "frames": 2400,
+  "shots": 20,
+  "captions": 29,
+  "renderer": "Oddtown Three.js r180",
+  "sha256": "94043bc7972ec9d69324f78ee415460b945f20593477d891c23f56f806021454",
+  "bytes": 28086343,
+  "file": "T64-My-Dentist-Found-a-Pearl.mp4"
+}

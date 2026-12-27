@@ -1,0 +1,32 @@
+{
+  "file": "T58-The-Loudest-Haircut.mp4",
+  "bytes": 27608756,
+  "sha256": "92b38965858855b71d1a6e2a0ab0e810c594de545ac13aac10628f89924641ce",
+  "parts": [
+    {
+      "name": "T58-The-Loudest-Haircut.mp4.001",
+      "bytes": 6000000,
+      "sha256": "dee0702b6747d7cec3bf6ddaaf538c9f57d5f66135eeefb577c84746e6e263ee"
+    },
+    {
+      "name": "T58-The-Loudest-Haircut.mp4.002",
+      "bytes": 6000000,
+      "sha256": "3b22ee870c4f89a87eb2d2c0e9d5debe83814b9d21de63a70bfd9f6f1b5fca6c"
+    },
+    {
+      "name": "T58-The-Loudest-Haircut.mp4.003",
+      "bytes": 6000000,
+      "sha256": "07f1437f22e658dc529b7d5928383936368655d12cf20193c18838c6d381e2c3"
+    },
+    {
+      "name": "T58-The-Loudest-Haircut.mp4.004",
+      "bytes": 6000000,
+      "sha256": "c38ce463c6cdf11b460a155d97b09d05f9d4db0bd1ab602b7aa19b725cd5301f"
+    },
+    {
+      "name": "T58-The-Loudest-Haircut.mp4.005",
+      "bytes": 3608756,
+      "sha256": "c79f321594ce85d14843d373e8d3ffe9c9d9d9538ecbf539769e0f0e18c2e189"
+    }
+  ]
+}

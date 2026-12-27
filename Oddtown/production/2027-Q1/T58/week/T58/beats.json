@@ -1,0 +1,75 @@
+{
+  "id": "T58",
+  "title": "The Loudest Haircut",
+  "fps": 60,
+  "duration": 41,
+  "frames": 2460,
+  "beats": [
+    {
+      "start": 0,
+      "end": 6.4,
+      "text": "In this town, every snip at the barber’s cuts off a sound you made this week.",
+      "action": "Circle the barber chair with the scissors in the foreground."
+    },
+    {
+      "start": 6.4,
+      "end": 10,
+      "text": "First, out comes a sneeze.",
+      "action": "A curl drops and a tissue flutters."
+    },
+    {
+      "start": 10,
+      "end": 12.6,
+      "text": "Then a burp.",
+      "action": "A second curl bounces off the cape."
+    },
+    {
+      "start": 12.6,
+      "end": 16.9,
+      "text": "Then my whole practice speech, right there in the mirror.",
+      "action": "Follow a longer curl past the face reflected in the mirror."
+    },
+    {
+      "start": 16.9,
+      "end": 21,
+      "text": "I grab the curl just before the last word.",
+      "action": "Catch the curl between two fingers."
+    },
+    {
+      "start": 21,
+      "end": 25,
+      "text": "I’ve been stuck on that part all week.",
+      "action": "Hold on the reflection looking down at the hand."
+    },
+    {
+      "start": 25,
+      "end": 29.4,
+      "text": "I slip the curl onto one tooth of the comb.",
+      "action": "Push in until the curl hangs over a single comb tooth."
+    },
+    {
+      "start": 29.4,
+      "end": 32.2,
+      "text": "I pull it through.",
+      "action": "Track the curl as it slips through the comb."
+    },
+    {
+      "start": 32.2,
+      "end": 35.5,
+      "text": "The word comes out, nice and slow.",
+      "action": "Hold still as the curl slowly unwinds."
+    },
+    {
+      "start": 35.5,
+      "end": 38,
+      "text": "This time I say it too.",
+      "action": "Find the narrator saying the word in the mirror."
+    },
+    {
+      "start": 38,
+      "end": 41,
+      "text": "Which sound would you ask to keep?",
+      "action": "Pull back to the cape and the remaining curls."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "episode": "T58",
+  "title": "The Loudest Haircut",
+  "seconds": 41,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "capture": [
+    540,
+    960
+  ],
+  "frames": 2460,
+  "shots": 20,
+  "captions": 32,
+  "renderer": "Oddtown Three.js r180",
+  "sha256": "92b38965858855b71d1a6e2a0ab0e810c594de545ac13aac10628f89924641ce",
+  "bytes": 27608756,
+  "file": "T58-The-Loudest-Haircut.mp4"
+}

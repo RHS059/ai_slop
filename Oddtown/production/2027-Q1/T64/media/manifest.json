@@ -1,0 +1,32 @@
+{
+  "file": "T64-My-Dentist-Found-a-Pearl.mp4",
+  "bytes": 28086343,
+  "sha256": "94043bc7972ec9d69324f78ee415460b945f20593477d891c23f56f806021454",
+  "parts": [
+    {
+      "name": "T64-My-Dentist-Found-a-Pearl.mp4.001",
+      "bytes": 6000000,
+      "sha256": "8eaa03e8931171aacd680d824d8f4a7765ff2e13c259e14f040ef9ed24085257"
+    },
+    {
+      "name": "T64-My-Dentist-Found-a-Pearl.mp4.002",
+      "bytes": 6000000,
+      "sha256": "98008ffe4e67b048e34689ca74a8debd68113a1069dfa75342a0b69284576aeb"
+    },
+    {
+      "name": "T64-My-Dentist-Found-a-Pearl.mp4.003",
+      "bytes": 6000000,
+      "sha256": "93dc85e52b1ae51832db27245fcc0515742818121c920d61096e43ece8c6e0a6"
+    },
+    {
+      "name": "T64-My-Dentist-Found-a-Pearl.mp4.004",
+      "bytes": 6000000,
+      "sha256": "0e2348eeeda30225fa3e0eb82433a9a05204e2ae107a30aa52a67cc7f1a053dc"
+    },
+    {
+      "name": "T64-My-Dentist-Found-a-Pearl.mp4.005",
+      "bytes": 4086343,
+      "sha256": "7a597966e918b4597122acf8dd49bf3c806bb554be06b997f61579e459f3edb9"
+    }
+  ]
+}
