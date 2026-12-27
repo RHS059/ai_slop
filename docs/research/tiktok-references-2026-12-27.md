@@ -1,6 +1,6 @@
 # TikTok story and pacing references — December 27, 2026
 
-Six references supplied for future original Oddtown-style animated shorts. This is a research index, not a collection of source media. Metrics below were observed on TikTok on December 27; they are likes/comments/favorites/shares, **not views or retention**. Five videos were reviewed using visible captions and selected frames, not complete audio transcripts. The sixth is queued for review. Use abstract storytelling lessons and original writing; do not copy the referenced dialogue, footage, music, voices, characters, or exact plots.
+Seven references supplied for future original Oddtown-style animated shorts. This is a research index, not a collection of source media. Metrics below were observed on TikTok on December 27; they are likes/comments/favorites/shares, **not views or retention**. Six videos were reviewed using visible captions and selected frames, not complete audio transcripts. One is queued for review. Use abstract storytelling lessons and original writing; do not copy the referenced dialogue, footage, music, voices, characters, or exact plots.
 
 | Reference | Source | Length | Engagement snapshot | Takeaway |
 |---|---|---:|---|---|
@@ -10,6 +10,8 @@ Six references supplied for future original Oddtown-style animated shorts. This 
 | Rocul Studios — In This World, I Became a Shark Boy | [Submitted link](https://www.tiktok.com/t/ZTaJBNndy/) · [Canonical post](https://www.tiktok.com/@roculstudios/video/7723946069268122902) | 2:50 | 63.5K likes; 598 comments; 7,492 favorites; 1,475 shares | An apparent failure to acquire a power is actually evidence of a greater ability. A satisfying power reversal rather than a tragic one. |
 | He Fell Onto A Wind Turbine Blade | [Submitted link](https://www.tiktok.com/t/ZTaJBC8eV/) · [Canonical post](https://www.tiktok.com/@miranrdbvq6/video/7723820795339869462) | 0:34 | 11.8K likes; 89 comments; 515 favorites; 197 shares | Compact visual causality: each action creates a new problem, setbacks maintain tension, and the ending calls back to the initial mistake. Not a safety guide or verified account of an event. |
 | Oddford — new reference, 9:30 AM Central | [Submitted link](https://www.tiktok.com/t/ZTaJysQgm/) · [Canonical post](https://www.tiktok.com/@oddfordstories/video/7723753835910548767) | — | — | **Pending review:** canonical creator/post resolved in browser; the video renderer failed to load. No unsupported title, plot, or metrics. |
+
+| Oddford — How high will the lava get? | [Submitted link](https://www.tiktok.com/t/ZTaJvr6BJ/) · [Canonical post](https://www.tiktok.com/@oddfordstories/video/7724049053322857758) | 1:21 | 165 likes; 10 comments; 20 favorites; 10 shares | Selected frames and visible captions show a town flooded with apparent lava, a mayor on a ladder, and residents carrying a mattress. The late reveal reinterprets those clues as an actual house fire and rescue. Use early details with a second meaning; do not reuse the source's plot. |
 
 ## Apply to new story development
 
@@ -21,3 +23,4 @@ Six references supplied for future original Oddtown-style animated shorts. This 
 6. Compare actual watch time, stayed rate and retention on original videos; selected public engagement snapshots do not establish causation or ideal running time.
 
 **Review scope:** Reference clips are for future original scripts and storyboards. Do not change already cleared production releases or imitate the source creators' voices or music.
+
