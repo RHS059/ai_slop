@@ -1,0 +1,19 @@
+{
+  "episode": "T59",
+  "title": "My Lunch Has a Curfew",
+  "seconds": 38,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "capture": [
+    540,
+    960
+  ],
+  "frames": 2280,
+  "shots": 19,
+  "captions": 34,
+  "renderer": "Oddtown Three.js r180",
+  "sha256": "eab4ed56f3c6b39e30249ead639bfcf1312410df4555df1195b1e94a2c0d5ffa",
+  "bytes": 33045589,
+  "file": "T59-My-Lunch-Has-a-Curfew.mp4"
+}

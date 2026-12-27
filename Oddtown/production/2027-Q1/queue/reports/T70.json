@@ -1,0 +1,14 @@
+{
+  "id": "T70",
+  "status": "blocked",
+  "master": {
+    "file": "T70-I-Borrowed-Dads-Knees.mp4",
+    "bytes": 24169938,
+    "frames": 2340,
+    "fps": 60,
+    "sha256": "6b33b269f1cf11f0e57dde0c8847c9b3b447d9b01073c413075b8842336360e8"
+  },
+  "blockers": [
+    "youtube_daily_limit"
+  ]
+}

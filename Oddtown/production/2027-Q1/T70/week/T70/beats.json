@@ -1,0 +1,59 @@
+{
+  "id": "T70",
+  "title": "I Borrowed Dad’s Knees",
+  "duration": 39,
+  "fps": 60,
+  "frames": 2340,
+  "beats": [
+    {
+      "start": 0,
+      "end": 6.2,
+      "text": "In this town, we swap body parts for sports day. I picked Dad’s knees."
+    },
+    {
+      "start": 6.2,
+      "end": 9.9,
+      "text": "Every time I crouch, my knees pop."
+    },
+    {
+      "start": 9.9,
+      "end": 13.2,
+      "text": "I’m losing at hide and seek."
+    },
+    {
+      "start": 13.2,
+      "end": 17.2,
+      "text": "I crawl behind a barrel in the alley."
+    },
+    {
+      "start": 17.2,
+      "end": 21.5,
+      "text": "One loud pop, and I send the barrel rolling."
+    },
+    {
+      "start": 21.5,
+      "end": 24.6,
+      "text": "Everybody runs after it."
+    },
+    {
+      "start": 24.6,
+      "end": 27.2,
+      "text": "I stay right where I am."
+    },
+    {
+      "start": 27.2,
+      "end": 31.1,
+      "text": "Dad wins the jump contest in my knees."
+    },
+    {
+      "start": 31.1,
+      "end": 35.1,
+      "text": "Now he wants them for another week."
+    },
+    {
+      "start": 35.1,
+      "end": 39,
+      "text": "Whose knees would you borrow for sports day?"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "episode": "T70",
+  "title": "I Borrowed Dad’s Knees",
+  "seconds": 39,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "capture": [
+    540,
+    960
+  ],
+  "frames": 2340,
+  "shots": 20,
+  "captions": 31,
+  "renderer": "Oddtown Three.js r180",
+  "sha256": "6b33b269f1cf11f0e57dde0c8847c9b3b447d9b01073c413075b8842336360e8",
+  "bytes": 24169938,
+  "file": "T70-I-Borrowed-Dads-Knees.mp4"
+}

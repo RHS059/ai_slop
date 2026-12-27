@@ -1,0 +1,75 @@
+{
+  "id": "T59",
+  "title": "My Lunch Has a Curfew",
+  "fps": 60,
+  "duration": 38,
+  "frames": 2280,
+  "beats": [
+    {
+      "start": 0,
+      "end": 4.5,
+      "text": "In this town, our lunches have to be home by two.",
+      "action": "Frame the lunchbox beside a clock near the newsstand."
+    },
+    {
+      "start": 4.5,
+      "end": 6.9,
+      "text": "It’s one fifty-nine.",
+      "action": "Push into the minute hand just shy of two."
+    },
+    {
+      "start": 6.9,
+      "end": 9.7,
+      "text": "I’m three blocks away.",
+      "action": "Look down three blocks of the back lane."
+    },
+    {
+      "start": 9.7,
+      "end": 13.4,
+      "text": "My sandwich jumps out and hails a cab.",
+      "action": "Drop to sandwich height as a taxi pulls in."
+    },
+    {
+      "start": 13.4,
+      "end": 17.3,
+      "text": "I’m running after it with an empty lunchbox.",
+      "action": "Run beside the empty lunchbox as it swings."
+    },
+    {
+      "start": 17.3,
+      "end": 20.6,
+      "text": "Wait a minute. I’ve got its house!",
+      "action": "Push into the empty space shaped like a sandwich."
+    },
+    {
+      "start": 20.6,
+      "end": 24.6,
+      "text": "I hold up the box and flag down the cab.",
+      "action": "Lift the box and follow the taxi coming to a stop."
+    },
+    {
+      "start": 24.6,
+      "end": 28.5,
+      "text": "My sandwich climbs into its little metal home.",
+      "action": "Track the sandwich from the seat to the metal box."
+    },
+    {
+      "start": 28.5,
+      "end": 30.7,
+      "text": "I snap the lid shut.",
+      "action": "Catch the latch closing in close-up."
+    },
+    {
+      "start": 30.7,
+      "end": 34.3,
+      "text": "The cabbie charges me half a sandwich.",
+      "action": "Tilt from the open palm of the driver to half the sandwich."
+    },
+    {
+      "start": 34.3,
+      "end": 38,
+      "text": "What would your lunch pay for a ride?",
+      "action": "Hold the two halves on opposite sides of the cab window."
+    }
+  ]
+}

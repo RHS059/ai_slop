@@ -1,0 +1,32 @@
+{
+  "file": "T70-I-Borrowed-Dads-Knees.mp4",
+  "bytes": 24169938,
+  "sha256": "6b33b269f1cf11f0e57dde0c8847c9b3b447d9b01073c413075b8842336360e8",
+  "parts": [
+    {
+      "name": "T70-I-Borrowed-Dads-Knees.mp4.001",
+      "bytes": 6000000,
+      "sha256": "9e09bf12aba6876381d09b7b42a33a23f93750336fa44636822682a911126d4e"
+    },
+    {
+      "name": "T70-I-Borrowed-Dads-Knees.mp4.002",
+      "bytes": 6000000,
+      "sha256": "f7a8b19e7e78db9dbd14d7e477c914ff8df0933b05e181dbbc2249e35fb66a1f"
+    },
+    {
+      "name": "T70-I-Borrowed-Dads-Knees.mp4.003",
+      "bytes": 6000000,
+      "sha256": "ef4840c1e1d82a8da13250dbc723fb1dfb431027a3fbbbecff5e17d1b97cff72"
+    },
+    {
+      "name": "T70-I-Borrowed-Dads-Knees.mp4.004",
+      "bytes": 6000000,
+      "sha256": "f52f5aa255ac85cbf7102b708e0250d0786fde587903768e5be307d4ab4cf4e1"
+    },
+    {
+      "name": "T70-I-Borrowed-Dads-Knees.mp4.005",
+      "bytes": 169938,
+      "sha256": "762a1b21cb0c57eaddd987f35af0ff88091e0cc7ff3ce817e16d1df43867168e"
+    }
+  ]
+}

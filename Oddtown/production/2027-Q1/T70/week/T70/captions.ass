@@ -1,0 +1,42 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.88,0:00:01.93,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN THIS {\c&H004BD9FF&}TOWN{\c&H00FFFFFF&},
+Dialogue: 0,0:00:01.93,0:00:02.53,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WE SWAP
+Dialogue: 0,0:00:02.53,0:00:03.35,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}BODY PARTS
+Dialogue: 0,0:00:03.35,0:00:04.67,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}FOR SPORTS DAY.
+Dialogue: 0,0:00:04.67,0:00:05.35,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I PICKED
+Dialogue: 0,0:00:05.35,0:00:06.38,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}DAD{\c&H00FFFFFF&}’S {\c&H004BD9FF&}KNEES{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:07.18,0:00:07.88,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}EVERY TIME
+Dialogue: 0,0:00:07.88,0:00:08.77,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I CROUCH,
+Dialogue: 0,0:00:08.77,0:00:10.12,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}MY {\c&H004BD9FF&}KNEES{\c&H00FFFFFF&} {\c&H004BD9FF&}POP{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:11.28,0:00:12.23,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I’M LOSING AT
+Dialogue: 0,0:00:12.23,0:00:13.47,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}HIDE AND SEEK.
+Dialogue: 0,0:00:14.80,0:00:15.62,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I CRAWL BEHIND
+Dialogue: 0,0:00:15.62,0:00:16.37,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}A {\c&H004BD9FF&}BARREL{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.37,0:00:17.33,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN THE ALLEY.
+Dialogue: 0,0:00:17.62,0:00:19.52,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ONE LOUD {\c&H004BD9FF&}POP{\c&H00FFFFFF&},
+Dialogue: 0,0:00:19.52,0:00:20.18,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AND I SEND
+Dialogue: 0,0:00:20.18,0:00:20.78,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE {\c&H004BD9FF&}BARREL{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.78,0:00:21.72,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ROLLING.
+Dialogue: 0,0:00:22.97,0:00:23.68,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}EVERYBODY
+Dialogue: 0,0:00:23.68,0:00:24.78,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}RUNS AFTER IT.
+Dialogue: 0,0:00:25.43,0:00:26.37,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I STAY RIGHT
+Dialogue: 0,0:00:26.37,0:00:27.42,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WHERE I AM.
+Dialogue: 0,0:00:28.43,0:00:29.07,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}DAD{\c&H00FFFFFF&} WINS
+Dialogue: 0,0:00:29.07,0:00:30.15,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}THE {\c&H004BD9FF&}JUMP{\c&H00FFFFFF&} CONTEST
+Dialogue: 0,0:00:30.15,0:00:31.35,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN MY {\c&H004BD9FF&}KNEES{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:32.78,0:00:33.63,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}NOW HE WANTS
+Dialogue: 0,0:00:33.63,0:00:34.17,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THEM FOR
+Dialogue: 0,0:00:34.17,0:00:35.28,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ANOTHER WEEK.
+Dialogue: 0,0:00:36.23,0:00:36.93,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WHOSE {\c&H004BD9FF&}KNEES{\c&H00FFFFFF&}
+Dialogue: 0,0:00:36.93,0:00:37.87,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}WOULD YOU BORROW
+Dialogue: 0,0:00:37.87,0:00:38.97,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}FOR SPORTS DAY?

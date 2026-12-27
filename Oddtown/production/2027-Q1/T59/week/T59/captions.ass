@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.97,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN THIS {\c&H004BD9FF&}TOWN{\c&H00FFFFFF&},
+Dialogue: 0,0:00:00.97,0:00:01.72,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}OUR LUNCHES
+Dialogue: 0,0:00:01.72,0:00:02.27,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}HAVE TO BE
+Dialogue: 0,0:00:02.27,0:00:03.83,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}HOME{\c&H00FFFFFF&} BY {\c&H004BD9FF&}TWO{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:04.37,0:00:04.95,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IT’S
+Dialogue: 0,0:00:04.95,0:00:06.50,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ONE FIFTY-NINE.
+Dialogue: 0,0:00:06.82,0:00:07.63,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I’M THREE
+Dialogue: 0,0:00:07.63,0:00:09.12,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}BLOCKS AWAY.
+Dialogue: 0,0:00:09.58,0:00:10.68,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}MY {\c&H004BD9FF&}SANDWICH{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.68,0:00:11.57,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}JUMPS OUT
+Dialogue: 0,0:00:11.57,0:00:13.25,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}AND HAILS A {\c&H004BD9FF&}CAB{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:13.25,0:00:14.07,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I’M RUNNING
+Dialogue: 0,0:00:14.07,0:00:14.87,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AFTER IT
+Dialogue: 0,0:00:14.87,0:00:15.83,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WITH AN EMPTY
+Dialogue: 0,0:00:15.83,0:00:16.88,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}LUNCHBOX{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:17.18,0:00:18.52,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WAIT A MINUTE.
+Dialogue: 0,0:00:18.52,0:00:19.10,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I’VE GOT
+Dialogue: 0,0:00:19.10,0:00:20.28,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ITS HOUSE!
+Dialogue: 0,0:00:20.47,0:00:21.15,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I HOLD UP
+Dialogue: 0,0:00:21.15,0:00:21.88,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE {\c&H004BD9FF&}BOX{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.88,0:00:22.63,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AND FLAG DOWN
+Dialogue: 0,0:00:22.63,0:00:23.55,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE {\c&H004BD9FF&}CAB{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:24.55,0:00:25.48,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}MY {\c&H004BD9FF&}SANDWICH{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.48,0:00:26.17,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}CLIMBS INTO
+Dialogue: 0,0:00:26.17,0:00:26.83,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ITS LITTLE
+Dialogue: 0,0:00:26.83,0:00:28.38,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}METAL {\c&H004BD9FF&}HOME{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:28.38,0:00:29.13,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I SNAP
+Dialogue: 0,0:00:29.13,0:00:30.48,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE LID SHUT.
+Dialogue: 0,0:00:30.63,0:00:31.45,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE CABBIE
+Dialogue: 0,0:00:31.45,0:00:32.02,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}CHARGES ME
+Dialogue: 0,0:00:32.02,0:00:33.37,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}{\c&H004BD9FF&}HALF{\c&H00FFFFFF&} A {\c&H004BD9FF&}SANDWICH{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:34.47,0:00:35.12,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WHAT WOULD
+Dialogue: 0,0:00:35.12,0:00:35.82,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}YOUR LUNCH PAY
+Dialogue: 0,0:00:35.82,0:00:36.88,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}FOR A RIDE?
