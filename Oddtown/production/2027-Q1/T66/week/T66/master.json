@@ -1,0 +1,19 @@
+{
+  "episode": "T66",
+  "title": "Off the Map",
+  "seconds": 45,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "capture": [
+    540,
+    960
+  ],
+  "frames": 2700,
+  "shots": 19,
+  "captions": 35,
+  "renderer": "Oddtown Three.js r180",
+  "sha256": "4d86a2f8f2c11e591e801d19585e738031380ea4dd489fe571f13d2a92770791",
+  "bytes": 14521033,
+  "file": "T66-Off-the-Map.mp4"
+}

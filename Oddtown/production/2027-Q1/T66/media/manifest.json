@@ -1,0 +1,22 @@
+{
+  "file": "T66-Off-the-Map.mp4",
+  "bytes": 14521033,
+  "sha256": "4d86a2f8f2c11e591e801d19585e738031380ea4dd489fe571f13d2a92770791",
+  "parts": [
+    {
+      "name": "T66-Off-the-Map.mp4.001",
+      "bytes": 6000000,
+      "sha256": "9973e0e0f769fe9c8bba5076f4b821ad3c884467ae7f030935f3f63d4f01f44d"
+    },
+    {
+      "name": "T66-Off-the-Map.mp4.002",
+      "bytes": 6000000,
+      "sha256": "fdb128d9b79ac08723c50331041715a00ca2c32e9b6b245c5edb422da7fa0613"
+    },
+    {
+      "name": "T66-Off-the-Map.mp4.003",
+      "bytes": 2521033,
+      "sha256": "b7827daa68c8e00e07181e4dde9a6a38382580866c6376f362ea691a8a9aedd4"
+    }
+  ]
+}

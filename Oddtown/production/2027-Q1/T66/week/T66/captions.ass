@@ -1,0 +1,46 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Town,DejaVu Sans,65,&H00FFFFFF,&H00FFFFFF,&H00121316,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,5,80,150,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.23,0:00:02.40,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN THIS {\c&H004BD9FF&}TOWN{\c&H00FFFFFF&},
+Dialogue: 0,0:00:02.40,0:00:03.18,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}OUR {\c&H004BD9FF&}TOWN{\c&H00FFFFFF&} ENDS
+Dialogue: 0,0:00:03.18,0:00:03.92,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AT THE EDGE
+Dialogue: 0,0:00:03.92,0:00:05.45,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}OF THE {\c&H004BD9FF&}MAP{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:05.45,0:00:06.43,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}GRANDMA’S {\c&H004BD9FF&}PORCH{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.43,0:00:07.53,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IS HANGING OFF.
+Dialogue: 0,0:00:08.82,0:00:09.70,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I CAN SEE
+Dialogue: 0,0:00:09.70,0:00:10.83,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}{\c&H004BD9FF&}HALF{\c&H00FFFFFF&} A STEP.
+Dialogue: 0,0:00:11.37,0:00:12.13,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THEN THERE’S
+Dialogue: 0,0:00:12.13,0:00:12.92,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}JUST
+Dialogue: 0,0:00:12.92,0:00:14.15,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}EMPTY SKY.
+Dialogue: 0,0:00:15.52,0:00:16.47,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}THE MAPMAKER
+Dialogue: 0,0:00:16.47,0:00:17.50,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}TRIMMED A CORNER
+Dialogue: 0,0:00:17.50,0:00:18.48,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}OFF THE {\c&H004BD9FF&}MAP{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:19.38,0:00:20.12,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}HE WANTED IT
+Dialogue: 0,0:00:20.12,0:00:20.97,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}TO FIT
+Dialogue: 0,0:00:20.97,0:00:22.12,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}IN A FRAME.
+Dialogue: 0,0:00:23.28,0:00:23.97,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I HAND HIM
+Dialogue: 0,0:00:23.97,0:00:24.67,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}MY BEST
+Dialogue: 0,0:00:24.67,0:00:25.78,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}DRAWING {\c&H004BD9FF&}PAPER{\c&H00FFFFFF&}.
+Dialogue: 0,0:00:26.32,0:00:27.02,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}HE TAPES IT
+Dialogue: 0,0:00:27.02,0:00:27.72,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}RIGHT OVER
+Dialogue: 0,0:00:27.72,0:00:28.98,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}THE MISSING CORNER.
+Dialogue: 0,0:00:29.72,0:00:30.68,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}GRANDMA’S {\c&H004BD9FF&}PORCH{\c&H00FFFFFF&}
+Dialogue: 0,0:00:30.68,0:00:31.88,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}COMES BACK,
+Dialogue: 0,0:00:31.88,0:00:33.02,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}ONE BOARD
+Dialogue: 0,0:00:33.02,0:00:34.43,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}AT A TIME.
+Dialogue: 0,0:00:35.02,0:00:35.68,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}SO DOES THE
+Dialogue: 0,0:00:35.68,0:00:37.03,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}PURPLE DINOSAUR
+Dialogue: 0,0:00:37.03,0:00:37.88,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}I DREW.
+Dialogue: 0,0:00:39.12,0:00:40.18,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}SHE KEEPS IT
+Dialogue: 0,0:00:40.18,0:00:41.58,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}AS A {\c&H004BD9FF&}PORCH{\c&H00FFFFFF&} SWING.
+Dialogue: 0,0:00:42.32,0:00:42.97,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}WHAT WOULD
+Dialogue: 0,0:00:42.97,0:00:43.85,Town,,0,0,0,,{\an5\pos(511,1587)\fs68}YOU DRAW BESIDE
+Dialogue: 0,0:00:43.85,0:00:44.98,Town,,0,0,0,,{\an5\pos(511,1587)\fs61}GRANDMA’S {\c&H004BD9FF&}PORCH{\c&H00FFFFFF&}?
