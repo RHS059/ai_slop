@@ -1,0 +1,12 @@
+{
+  "id": "T67",
+  "date": "2027-01-17",
+  "time": "09:00",
+  "timezone": "America/Chicago",
+  "status": "blocked",
+  "reason": "verified_master_unavailable",
+  "expected_master_sha256": "04dd4f564e77526b638857e4cb336c383db195094c379f0d868f9a1510c83539",
+  "blockers": [
+    "verified_master_unavailable"
+  ]
+}
