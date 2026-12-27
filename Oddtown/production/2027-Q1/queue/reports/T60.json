@@ -1,1 +1,12 @@
-{"id":"T60","status":"in_progress"}
+{
+  "id": "T60",
+  "status": "blocked",
+  "date": "2027-01-14",
+  "time": "19:00",
+  "timezone": "America/Chicago",
+  "reason": "verified_master_unavailable",
+  "expected_master_sha256": "e0b42ffadd27c9d1678d04fda38dd96b2d8b33418b554eaf5efc9e2d84098883",
+  "blockers": [
+    "verified_master_unavailable"
+  ]
+}
