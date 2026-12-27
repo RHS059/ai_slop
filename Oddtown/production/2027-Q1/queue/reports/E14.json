@@ -1,6 +1,6 @@
 {
   "id": "E14",
-  "status": "blocked",
+  "status": "complete",
   "master": {
     "file": "E14-Sonic-Waits-for-the-Green-Light.mp4",
     "bytes": 65961369,
@@ -8,7 +8,9 @@
     "fps": 60,
     "sha256": "35fa2ad57a2460f75f0e6ea95f0be549e3cbf24aa1fb882db10b5d462a32d77b"
   },
-  "blockers": [
-    "youtube_daily_limit"
-  ]
+  "date": "2027-01-08",
+  "time": "12:00",
+  "timezone": "America/Chicago",
+  "video_id": "7767_xmGHrI",
+  "url": "https://youtube.com/shorts/7767_xmGHrI"
 }
