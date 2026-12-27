@@ -1,6 +1,6 @@
 # TikTok story and pacing references — December 27, 2026
 
-Seven references supplied for future original Oddtown-style animated shorts. This is a research index, not a collection of source media. Metrics below were observed on TikTok on December 27; they are likes/comments/favorites/shares, **not views or retention**. Six videos were reviewed using visible captions and selected frames, not complete audio transcripts. One is queued for review. Use abstract storytelling lessons and original writing; do not copy the referenced dialogue, footage, music, voices, characters, or exact plots.
+Eight references supplied for future original Oddtown-style animated shorts. This is a research index, not a collection of source media. Metrics below were observed on TikTok on December 27; they are likes/comments/favorites/shares, **not views or retention**. Seven videos were reviewed using visible captions and selected frames, not complete audio transcripts. One is queued for review. Use abstract storytelling lessons and original writing; do not copy the referenced dialogue, footage, music, voices, characters, or exact plots.
 
 | Reference | Source | Length | Engagement snapshot | Takeaway |
 |---|---|---:|---|---|
@@ -12,6 +12,8 @@ Seven references supplied for future original Oddtown-style animated shorts. Thi
 | Oddford — new reference, 9:30 AM Central | [Submitted link](https://www.tiktok.com/t/ZTaJysQgm/) · [Canonical post](https://www.tiktok.com/@oddfordstories/video/7723753835910548767) | — | — | **Pending review:** canonical creator/post resolved in browser; the video renderer failed to load. No unsupported title, plot, or metrics. |
 
 | Oddford — How high will the lava get? | [Submitted link](https://www.tiktok.com/t/ZTaJvr6BJ/) · [Resent link](https://www.tiktok.com/t/ZPFsFTHJ2/) · [Canonical post](https://www.tiktok.com/@oddfordstories/video/7724049053322857758) | 1:21 | 12:54 PM CT: 165 likes; 10 comments; 20 favorites; 10 shares. 4:12 PM CT: 2,193 likes; 33 comments; 265 favorites; 200 shares. | Selected frames and visible captions show a town flooded with apparent lava, a mayor on a ladder, and residents carrying a mattress. The late reveal reinterprets those clues as an actual house fire and rescue. Use early details with a second meaning; do not reuse the source's plot. |
+
+| Fruit Fly Gaming — Do you really respawn or do you get replaced? | [Submitted link](https://www.tiktok.com/t/ZTaeMPXrv/) · [Canonical post](https://www.tiktok.com/@fruit.fly.gaming/video/7713002813025996045) | 1:28 | 43.1K likes; 85 comments; 2,626 favorites; 3,686 shares | Minecraft identity-horror. A familiar game mechanic appears benign, but changed personalities and a diary whose handwriting changes suggest replacement instead of return. Quiet, cinematic environmental storytelling and evidence-based reveal. Selected frames/captions only; do not recreate dangerous behavior or use it as a challenge. For original stories, use a fictional machine or safe portal as the trigger. |
 
 ## Apply to new story development
 
