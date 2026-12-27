@@ -1,6 +1,6 @@
 {
   "id": "T33",
-  "status": "blocked",
+  "status": "complete",
   "master": {
     "file": "T33-The-Back-Page-Barked.mp4",
     "bytes": 20153227,
@@ -8,7 +8,9 @@
     "fps": 60,
     "sha256": "2a74a7e47b8ed98e981842b58314117f31441016515ebb32259fb369b181a0c3"
   },
-  "blockers": [
-    "youtube_daily_limit"
-  ]
+  "date": "2027-01-05",
+  "time": "19:00",
+  "timezone": "America/Chicago",
+  "video_id": "rIzT-uLxnv0",
+  "url": "https://youtube.com/shorts/rIzT-uLxnv0"
 }
