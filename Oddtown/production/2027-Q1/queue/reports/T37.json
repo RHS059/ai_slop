@@ -1,6 +1,6 @@
 {
   "id": "T37",
-  "status": "blocked",
+  "status": "complete",
   "master": {
     "file": "T37-I-Shrunk-the-Line.mp4",
     "bytes": 16856313,
@@ -8,7 +8,9 @@
     "fps": 60,
     "sha256": "2cec259d276d23780a4fb03b0972db1fa4f1a2634c9cc933137a9f7f14e44bb0"
   },
-  "blockers": [
-    "youtube_daily_limit"
-  ]
+  "date": "2027-01-07",
+  "time": "09:00",
+  "timezone": "America/Chicago",
+  "video_id": "Jx0tWcE1eYU",
+  "url": "https://youtube.com/shorts/Jx0tWcE1eYU"
 }
