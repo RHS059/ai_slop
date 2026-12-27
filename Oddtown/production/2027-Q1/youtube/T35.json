@@ -3,8 +3,8 @@
   "date": "2027-01-06",
   "time": "14:00",
   "timezone": "America/Chicago",
-  "status": "awaiting_upload",
-  "reason": "youtube_daily_limit",
-  "earliest_attempt": "2026-12-27T12:35:00-06:00",
-  "master_sha256": "11bff2d6dc4fe21db36d8c10e457dbd837f801a8d1cc08341b66b272b0ca3b69"
+  "status": "scheduled",
+  "master_sha256": "11bff2d6dc4fe21db36d8c10e457dbd837f801a8d1cc08341b66b272b0ca3b69",
+  "video_id": "rWezM7ioO8E",
+  "url": "https://youtube.com/shorts/rWezM7ioO8E"
 }
