@@ -1,6 +1,6 @@
 {
   "id": "T31",
-  "status": "blocked",
+  "status": "scheduled",
   "master": {
     "file": "T31-The-Crust-Shortcut.mp4",
     "bytes": 30976503,
@@ -8,7 +8,9 @@
     "fps": 60,
     "sha256": "5a3913a01fcf320a3a3aadd89fe9e287f05aee3309936ccce1a45675b04a6851"
   },
-  "blockers": [
-    "youtube_daily_limit"
-  ]
+  "date": "2027-01-05",
+  "time": "09:00",
+  "timezone": "America/Chicago",
+  "video_id": "WSSBCwpbhbU",
+  "url": "https://youtube.com/shorts/WSSBCwpbhbU"
 }
