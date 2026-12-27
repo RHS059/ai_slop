@@ -1,6 +1,6 @@
 {
   "id": "T35",
-  "status": "blocked",
+  "status": "complete",
   "master": {
     "file": "T35-The-Mayors-Good-Side.mp4",
     "bytes": 34845418,
@@ -8,7 +8,9 @@
     "fps": 60,
     "sha256": "11bff2d6dc4fe21db36d8c10e457dbd837f801a8d1cc08341b66b272b0ca3b69"
   },
-  "blockers": [
-    "youtube_daily_limit"
-  ]
+  "date": "2027-01-06",
+  "time": "14:00",
+  "timezone": "America/Chicago",
+  "video_id": "rWezM7ioO8E",
+  "url": "https://youtube.com/shorts/rWezM7ioO8E"
 }
