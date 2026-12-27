@@ -1,6 +1,6 @@
 {
   "id": "T32",
-  "status": "blocked",
+  "status": "complete",
   "master": {
     "file": "T32-Grandma-Grew-a-Chair.mp4",
     "bytes": 38055702,
@@ -8,7 +8,9 @@
     "fps": 60,
     "sha256": "846a5fca73481b72b758c8e4f146de4ebdc0294c1b0e48496e92e26d341871bb"
   },
-  "blockers": [
-    "youtube_daily_limit"
-  ]
+  "date": "2027-01-05",
+  "time": "14:00",
+  "timezone": "America/Chicago",
+  "video_id": "eaVDdk_tjY0",
+  "url": "https://youtube.com/shorts/eaVDdk_tjY0"
 }
