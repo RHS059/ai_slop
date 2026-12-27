@@ -23,4 +23,4 @@ The renderer captures 540 × 960 at 60 fps. The export applies the grade, scales
 
 ## Credits
 
-Retain the studio credits, font license and Three.js notices. The cast uses the studio adaptation of [Aeresei’s R6 rig](https://devforum.roblox.com/t/r6-ik-fk-blender-rig-v25/3586405). Town environments include [Town of Robloxia by mariofanzach](https://sketchfab.com/3d-models/town-of-robloxia-c5db091e3d8c410bb43aa) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with studio staging, cropping and lighting.
+Retain the studio credits, font license and Three.js notices. The cast uses the studio adaptation of [Aeresei’s R6 rig](https://devforum.roblox.com/t/r6-ik-fk-blender-rig-v25/3586405). Town environments include [Town of Robloxia by mariofanzach](https://sketchfab.com/3d-models/town-of-robloxia-c5db091e3d8c410bb43dd13c2bcb43aa) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with studio staging, cropping and lighting.
