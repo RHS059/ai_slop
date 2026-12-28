@@ -1,6 +1,6 @@
 # TikTok story and pacing references — December 27, 2026
 
-Twelve references supplied for future original Oddtown-style animated shorts. This is a research index, not a collection of source media. Metrics below were observed on TikTok on December 27; they are likes/comments/favorites/shares, **not views or retention**. Eleven videos have initial visible-caption and selected-frame reviews; one is still queued. Detailed annotation and screenshot backfill is in progress, with evidence limits noted below. Use abstract storytelling lessons and original writing; do not copy the referenced dialogue, footage, music, voices, characters, or exact plots.
+Twelve references supplied for future original Oddtown-style animated shorts. This is a research index, not a collection of source media. Metrics below were observed on TikTok on December 27; they are likes/comments/favorites/shares, **not views or retention**. The twelve unique posts have initial visible-caption and selected-frame research, including the previously pending awake story. Timestamped annotation and screenshot backfill is documented below; these are paraphrase timelines, not verbatim transcripts. Use abstract storytelling lessons and original writing; do not copy the referenced dialogue, footage, music, voices, characters, or exact plots.
 
 | Reference | Source | Length | Engagement snapshot | Takeaway |
 |---|---|---:|---|---|
@@ -9,7 +9,7 @@ Twelve references supplied for future original Oddtown-style animated shorts. Th
 | whatifstoriess — One More Visit | [Submitted link](https://www.tiktok.com/t/ZPFgThGfg/) · [Canonical post](https://www.tiktok.com/@whatifstoriess_/video/7707806710789983520) | 2:00 | 2.2M likes; 8,819 comments; 188.3K favorites; 327.7K shares | Repeated physical clues and family behavior make sense in two ways. The final reversal recontextualizes the entire story. |
 | Rocul Studios — In This World, I Became a Shark Boy | [Submitted link](https://www.tiktok.com/t/ZTaJBNndy/) · [Canonical post](https://www.tiktok.com/@roculstudios/video/7723946069268122902) | 2:50 | 63.5K likes; 598 comments; 7,492 favorites; 1,475 shares | An apparent failure to acquire a power is actually evidence of a greater ability. A satisfying power reversal rather than a tragic one. |
 | He Fell Onto A Wind Turbine Blade | [Submitted link](https://www.tiktok.com/t/ZTaJBC8eV/) · [Canonical post](https://www.tiktok.com/@miranrdbvq6/video/7723820795339869462) | 0:34 | 11.8K likes; 89 comments; 515 favorites; 197 shares | Compact visual causality: each action creates a new problem, setbacks maintain tension, and the ending calls back to the initial mistake. Not a safety guide or verified account of an event. |
-| Oddford — new reference, 9:30 AM Central | [Submitted link](https://www.tiktok.com/t/ZTaJysQgm/) · [Canonical post](https://www.tiktok.com/@oddfordstories/video/7723753835910548767) | — | — | **Pending review:** canonical creator/post resolved in browser; the video renderer failed to load. No unsupported title, plot, or metrics. |
+| Oddford — Why is he the only one still awake? | [Submitted link](https://www.tiktok.com/t/ZTaJysQgm/) · [Canonical post](https://www.tiktok.com/@oddfordstories/video/7723753835910548767) | 2:02–2:03 | 6,638 likes; 30 comments; 415 favorites; 182 shares | Child innocently interrupts the town's nightly shutdown; a recorded message reveals why his mother built a substitute community. See detailed annotation below. |
 
 | Oddford — How high will the lava get? | [Submitted link](https://www.tiktok.com/t/ZTaJvr6BJ/) · [Resent link](https://www.tiktok.com/t/ZPFsFTHJ2/) · [Canonical post](https://www.tiktok.com/@oddfordstories/video/7724049053322857758) | 1:21 | 12:54 PM CT: 165 likes; 10 comments; 20 favorites; 10 shares. 4:12 PM CT: 2,193 likes; 33 comments; 265 favorites; 200 shares. | Selected frames and visible captions show a town flooded with apparent lava, a mayor on a ladder, and residents carrying a mattress. The late reveal reinterprets those clues as an actual house fire and rescue. Use early details with a second meaning; do not reuse the source's plot. |
 
@@ -70,7 +70,73 @@ These are timestamped **paraphrases** of observed caption beats, not verbatim au
 | 01:29–01:41 | He remembers a doctor visit and his mother's reddened eyes while reassuring him. | Serious illness is implied; diagnosis unspecified. No gratuitous exposition. |
 | 01:42–02:02 | Mother appears in the doorway; parents join him in bed. She repeats the habitual bedtime reassurance, now carrying a different emotional weight. | Dim room reverse angle, serene child, mother's tear. |
 
-**Style:** growing architecture externalizes the lie mechanic; bright town versus warm dark family ending, bold yellow centered captions. Narration was reviewed via captions; shot boundaries approximate, and source audio timing unverified. Screenshot tool evidence was captured by a read-only worker, not yet exported as files. [Source](https://www.tiktok.com/@oddfordstories/video/7722553501645131038).
+**Style:** growing architecture externalizes the lie mechanic; bright town versus warm dark family ending, bold yellow centered captions. Narration was reviewed via captions; shot boundaries approximate, and source audio timing unverified. Separate browser review supplied 22 distinct representative screenshots and the contact sheet. [Source](https://www.tiktok.com/@oddfordstories/video/7722553501645131038).
+
+### 7713002813025996045 — Respawn identity mystery (1:28)
+
+| Time | Narration/story beat (paraphrase) | Observed visual or role |
+|---|---|---|
+| 00:00–00:15 | People who die in this fictional world are expected to reappear at home the following day. People treat the rule casually; grandfather has returned many times. | Minecraft-style bedroom, family figures, contrasting muted sunlight and blue bed. Avoid depicting dangerous behavior as something to try. |
+| 00:15–00:31 | Mother returns and resumes her usual routine. The protagonist is unusually reluctant to experience the mechanic. | Grandfather on sofa, mother in kitchen; domestic familiarity makes later anomalies unsettling. |
+| 00:31–00:50 | The returned mother's behavior changes: incongruous laughter, food, and an open basement hatch. | Face at doorway in dark corridor; tight food insert and worried child. |
+| 00:50–01:12 | Other people urge the child to participate; he investigates suspicious behavior rather than accepting the familiar rule. | Low-light window observation followed by basement ladder shot. |
+| 01:12–01:25 | Written evidence says the mysterious figures can only ask, and warns against participation. The handwriting on the last page is different. | Diary insert creates a concrete test of identity. |
+| 01:25–01:28 | Cliffhanger leaves replacement versus return as the central fear. | Exact final image/caption unverified on repeat sampling. |
+
+**Visual craft:** Minecraft-style block geometry, subdued warm daylight, real depth of field, darker claustrophobic interiors, small lower-center white pixel-font captions. Suspense develops through changed behavior and mundane evidence rather than a sudden explanatory monster reveal. For original stories use a fictional safe machine/portal as the trigger, not risky real-world behavior. [Source](https://www.tiktok.com/@fruit.fly.gaming/video/7713002813025996045).
+
+### 7724110654805642526 — Drumming (1:19)
+
+| Time | Narration/story beat (paraphrase) | Visual or function |
+|---|---|---|
+| 00:00–00:08 | A town centers on one enormous drum; when the drumming nearly stopped, the sky darkened. | High-angle town with drum plaza, oversized metronome, bright parties. Simple recurring motif and dramatic consequence. |
+| 00:09–00:20 | People drum without rest. The teacher cries and the mayor stays on his phone; the child misinterprets their behavior as love of music and ordering food. | Weary and worried faces contrast festive hats. Two apparently ordinary adult actions become double-meaning clues. |
+| 00:21–00:29 | The child thinks it has been his birthday for as long as he remembers. | Endless party setting becomes suspicious. |
+| 00:30–00:38 | His mother tells him to stay nearby. She listens with her ear pressed against the drum; he thinks she loves the song. | Intimate repeated listening gesture planted for payoff. |
+| 00:39–00:47 | Everyone gets more exhausted, the drum gets quieter, and the sky turns black. | Nighttime gathering with warm lights and a black background. Pacing shifts from cheerful to ominous. |
+| 00:48–00:59 | The mother listens one more time, but now against the child. He reinterprets the teacher's crying and the mayor's call. | Adult behavior changes meaning. |
+| 01:00–01:13 | The mayor was asking for help. The child recalls choking at his birthday party and realizes the drum represented his heartbeat. | Strong sensory reveal: the town's rule was the child's interpretation of a medical emergency. |
+| 01:13–01:19 | Ending holds on the realization; last words and exact final visual not verified. | Caption and renderer uncertainty. |
+
+**Visual craft:** bright yellow ground, party hats, saturated colors, oversized recurring instruments, yellow single-word captions and eventual dark sky. The core mechanism is a sound or motion the child sees as ordinary that is actually part of adults' urgent response. Use original sound cues rather than the source's music or rhythm. New engagement at 7:13 PM Central: 3,468 likes, 76 comments, 377 favorites and 383 shares. The retry retrieved detailed caption samples; eight distinct representative shots retained, not precise shot boundaries. [Source](https://www.tiktok.com/@oddfordstories/video/7724110654805642526).
+
+### 7723753835910548767 — Why is he the only one still awake? (2:02–2:03)
+
+| Time | Narration/story beat (paraphrase) | Observed visual or role |
+|---|---|---|
+| 00:00–00:07 | A large clock rings at night and everyone in town stops moving. | Blue night aerial, glowing roads and low-angle clock tower. |
+| 00:07–00:15 | Comic examples include the mayor frozen while eating and a teacher paused on a waterslide. | Demonstrate rule with instantly legible gags. |
+| 00:15–00:24 | Ten-year-old Sam enjoys free reign, then becomes lonely. | Child's apparent advantage turns into personal problem. |
+| 00:24–00:35 | Each night, his mother shuts off before finishing her affectionate bedtime sentence. | Close-up bedroom, mother lowers head; clock visible. |
+| 00:35–00:44 | The town has a one-stop school bus, one pizza flavor he loves, and nobody else's birthdays. | A series of clues show everything is built around him. |
+| 00:44–00:55 | He climbs the tower and interrupts the clock. The town no longer stops that night. | Over-shoulder gears, orange machinery and sparks. |
+| 00:55–01:09 | Mother's bedtime sentence finally finishes, and he sleeps first. He wakes to find her motionless, still smiling and holding his blanket. | Emotional goal achieved briefly before consequence. |
+| 01:09–01:19 | Other citizens are unresponsive; restarting the clock does not work. | Cooler daylight as child steps outside. |
+| 01:19–01:32 | An old recorded message addressed to his older self is hidden behind the clock. | Transition from present action to recorded evidence. |
+| 01:32–01:46 | A sick woman with his mother's face reveals that the biological population was struck by illness; Sam was an exception. | Empty street, stroller, VHS scanlines and playback overlay; change of visual language. |
+| 01:46–02:02 | She made a substitute community of robots, which needed to recharge every night. His interference caused irreversible shutdown. The purpose was to keep him from being alone. | Clock changes from obstacle to life-supporting protection. End lands on love and loss. |
+
+**Style:** colorful town and nighttime electric glow contrasted with desaturated VHS; recurring clock is visual evidence. Strong transfer principle: child's relatable wish prompts an apparently harmless choice that reveals adults' hidden protection. Metrics at review: 6,638 likes, 30 comments, 415 favorites, 182 shares. This post is now reviewed; timecodes approximate from captions. Separate browser review supplied 22 distinct representative screenshots and the contact sheet. [Source](https://www.tiktok.com/@oddfordstories/video/7723753835910548767).
+
+
+## Annotation and screenshot coverage
+
+All twelve unique canonical posts are indexed. Eleven have timestamped caption/story analysis and representative visual contact sheets; exact caption and shot coverage varies. The previously pending awake story now has a detailed review. The wind turbine source is now unavailable in the review region; earlier selected-frame summary is retained without claiming a new shot log.
+
+| Reference post ID | Detailed annotation | Visual evidence |
+|---|---|---|
+| 7722374833731849503 | [String](tiktok-2026-12-27/7722374833731849503/annotation.md) | [Contact sheet](tiktok-2026-12-27/7722374833731849503/contact-sheet.jpg) |
+| 7723679219837963533 | [Mirror](tiktok-2026-12-27/7723679219837963533/annotation.md) | [Contact sheet](tiktok-2026-12-27/7723679219837963533/contact-sheet.jpg) |
+| 7707806710789983520 | [One More Visit](tiktok-2026-12-27/7707806710789983520/annotation.md) | [Contact sheet](tiktok-2026-12-27/7707806710789983520/contact-sheet.jpg) |
+| 7723946069268122902 | [Shark Boy](tiktok-2026-12-27/7723946069268122902/annotation.md) | [Contact sheet](tiktok-2026-12-27/7723946069268122902/contact-sheet.jpg) |
+| 7723820795339869462 | Prior summary only; region-unavailable at repeat review | No verified stored frames |
+| 7723753835910548767 | Below: awake story | [Contact sheet](tiktok-2026-12-27/7723753835910548767/contact-sheet.jpg) |
+| 7724049053322857758 | Above: lava story | [Contact sheet](tiktok-2026-12-27/7724049053322857758/contact-sheet.jpg) |
+| 7713002813025996045 | Below: respawn story | [Contact sheet](tiktok-2026-12-27/7713002813025996045/contact-sheet.jpg) |
+| 7710928463636581654 | [Underground](tiktok-2026-12-27/7710928463636581654/annotation.md) | [Contact sheet](tiktok-2026-12-27/7710928463636581654/contact-sheet.jpg) |
+| 7724110654805642526 | [Drumming](tiktok-2026-12-27/7724110654805642526/annotation.md) | [Contact sheet](tiktok-2026-12-27/7724110654805642526/contact-sheet.jpg) |
+| 7722553501645131038 | Above: parents' doors | [Contact sheet](tiktok-2026-12-27/7722553501645131038/contact-sheet.jpg) |
+| 7722881765693492510 | Above: black letter | [Contact sheet](tiktok-2026-12-27/7722881765693492510/contact-sheet.jpg) |
 
 ## Apply to new story development
 
