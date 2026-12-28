@@ -1,6 +1,6 @@
 # TikTok story and pacing references — December 27, 2026
 
-Twelve references supplied for future original Oddtown-style animated shorts. This is a research index, not a collection of source media. Metrics below were observed on TikTok on December 27; they are likes/comments/favorites/shares, **not views or retention**. The twelve unique posts have initial visible-caption and selected-frame research, including the previously pending awake story. Timestamped annotation and screenshot backfill is documented below; these are paraphrase timelines, not verbatim transcripts. Use abstract storytelling lessons and original writing; do not copy the referenced dialogue, footage, music, voices, characters, or exact plots.
+Thirteen references supplied for future original Oddtown-style animated shorts. This is a research index, not a collection of source media. Metrics below were observed on TikTok on December 27; they are likes/comments/favorites/shares, **not views or retention**. The thirteen unique posts have initial visible-caption and selected-frame research, including the previously pending awake story. Timestamped annotation and screenshot backfill is documented below; these are paraphrase timelines, not verbatim transcripts. Use abstract storytelling lessons and original writing; do not copy the referenced dialogue, footage, music, voices, characters, or exact plots.
 
 | Reference | Source | Length | Engagement snapshot | Takeaway |
 |---|---|---:|---|---|
@@ -10,18 +10,14 @@ Twelve references supplied for future original Oddtown-style animated shorts. Th
 | Rocul Studios — In This World, I Became a Shark Boy | [Submitted link](https://www.tiktok.com/t/ZTaJBNndy/) · [Canonical post](https://www.tiktok.com/@roculstudios/video/7723946069268122902) | 2:50 | 63.5K likes; 598 comments; 7,492 favorites; 1,475 shares | An apparent failure to acquire a power is actually evidence of a greater ability. A satisfying power reversal rather than a tragic one. |
 | He Fell Onto A Wind Turbine Blade | [Submitted link](https://www.tiktok.com/t/ZTaJBC8eV/) · [Canonical post](https://www.tiktok.com/@miranrdbvq6/video/7723820795339869462) | 0:34 | 11.8K likes; 89 comments; 515 favorites; 197 shares | Compact visual causality: each action creates a new problem, setbacks maintain tension, and the ending calls back to the initial mistake. Not a safety guide or verified account of an event. |
 | Oddford — Why is he the only one still awake? | [Submitted link](https://www.tiktok.com/t/ZTaJysQgm/) · [Canonical post](https://www.tiktok.com/@oddfordstories/video/7723753835910548767) | 2:02–2:03 | 6,638 likes; 30 comments; 415 favorites; 182 shares | Child innocently interrupts the town's nightly shutdown; a recorded message reveals why his mother built a substitute community. See detailed annotation below. |
-
 | Oddford — How high will the lava get? | [Submitted link](https://www.tiktok.com/t/ZTaJvr6BJ/) · [Resent link](https://www.tiktok.com/t/ZPFsFTHJ2/) · [Canonical post](https://www.tiktok.com/@oddfordstories/video/7724049053322857758) | 1:21 | 12:54 PM CT: 165 likes; 10 comments; 20 favorites; 10 shares. 4:12 PM CT: 2,193 likes; 33 comments; 265 favorites; 200 shares. | Selected frames and visible captions show a town flooded with apparent lava, a mayor on a ladder, and residents carrying a mattress. The late reveal reinterprets those clues as an actual house fire and rescue. Use early details with a second meaning; do not reuse the source's plot. |
-
 | Fruit Fly Gaming — Do you really respawn or do you get replaced? | [Submitted link](https://www.tiktok.com/t/ZTaeMPXrv/) · [Canonical post](https://www.tiktok.com/@fruit.fly.gaming/video/7713002813025996045) | 1:28 | 43.1K likes; 85 comments; 2,626 favorites; 3,686 shares | Minecraft identity-horror. A familiar game mechanic appears benign, but changed personalities and a diary whose handwriting changes suggest replacement instead of return. Quiet, cinematic environmental storytelling and evidence-based reveal. Selected frames/captions only; do not recreate dangerous behavior or use it as a challenge. For original stories, use a fictional machine or safe portal as the trigger. |
-
 | RobloxNarratives — In This Town Everyone Lives Underground | [Submitted link](https://www.tiktok.com/t/ZTaeMETcg/) · [Canonical post](https://www.tiktok.com/@rblxnarratives/video/7710928463636581654) | 2:05 | 65.7K likes; 441 comments; 5,152 favorites; 5,885 shares | A whole town lives underground, convinced the surface is dangerous. Ventilation failure creates a deadline; two residents reach the surface and discover it has been safe for years. The original mystery becomes concrete through the discovery and a rescue attempt. Establish the town rule visually, use a countdown, then contrast the environments and pay off the stakes. Reviewed selected frames and visible captions. |
-
 | Oddford — Why can't they stop drumming? | [Submitted link](https://www.tiktok.com/t/ZTaeA2dmT/) · [Canonical post](https://www.tiktok.com/@oddfordstories/video/7724110654805642526) | 1:19 (player display also showed 1:18) | 450 likes; 18 comments; 47 favorites; 33 shares at 5:22 PM CT | Bright party scenes and repeated drumming appear joyful, but crying and exhaustion contradict the protagonist's interpretation. The closing reveal connects the drumming to a heartbeat following a birthday emergency. Use a recurring sensory motif with a progressively more uncomfortable second meaning, then resolve it with an emotional callback. Selected frames and visible captions only; use original sound design. |
-
 | Oddford — What are my parents hiding behind all these doors? | [Submitted link](https://www.tiktok.com/t/ZPFsBFE8a/) · [Canonical post](https://www.tiktok.com/@oddfordstories/video/7722553501645131038) | 2:02 | 163K likes; 293 comments; 6,708 favorites; 4,752 shares at 5:36 PM CT | The protagonist investigates unusual rooms and finds progressively more personal clues, eventually noticing his own name and recalling a doctor's visit. The emotional ending reframes parental secrecy as care rather than malice. Use a recurring physical object to encode promises and reveal their personal cost. Selected frames/captions; exact room mechanics and complete transcript not verified. |
-
 | Oddford — Never open the black letter… | [Submitted link](https://www.tiktok.com/t/ZTaeHfmnn/) · [Canonical post](https://www.tiktok.com/@oddfordstories/video/7722881765693492510) | 1:41 | 2,848 likes; 25 comments; 288 favorites; 153 shares at 7:03 PM CT | The town mistakes the mysterious mail as the cause of disaster. A child's family reacts by trying to lock danger out; later captions reveal the letters are warnings. Recurring envelope, silent postman and absurd defensive behavior build a plausible wrong assumption. Partial visual/caption evidence; player renderer crashed on review. |
+
+| Jexario — One side of town is always sunny | [Submitted link](https://www.tiktok.com/t/ZPFsnJHCo/) · [Canonical post](https://www.tiktok.com/@jexario/video/7716603047853460769) | 2:09 | 687.1K likes; 2,504 comments; 44.3K favorites; 63.7K shares | An apparently beneficial rule conceals a protective technology. A forbidden expedition reveals a lost history, then the protective system fails; the late countdown turns explanation into immediate danger. |
 
 ## Detailed annotation backfill (working coverage, December 27)
 
@@ -121,7 +117,7 @@ These are timestamped **paraphrases** of observed caption beats, not verbatim au
 
 ## Annotation and screenshot coverage
 
-All twelve unique canonical posts are indexed. Eleven have timestamped caption/story analysis and representative visual contact sheets; exact caption and shot coverage varies. The previously pending awake story now has a detailed review. The wind turbine source is now unavailable in the review region; earlier selected-frame summary is retained without claiming a new shot log.
+All thirteen unique canonical posts are indexed. Twelve have timestamped caption/story analysis and representative visual contact sheets; exact caption and shot coverage varies. The previously pending awake story now has a detailed review. The wind turbine source is now unavailable in the review region; earlier selected-frame summary is retained without claiming a new shot log.
 
 | Reference post ID | Detailed annotation | Visual evidence |
 |---|---|---|
@@ -130,13 +126,14 @@ All twelve unique canonical posts are indexed. Eleven have timestamped caption/s
 | 7707806710789983520 | [One More Visit](tiktok-2026-12-27/7707806710789983520/annotation.md) | [Contact sheet](tiktok-2026-12-27/7707806710789983520/contact-sheet.jpg) |
 | 7723946069268122902 | [Shark Boy](tiktok-2026-12-27/7723946069268122902/annotation.md) | [Contact sheet](tiktok-2026-12-27/7723946069268122902/contact-sheet.jpg) |
 | 7723820795339869462 | Prior summary only; region-unavailable at repeat review | No verified stored frames |
-| 7723753835910548767 | Below: awake story | [Contact sheet](tiktok-2026-12-27/7723753835910548767/contact-sheet.jpg) |
-| 7724049053322857758 | Above: lava story | [Contact sheet](tiktok-2026-12-27/7724049053322857758/contact-sheet.jpg) |
-| 7713002813025996045 | Below: respawn story | [Contact sheet](tiktok-2026-12-27/7713002813025996045/contact-sheet.jpg) |
+| 7723753835910548767 | [Awake story](#7723753835910548767--why-is-he-the-only-one-still-awake-202203) | [Contact sheet](tiktok-2026-12-27/7723753835910548767/contact-sheet.jpg) |
+| 7724049053322857758 | [Lava story](#7724049053322857758--lava-121) | [Contact sheet](tiktok-2026-12-27/7724049053322857758/contact-sheet.jpg) |
+| 7713002813025996045 | [Respawn story](#7713002813025996045--respawn-identity-mystery-128) | [Contact sheet](tiktok-2026-12-27/7713002813025996045/contact-sheet.jpg) |
 | 7710928463636581654 | [Underground](tiktok-2026-12-27/7710928463636581654/annotation.md) | [Contact sheet](tiktok-2026-12-27/7710928463636581654/contact-sheet.jpg) |
 | 7724110654805642526 | [Drumming](tiktok-2026-12-27/7724110654805642526/annotation.md) | [Contact sheet](tiktok-2026-12-27/7724110654805642526/contact-sheet.jpg) |
-| 7722553501645131038 | Above: parents' doors | [Contact sheet](tiktok-2026-12-27/7722553501645131038/contact-sheet.jpg) |
-| 7722881765693492510 | Above: black letter | [Contact sheet](tiktok-2026-12-27/7722881765693492510/contact-sheet.jpg) |
+| 7722553501645131038 | [Parents' doors](#7722553501645131038--parents-doors-202) | [Contact sheet](tiktok-2026-12-27/7722553501645131038/contact-sheet.jpg) |
+| 7722881765693492510 | [Black letter](#7722881765693492510--black-letter-141) | [Contact sheet](tiktok-2026-12-27/7722881765693492510/contact-sheet.jpg) |
+| 7716603047853460769 | [Sunny town](tiktok-2026-12-27/7716603047853460769/annotation.md) | [Contact sheet](tiktok-2026-12-27/7716603047853460769/contact-sheet.jpg) |
 
 ## Apply to new story development
 
