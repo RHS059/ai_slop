@@ -1,5 +1,7 @@
 # Oddtown character models
 
+[All Oddtown models](../README.md) · [Hide and Seek scene kit](../Hide-and-Seek/)
+
 | Character | Approved file |
 | --- | --- |
 | Sonic | Sonic/Sonic-R383.blend |
