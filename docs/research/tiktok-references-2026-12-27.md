@@ -1,6 +1,6 @@
 # TikTok story and pacing references — December 27, 2026
 
-Thirteen references supplied for future original Oddtown-style animated shorts. This is a research index, not a collection of source media. Metrics below were observed on TikTok on December 27; they are likes/comments/favorites/shares, **not views or retention**. The thirteen unique posts have initial visible-caption and selected-frame research, including the previously pending awake story. Timestamped annotation and screenshot backfill is documented below; these are paraphrase timelines, not verbatim transcripts. Use abstract storytelling lessons and original writing; do not copy the referenced dialogue, footage, music, voices, characters, or exact plots.
+Fourteen references supplied for future original Oddtown-style animated shorts. This is a research index, not a collection of source media. Metrics below were observed on TikTok on December 27; they are likes/comments/favorites/shares, **not views or retention**. The fourteen unique posts have initial visible-caption and selected-frame research, including the previously pending awake story. Timestamped annotation and screenshot backfill is documented below; these are paraphrase timelines, not verbatim transcripts. Use abstract storytelling lessons and original writing; do not copy the referenced dialogue, footage, music, voices, characters, or exact plots.
 
 | Reference | Source | Length | Engagement snapshot | Takeaway |
 |---|---|---:|---|---|
@@ -18,6 +18,8 @@ Thirteen references supplied for future original Oddtown-style animated shorts. 
 | Oddford — Never open the black letter… | [Submitted link](https://www.tiktok.com/t/ZTaeHfmnn/) · [Canonical post](https://www.tiktok.com/@oddfordstories/video/7722881765693492510) | 1:41 | 2,848 likes; 25 comments; 288 favorites; 153 shares at 7:03 PM CT | The town mistakes the mysterious mail as the cause of disaster. A child's family reacts by trying to lock danger out; later captions reveal the letters are warnings. Recurring envelope, silent postman and absurd defensive behavior build a plausible wrong assumption. Partial visual/caption evidence; player renderer crashed on review. |
 
 | Jexario — One side of town is always sunny | [Submitted link](https://www.tiktok.com/t/ZPFsnJHCo/) · [Canonical post](https://www.tiktok.com/@jexario/video/7716603047853460769) | 2:09 | 687.1K likes; 2,504 comments; 44.3K favorites; 63.7K shares | An apparently beneficial rule conceals a protective technology. A forbidden expedition reveals a lost history, then the protective system fails; the late countdown turns explanation into immediate danger. |
+
+| Silly — If someone misses you, you float | [Submitted link](https://www.tiktok.com/t/ZTaeWDCoj/) · [Canonical post](https://www.tiktok.com/@sillystown/video/7723071045896391950) | 2:13 | 276.5K likes; 2,123 comments; 21.4K favorites; 31.7K shares | Increasing levitation has a heartbreaking alternative meaning; a final reunion resolves a second misunderstanding by using the same rule. |
 
 ## Detailed annotation backfill (working coverage, December 27)
 
@@ -117,7 +119,7 @@ These are timestamped **paraphrases** of observed caption beats, not verbatim au
 
 ## Annotation and screenshot coverage
 
-All thirteen unique canonical posts are indexed. Twelve have timestamped caption/story analysis and representative visual contact sheets; exact caption and shot coverage varies. The previously pending awake story now has a detailed review. The wind turbine source is now unavailable in the review region; earlier selected-frame summary is retained without claiming a new shot log.
+All fourteen unique canonical posts are indexed. Thirteen have timestamped caption/story analysis and representative visual contact sheets; exact caption and shot coverage varies. The previously pending awake story now has a detailed review. The wind turbine source is now unavailable in the review region; earlier selected-frame summary is retained without claiming a new shot log.
 
 | Reference post ID | Detailed annotation | Visual evidence |
 |---|---|---|
@@ -134,6 +136,7 @@ All thirteen unique canonical posts are indexed. Twelve have timestamped caption
 | 7722553501645131038 | [Parents' doors](#7722553501645131038--parents-doors-202) | [Contact sheet](tiktok-2026-12-27/7722553501645131038/contact-sheet.jpg) |
 | 7722881765693492510 | [Black letter](#7722881765693492510--black-letter-141) | [Contact sheet](tiktok-2026-12-27/7722881765693492510/contact-sheet.jpg) |
 | 7716603047853460769 | [Sunny town](tiktok-2026-12-27/7716603047853460769/annotation.md) | [Contact sheet](tiktok-2026-12-27/7716603047853460769/contact-sheet.jpg) |
+| 7723071045896391950 | [Floating town](tiktok-2026-12-27/7723071045896391950/annotation.md) | [Contact sheet](tiktok-2026-12-27/7723071045896391950/contact-sheet.jpg) |
 
 ## Apply to new story development
 
