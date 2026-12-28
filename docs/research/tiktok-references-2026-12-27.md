@@ -1,6 +1,6 @@
 # TikTok story and pacing references — December 27, 2026
 
-Eleven references supplied for future original Oddtown-style animated shorts. This is a research index, not a collection of source media. Metrics below were observed on TikTok on December 27; they are likes/comments/favorites/shares, **not views or retention**. Ten videos were reviewed using visible captions and selected frames, not complete audio transcripts. One is queued for review. Use abstract storytelling lessons and original writing; do not copy the referenced dialogue, footage, music, voices, characters, or exact plots.
+Twelve references supplied for future original Oddtown-style animated shorts. This is a research index, not a collection of source media. Metrics below were observed on TikTok on December 27; they are likes/comments/favorites/shares, **not views or retention**. Eleven videos have initial visible-caption and selected-frame reviews; one is still queued. Detailed annotation and screenshot backfill is in progress, with evidence limits noted below. Use abstract storytelling lessons and original writing; do not copy the referenced dialogue, footage, music, voices, characters, or exact plots.
 
 | Reference | Source | Length | Engagement snapshot | Takeaway |
 |---|---|---:|---|---|
@@ -20,6 +20,57 @@ Eleven references supplied for future original Oddtown-style animated shorts. Th
 | Oddford — Why can't they stop drumming? | [Submitted link](https://www.tiktok.com/t/ZTaeA2dmT/) · [Canonical post](https://www.tiktok.com/@oddfordstories/video/7724110654805642526) | 1:19 (player display also showed 1:18) | 450 likes; 18 comments; 47 favorites; 33 shares at 5:22 PM CT | Bright party scenes and repeated drumming appear joyful, but crying and exhaustion contradict the protagonist's interpretation. The closing reveal connects the drumming to a heartbeat following a birthday emergency. Use a recurring sensory motif with a progressively more uncomfortable second meaning, then resolve it with an emotional callback. Selected frames and visible captions only; use original sound design. |
 
 | Oddford — What are my parents hiding behind all these doors? | [Submitted link](https://www.tiktok.com/t/ZPFsBFE8a/) · [Canonical post](https://www.tiktok.com/@oddfordstories/video/7722553501645131038) | 2:02 | 163K likes; 293 comments; 6,708 favorites; 4,752 shares at 5:36 PM CT | The protagonist investigates unusual rooms and finds progressively more personal clues, eventually noticing his own name and recalling a doctor's visit. The emotional ending reframes parental secrecy as care rather than malice. Use a recurring physical object to encode promises and reveal their personal cost. Selected frames/captions; exact room mechanics and complete transcript not verified. |
+
+| Oddford — Never open the black letter… | [Submitted link](https://www.tiktok.com/t/ZTaeHfmnn/) · [Canonical post](https://www.tiktok.com/@oddfordstories/video/7722881765693492510) | 1:41 | 2,848 likes; 25 comments; 288 favorites; 153 shares at 7:03 PM CT | The town mistakes the mysterious mail as the cause of disaster. A child's family reacts by trying to lock danger out; later captions reveal the letters are warnings. Recurring envelope, silent postman and absurd defensive behavior build a plausible wrong assumption. Partial visual/caption evidence; player renderer crashed on review. |
+
+## Detailed annotation backfill (working coverage, December 27)
+
+These are timestamped **paraphrases** of observed caption beats, not verbatim audio transcripts. Visual contact sheets are selected distinct frames, not complete footage or every cut. Player captions sometimes advanced while the video image froze; exact shot timestamps are marked only when the frame matched the caption. Audio timing is unverified.
+
+### 7722881765693492510 — Black letter (1:41)
+
+| Time | Narration/story beat (paraphrased) | Visual or function |
+|---|---|---|
+| 00:00–00:08 | Receiving a black letter is considered a fatal omen; no one knows the sender. | High-angle daylight town → ominous night house / sealed envelope. One simple rule immediately. |
+| 00:08–00:21 | Neighbors fear mail; one seals his mailbox, the mayor moves his onto the roof, a teacher tries living without a street address. | Bold prop/sign jokes, warm orange trees and bright houses contrast the threat. |
+| 00:21–00:30 | The silent postman frightens everyone, but even the neighborhood's normally aggressive dog behaves gently around him. | Low-angle dark uniform and dog; first contradiction to the town's fear. |
+| 00:30–00:41 | Eli introduces his beloved older brother Sam. The letter arrives for Sam; their mother panics. Eli hides it to spare Sam. | Shift toward personal stakes and the child's mistaken view. |
+| 00:41–00:53 | Their father boards up the house and guards the entrance, but the postman remains. | Defense is a plausible response to the false premise; caption evidence. |
+| 00:53–01:14 | The postman looks toward Eli and raises his hand. Later, the family cannot escape the sealed house; Sam does not get out. | Escalation; exact visual shot order unavailable because the renderer lagged. |
+| 01:14–01:24 | The letter is discovered to be a plea to evacuate, not a supernatural cause of death. | Core reversal: action intended to save the family endangered them. |
+| 01:24–01:41 | Another black letter is held out. Final recipient/action not fully verified. | Recurring object callback; do not invent the final beat. |
+
+**Style:** vertical stylized 3D render, vibrant autumn colors, simple blocky figures, black-stroked yellow word captions, readable prop and sign inserts, contrast of bright day and deep blue night. Strongest transferable structure: a warning mistaken for a threat, with a sympathetic character quietly contradicting the assumed rule. **Coverage:** caption evidence across most of the run; no final shot-by-shot claim. [Source](https://www.tiktok.com/@oddfordstories/video/7722881765693492510).
+
+### 7724049053322857758 — Lava (1:21)
+
+| Time | Narration/story beat (paraphrased) | Visual or function |
+|---|---|---|
+| 00:00–00:07 | The town lives above burning lava. | Wide vertical volcano, furniture platforms, vivid orange foreground, tiny citizens. Establish a visually unmistakable rule. |
+| ~00:12–00:19 | A teacher and mail carrier carry a mattress; a ladder is another repeated clue. A six-year-old introduces himself. | Mattress carried above perceived lava, characters elevated above street. |
+| 00:31–00:42 | The child must keep moving and becomes frightened, wanting to stop playing. | False game premise turns into distress. Exact cut times unverified. |
+| 00:53–01:02 | Maya reassures the child that she will follow; a grown-up reaches for him. | Emotional promise changes the meaning of earlier strange adult behavior. |
+| 01:10–01:18 | The apparent lava was actually a house fire. The child looks back and waits, but Maya does not come out. | Actual emergency reframes the mattress, ladder, and adults' efforts. Closing captions confirmed; final frame did not decode correctly on repeat review. |
+
+**Style:** saturated lava orange against blue sky, exaggerated high/low framing, legible flat shapes, recurring mattress. Rendered frame froze at later seeks; only representative visual evidence retained. **New engagement:** 4,283 likes, 70 comments, 566 favorites, 376 shares at approximately 7:10 PM Central. [Source](https://www.tiktok.com/@oddfordstories/video/7724049053322857758).
+
+### 7722553501645131038 — Parents' doors (2:02)
+
+| Time | Narration/story beat (paraphrased) | Visual or function |
+|---|---|---|
+| 00:00–00:07 | A lie produces a room behind a new door, containing the subject of the lie. | A room drops onto the rapidly growing tower above father and child. |
+| 00:08–00:14 | Harmless neighborhood lies include a teacher's unused gym and a mail carrier's oversized fish. | Concrete jokes explain the rule visually. |
+| 00:14–00:22 | This family's house now towers above the town and blocks sunlight. | Exaggerated low angle and crowd for scale. |
+| 00:24–00:30 | The ten-year-old remembers their modest, single-room house with three beds; parents began lying last summer. | Warm, intimate flashback. |
+| 00:31–00:44 | Mother claims he is too smart for school; father denies the mysterious doors. | Repeated door/knock visual and caption motif punctuates each lie. |
+| 00:46–00:52 | Bedtime reassurance does not trigger a new room. | Quiet truth amid the mystery. |
+| 00:53–01:03 | Relatives visit; father laughs, then cries/leaves. | Close-up with a tear and ice cream; emotional contradiction. |
+| 01:04–01:20 | Child borrows keys and finds a promised beach vacation, a too-large bike, and birthday cakes in the first room. | Investigative prop inserts, escalating specificity. |
+| 01:21–01:28 | The cakes show age 11, 12, 13 and beyond, all with his name. | Warm shallow-focus rows of cakes; evidence reveals that his parents expect promises they may not fulfill. |
+| 01:29–01:41 | He remembers a doctor visit and his mother's reddened eyes while reassuring him. | Serious illness is implied; diagnosis unspecified. No gratuitous exposition. |
+| 01:42–02:02 | Mother appears in the doorway; parents join him in bed. She repeats the habitual bedtime reassurance, now carrying a different emotional weight. | Dim room reverse angle, serene child, mother's tear. |
+
+**Style:** growing architecture externalizes the lie mechanic; bright town versus warm dark family ending, bold yellow centered captions. Narration was reviewed via captions; shot boundaries approximate, and source audio timing unverified. Screenshot tool evidence was captured by a read-only worker, not yet exported as files. [Source](https://www.tiktok.com/@oddfordstories/video/7722553501645131038).
 
 ## Apply to new story development
 
