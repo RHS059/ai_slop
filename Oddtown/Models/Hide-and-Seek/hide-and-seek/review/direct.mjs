@@ -1,7 +1,7 @@
 // The camera, props and actors are sampled from the same continuous clock.
 // A board pose is retained so seeking between chapters never compounds a transform.
-import {shots} from './story.mjs?v=4'
-import {perform,restore} from '../family/perform.mjs'
+import {shots} from './story.mjs?v=5'
+import {perform,restore} from '../family/perform.mjs?v=5'
 import {moveAir} from '../air/air.mjs'
 import {moveBot} from '../bots/bots.mjs'
 const {sin,cos,PI,exp}=Math
@@ -86,12 +86,13 @@ export function direct(T,k,block,stage,set,air,haze){
    let count=0
    for(const {g,p,q,r} of roots){
      g.position.copy(p);g.quaternion.copy(q);g.scale.copy(r)
-     if(g.castRig)perform(T,g,key,t,d,abs)
+     if(g.castRig)perform(T,g,key===15?7:key,key===15?1.95+t:t,d,abs)
      else if(g===air)moveAir(T,g,key,t,d,abs)
      else if(g.act)g.act(key,t,abs)
      else if(g.name.startsWith('Egg Robo / '))moveBot(T,g,key,t,d,abs,count++)
      else throw Error('Unbound performer '+g.name)
      if(key===17)g.position.y+=dy
+     g.revise?.(g,key,t,d,abs)
    }
    k.uni.time.value=abs+1.45
    if(alarm.visible)alarm.rotation.z=.42*sin(abs*2.66)
@@ -104,7 +105,8 @@ export function direct(T,k,block,stage,set,air,haze){
    if(key===13)lid.rotation.x+=.31*ease(t,4.26,4.98)
    if(key===13.5)lid.rotation.x+=.057*ease(t,.32,.94)
    k.uni.hasMap.value=0
-   return lens(s,base,t,d,abs,dy)
+   const current=base.angle?.(t)??base
+   return current.locked?current:lens(s,current,t,d,abs,dy)
  }
  board.clear=reset
  return board

@@ -1,6 +1,6 @@
 import * as T from '../vendor/three.module.min.js'
 import {loadWorld,painter} from '../egghead-review/core.mjs'
-import {stage} from './review/scene.mjs?v=4'
+import {stage} from './review/scene.mjs?v=5'
 export async function player(canvas,progress=()=>{}){
  const renderer=new T.WebGLRenderer({canvas,alpha:false,antialias:false,powerPreference:'high-performance',preserveDrawingBuffer:true})
  const fetchPart=async key=>{

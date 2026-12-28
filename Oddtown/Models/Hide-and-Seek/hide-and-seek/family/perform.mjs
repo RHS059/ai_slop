@@ -192,8 +192,8 @@ function acting(g,key,t,d,abs){
     f.yaw+=line(0,19,1.3,-14,1.92,-12,2.51,31,3.5,24)
     f.gaze+=-scan(t);f.brow=.63*peek;f.roll+=7*peek;f.lips=peek>.68?'smile':'round'
    }else if(key===4){
-    const up=go(.12,.79)-.36*go(1.51,1.95)
-    f.sink=-.47*(1-up);f.yaw+=28*go(.91,1.32);f.pitch+=11*(1-up)-8*up
+    const up=1-go(.14,.83)
+    f.sink=0;f.lean+=11*(1-up);f.yaw+=28*go(.91,1.32);f.pitch+=11*(1-up)-8*up
     f.ey=up;f.gaze=.85*go(.75,.91);f.brow+=.82*up;f.roll+=6*hit(1.26,.49)
    }else if(key===5){
     f.yaw+=-20+24*go(.28,.85);f.pitch+=14-29*go(.53,1.14)+13*go(2.55,3.27)
@@ -234,6 +234,7 @@ function acting(g,key,t,d,abs){
    }
    break
   case 32:case 35:
+   if (!c.calling) break
    {
     const at=key===32?.8:.4
     f.call=hit(at+.02,.34)+.92*hit(at+.57,.39)
