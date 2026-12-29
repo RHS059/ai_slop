@@ -1,0 +1,4 @@
+interface:
+  display_name: "In This World"
+  short_description: "Plan, preview, render and package In This World Shorts"
+  default_prompt: "Use $in-this-world to turn this premise into a shot list and Drive preview plan for my next Short."

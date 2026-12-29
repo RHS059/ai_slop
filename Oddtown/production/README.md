@@ -1,4 +1,6 @@
-# Oddtown production
+# In This World production
+
+**[Read the production workflow first](../../.agents/skills/in-this-world/references/00-READ-FIRST.md).** It includes a complete 62-second example, preview decisions, cover and copy examples, media checks, handoff and release. Use the [project skill](../../.agents/skills/in-this-world/SKILL.md) to run the workflow. Keep the existing Oddtown asset paths for compatibility.
 
 Use [the everyday studio](everyday/README.md) for new episodes. [Browse 63 location scouts](everyday/scouts/Oddtown-Locations.jpg) before writing, then select the [place](everyday/places.json) that supports each action. Establish both the crest and the destination before filming a downhill chase. Keep the district gate and key desk exclusive to key stories. Ordinary clothes and streets are the default. Add snow, holiday dressing or a calendar prop only when the plot needs it.
 
