@@ -1,4 +1,4 @@
-import {installAtmosphere} from './grade.mjs'
+import {installAtmosphere} from './grade.mjs?v=11'
 import {roadViews,traffic} from './drive.mjs'
 import {viaduct} from './viaduct.mjs'
 import {circuit} from './ringroad.mjs'
@@ -10,10 +10,10 @@ import {civicSign} from './civic-type.mjs'
 import {shop,wordmark} from './signs.mjs'
 import {station} from '../zones/metro.mjs'
 import {shores} from './coast.mjs'
-import {lighting,settings} from './lighting.mjs'
+import {lighting,settings} from './lighting.mjs?v=11'
 import {hotel} from './hotel.mjs'
 import {beach} from './beach.mjs'
-import {downtown} from './downtown.mjs'
+import {downtown} from './downtown.mjs?v=11'
 export {settings}
 const {sin,cos,PI}=Math, tau=2*PI
 export const balances=[['EGGHEAD','0'],['COFFEE','27'],['EGG','72'],['HEAD','127'],['MORNING','271'],['THE','7211']]

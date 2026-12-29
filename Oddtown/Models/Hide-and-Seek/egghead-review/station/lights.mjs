@@ -3,10 +3,10 @@
 import {circuit as r} from './ringroad.mjs'
 export function lights(T,k){
  const {part,ring,cyl,quad}=k
- const neon=0x28eaff,orchid=0xff219e,iris=0x855bff
+ const neon=0xffe6b3,orchid=0xffd598,iris=0xffeac4
  const lamps=[]
  const cars=[]
- const cold=0x9decff
+ const cold=0xfff2d2
  // Record only the attributes affected by night. Preserve each original buffer
  // and its GPU identity instead of allocating new meshes on every switch.
  const patches=[]
@@ -29,7 +29,7 @@ export function lights(T,k){
     const side=Number(o.name.split(' ').at(-1))
     const s=Number(o.name.split(' ').at(-2))
     const [x,y,z]=r.pt(s,-side*(r.width(s)+.342-1.5),s<400?6.54:4.856)
-    let h=side<0?0x8194ff:0x52ddff
+    let h=side<0?0xffd099:0xffe8bb
     for(const c of o.children)if(c.isMesh)sway(c)
     lamps.push({p:[x,y,z-.104],h})
   }
@@ -116,8 +116,8 @@ export function lights(T,k){
          stamp(p,cold,.51,.873*dp)
          stamp(p,cold,.942,.296*dp,0,.071)
        }else{
-         stamp(p,0xff0843,.275,-.38*dp,0,.48)
-         stamp(p,0xff1045,.46,-.27*dp,0,.085)
+         stamp(p,0xee4218,.275,-.38*dp,0,.48)
+         stamp(p,0xf1380c,.46,-.27*dp,0,.085)
        }
      }
    }
@@ -128,9 +128,9 @@ export function lights(T,k){
  return on=>{
    if(enabled===on)return
    enabled=on
-   palms.visible=rail.visible=on
+   palms.visible=rail.visible=false
    for(const {a,day,night} of patches){
-     a.array=on?night:day
+     a.array=day
      a.needsUpdate=true
    }
    if(!on)k.fx.seek(k.uni.time.value)

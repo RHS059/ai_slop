@@ -1,4 +1,4 @@
-import {finish as makeGrade} from './station/tonemap.mjs'
+import {finish as makeGrade} from './station/tonemap.mjs?v=11'
 import {art} from './zones/kit.mjs'
 import {effects} from './zones/vfx.mjs'
 import {finish,screen} from './passes.mjs'
@@ -37,7 +37,7 @@ export async function loadWorld(T,id,fetcher){
  return use(id)
 }
 async function loadSet(T,id,fetcher,scene,cam){
- const src=await import('./'+id+'/world.mjs')
+ const src=await import('./'+id+'/world.mjs'+(id==='station'?'?v=11':''))
  const k=art(T,id,{...settings[id],...src.settings})
  const dz=id==='carrier'?carrierZ:0
  k.root.position.z=dz

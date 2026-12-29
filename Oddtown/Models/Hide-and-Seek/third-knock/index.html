@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Third Knock · Shorts Studio</title>
+<style>
+@font-face{font-family:Inter;src:url(../inter.woff2)}
+*{box-sizing:border-box}body{margin:0;background:#101216;color:#f2f2f4;font:14px Inter,system-ui,sans-serif}
+main{height:100svh;display:grid;grid-template-columns:minmax(270px,1fr) 310px;grid-template-rows:1fr 78px;max-width:1180px;margin:auto;gap:12px;padding:20px}
+section{min-height:0;display:grid;place-items:center}
+figure{margin:0;position:relative;height:min(calc(100svh - 132px),calc((100vw - 370px)*16/9));aspect-ratio:9/16;background:black;container-type:inline-size}
+canvas{display:block;width:100%;height:100%}
+figcaption,output{position:absolute;text-align:center;white-space:pre-line;inset:auto 3.7% 17%;color:white;line-height:1.14;font:bold 6.18cqw/1.16 Inter,Arial,sans-serif;paint-order:stroke fill;-webkit-text-stroke:.91cqw #10121e;text-shadow:0 .28cqw .3cqw #050915}
+output{color:#ffe1a4;font-size:5.23cqw;bottom:auto;top:11%}
+#status{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:22px;font-size:14px;color:#d7dcde;background:#171a1f}#status[hidden]{display:none}
+aside{min-height:0;display:flex;flex-direction:column;gap:10px;background:#1b1d23;border-radius:12px;padding:18px 12px}
+a{color:#bfc4ca;text-decoration:none;font-size:12px}a:hover{text-decoration:underline}
+header{padding:3px 8px 10px;border-bottom:1px solid #30333a}h1{font-size:22px;letter-spacing:-.8px;margin:18px 0 6px}
+p{font-size:12px;color:#c2c5cf;margin:4px 0;line-height:1.6}
+nav{overflow-y:auto;scrollbar-width:thin}
+button{background:none;border:0;font:inherit;color:inherit;cursor:pointer;border-radius:7px;padding:9px 10px}
+button:disabled{opacity:.55}button:hover{background:#2c3039}button:focus-visible{outline:2px solid #efc979}
+nav button{font-size:13px;width:100%;text-align:left;display:flex;align-items:center;gap:12px}
+time{font-size:12px;font-variant-numeric:tabular-nums;color:#acb1bc}
+nav button[aria-current=true]{background:#393733;color:#ffda91}
+footer{grid-column:1/-1;display:grid;grid-template-columns:36px 82px 36px 1fr auto;align-items:center;gap:10px;padding:0 12px;border-top:1px solid #2e3038}
+input{accent-color:#ffcf80;width:100%;min-width:32px}
+#play{background:#ffda91;color:#18130b;font-weight:bold}
+select{display:none;background:#20242b;color:white;padding:10px;border-radius:6px;border:1px solid #393b40;width:100%;font:inherit}
+@media(max-width:690px){
+main{display:flex;flex-direction:column;padding:8px 14px;gap:8px}
+aside{order:-1;padding:0;background:none;flex-shrink:0}header,nav{display:none}select{display:block}
+figure{height:min(calc(100svh - 126px),calc((100vw - 28px)*16/9))}
+footer{padding:8px 0;gap:4px;grid-template-columns:26px 68px 26px 1fr auto}section{flex:1}
+button{padding:8px 6px}footer time{font-size:11px}
+}
+</style>
+<main>
+<section><figure>
+<canvas aria-label="The Third Knock, silent 3D blocking pass"></canvas>
+<figcaption></figcaption><output></output>
+<div id="status">Loading Station Square…</div>
+</figure></section>
+<aside>
+<header><a href="../index.html">← Hide and Seek</a><h1>The Third Knock</h1>
+<p>Oddtown &nbsp; / &nbsp; Station Square</p>
+<p>Silent blocking pass · 4× set area<br>Captions and ground movement only</p></header>
+<nav aria-label="Scene list"></nav>
+<select aria-label="Scene"></select>
+</aside>
+<footer>
+<button id="prev" aria-label="Previous scene">‹</button>
+<button id="play" disabled>Play</button>
+<button id="next" aria-label="Next scene">›</button>
+<input type="range" min="0" max="119" step="0.0416666667" value="0" aria-label="Playhead">
+<time id="counter">0:00 / 1:59</time>
+</footer>
+</main>
+<script type="module" src="./player.mjs?v=47"></script>
+</html>

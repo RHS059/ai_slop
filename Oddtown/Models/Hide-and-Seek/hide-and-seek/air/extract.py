@@ -1,9 +1,11 @@
-"""Blender 4.3.2. Read-only export of the E03 command skiff. Select the Set collection only.
+"""Legacy E03 only. Use a separate output directory to preserve the E04 runtime pack.
+Blender 4.3.2. Read-only export of the E03 command skiff. Select the Set collection only.
 blender -b originals/knux/Knuckles-E03-3D-Project/scenes/Eggman-Winch.blend --python hide/air/extract.py
 """
 from pathlib import Path
 import bpy, numpy as np, struct, json, gzip
-here=Path(__file__).resolve().parent
+here=Path(__file__).resolve().parent/'legacy-e03'
+here.mkdir(exist_ok=True)
 bpy.context.scene.frame_set(1)
 bpy.context.view_layer.update()
 dg = bpy.context.evaluated_depsgraph_get()

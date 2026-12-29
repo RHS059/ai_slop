@@ -302,7 +302,7 @@ export async function family(T,k,read,R){
    const a=tucked?122:duck?(pose==='kneel'?s>0?78:5:pose==='peek'?62:66):sprint?s>0?50:-31:pose==='grabbed'?s>0?20:6:0
    const b=tucked?7:duck?(pose==='kneel'?s>0?0:-95:pose==='peek'?-30:-45):sprint?s>0?16:-84:pose==='grabbed'?s>0?2:-44:0
    const knee=hip.clone().add(V(0,-.347*Math.cos(a*rad),.347*Math.sin(a*rad)))
-   if(!tucked&&!duck&&!sprint&&pose!=='grabbed'&&pose!=='wave'){
+   if(!tucked&&!duck&&!sprint&&pose!=='grabbed'&&pose!=='wave'&&!((calling||ringing)&&opt.serious)){
     rig.add(leg)
     leg.position.set(s*.35285,.706,0)
     continue
@@ -431,6 +431,7 @@ export async function family(T,k,read,R){
     reduce=true
    }else if(ringing){target=V(.526,-.231,.19);pole=V(1,-.33,-.13)}
    else if(calling){target=V(-.698,-.172,.308);pole=V(-1,-.55,-.1)}
+   else if(pose==='grabbed'&&id!=='parent'){target=V(s*.165,-.375,-.087);pole=V(.63*s,-.81,.03);reduce=true}
    else if(pose==='grabbed'){target=V(s*.994,.264,.06);pole=V(0,-.45,-.2)}
    else if(point&&s===hand){target=V(s*(x+.596),.207,.265);pole=V(0,-1,0);finger=V(s*.91,.05,.42);digit=true}
    else if(hush&&s===-1){
@@ -477,6 +478,17 @@ export async function family(T,k,read,R){
    const low=add(torso,'forearm '+side,()=>{
     block(follow(elbow,fore,-.069),follow(target,fore,-cap*.34),width,sleeve)
     block(follow(target,fore,-cap*.69),follow(target,fore,-cap*.35),width+.012,trim)
+    if(pose==='grabbed'){
+     // A folded shirt cuff. Two ridges, piping and a brass snap protrude
+     // beyond the closing fingers at the end of the uniform sleeve.
+     block(follow(target,fore,-.21),follow(target,fore,-.052),width+.028,sleeve)
+     for(const h of [-.19,-.089]){
+       block(follow(target,fore,h-.016),follow(target,fore,h+.012),width+.036,trim)
+     }
+     block(follow(target,fore,-.156),follow(target,fore,-.115),width+.045,k.tint(sleeve,.84))
+     const stud=follow(target,fore,-.129).add(V(0,0,.191))
+     orb(...A(stud),.021,.021,.011,cream,0,0,0,2)
+    }
     if(dad||other){
      block(follow(target,fore,-cap*.891),follow(target,fore,-cap*.763),width+.007,trim)
     }

@@ -63,7 +63,7 @@ export function finish(T,renderer){
    }
    vec2 frameUV=vec2(slice.x+tex.x*slice.y,tex.y);
    float grain=rand(floor(gl_FragCoord.xy+vec2(slice.x/slice.y/stepUV.x,0.)));
-   if(o.a<-.001){
+   if(isNight<.5&&o.a<-.001){
      // Screen-space reflections with vertical scattering on the rough surface.
      float va=max(.006,vp-tex.y),rip=sin(tex.y*340.*scale)+.49*sin(tex.y*823.*scale+frameUV.x*5.);
      vec2 mir=vec2(tex.x+(.006*(grain-.5)+.0032*rip)/slice.y,vp+va*.78);
@@ -83,13 +83,13 @@ export function finish(T,renderer){
    vec3 wide=texture2D(bloom,tex).rgb;
    vec3 glint=vec3(0.);
    for(int i=-3;i<=3;i++)glint+=texture2D(small,tex+dx*(float(i)*6.*scale)).rgb;
-   c+=(.08*tight+.216*soft+.29*mid+.381*wide+.017*glint)*mix(.55,1.09,isNight);
+   c+=(.08*tight+.216*soft+.29*mid+.381*wide+.017*glint)*mix(.55,.31,isNight);
    float L=dot(c,vec3(.25,.65,.10));
-   c=mix(vec3(L),c,mix(1.08,1.064,isNight));
+   c=mix(vec3(L),c,mix(1.08,.91,isNight));
    c=max(c,vec3(.0));
    c=mix(c,c*c*(3.-2.*min(c,vec3(1.))),.13*(1.-smoothstep(.32,.77,L)));
    c=knee(c);
-   c+=mix(vec3(.016,.003,.039),vec3(.003,.004,.022),isNight)*(1.-smoothstep(.015,.28,L));
+   c+=mix(vec3(.016,.003,.039),vec3(.006,.009,.014),isNight)*(1.-smoothstep(.015,.28,L));
    vec2 uv=frameUV-.5;
    c*=1.-.20*smoothstep(.055,.51,dot(uv,uv));
    c+=.008*(grain-.5);

@@ -1,0 +1,21 @@
+{
+  "vertices": 41934,
+  "triangles": 83628,
+  "solids": 71,
+  "nonmanifold": 0,
+  "noncontiguous": 0,
+  "degenerate": 0,
+  "negative": 0,
+  "bad_uv": 0,
+  "max_mirror_error_m": 0.0,
+  "min_xyz": [
+    -1.3808382749557495,
+    -1.4539861679077148,
+    0.0
+  ],
+  "max_xyz": [
+    1.3808382749557495,
+    1.3660000566906398,
+    1.8152000904083252
+  ]
+}

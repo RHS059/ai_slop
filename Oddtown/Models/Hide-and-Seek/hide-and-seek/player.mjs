@@ -1,10 +1,10 @@
 import * as T from '../vendor/three.module.min.js'
-import {loadWorld,painter} from '../egghead-review/core.mjs'
-import {stage} from './review/scene.mjs?v=5'
+import {loadWorld,painter} from '../egghead-review/core.mjs?v=11'
+import {stage} from './review/scene.mjs?v=47'
 export async function player(canvas,progress=()=>{}){
  const renderer=new T.WebGLRenderer({canvas,alpha:false,antialias:false,powerPreference:'high-performance',preserveDrawingBuffer:true})
  const fetchPart=async key=>{
-   const path=(key.startsWith('air/')?'./':'../egghead-review/')+key+'.pack'
+   const path=(key.startsWith('air/')?'./':'../egghead-review/')+key+'.pack'+(key==='air/mobile.bin'?'?v=47':'')
    const r=await fetch(new URL(path,import.meta.url))
    if(!r.ok)throw Error('Missing '+key)
    return new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()

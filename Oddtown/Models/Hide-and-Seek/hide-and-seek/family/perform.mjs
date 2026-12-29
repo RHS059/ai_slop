@@ -46,23 +46,43 @@ function travel(T,g,key,t,f){
  const c=g.castRig,{base,legs}=c
  if(!legs.length)return
  const size=base.scale.x
- const caught=key===17,step=key===16,stairs=key===35
+ const caught=!!g.userData.procession,step=false,stairs=false
  const run=!(caught||step),pace=run?1.39:.92,stance=run?.32:.56
  const id=g.userData.id,offset=id==='driver'?.24:id==='conductor'?.72:.14
  const x=stairs?t:0
  let z=0,energy=1
- if(caught)z=1.1*(t-1)
+ if(caught){
+   const stumble=id==='parent'?beat(t,3.36,.29):0
+   z=1.26*t+.11*stumble
+   f.lean+=-5+13*stumble
+   f.bank+=-7*stumble
+   f.lift-=.095*stumble
+   f.pitch+=12*stumble
+ }
  if(step){
   z=-.69*(1-ramp(t,.02,.76))
   energy=sin(PI*ramp(t,0,.88))
  }
+ if(key===34||key===35){
+   const pivot=ramp(t,2.53,3.19),go=ramp(t,2.99,3.38)
+   g.rotation.z+=(key===34?3.31:1.97)*pivot
+   z=Math.max(0,t-3.11)*(key===34?1.57:1.98)*go
+   if(key===35)g.position.z-=.13*ramp(z,1.12,1.66)
+   energy=.04+.96*go+.2*sin(PI*pivot)
+   f.lean+=9*go+7*(1-go)
+   f.yaw+=33*sin(PI*pivot)-38*go
+ }
  if(key===1)z=(t-1.04)*1.57
  if(key===11){
-  const go=ramp(t,1.16,1.93)
-  z=(t-1.25)*(.5+1.95*go);energy=.14+.86*go
+  const turn=ramp(t,1.58,2.23),go=ramp(t,1.91,2.32)
+  z=Math.max(0,t-2.04)*3.58*go
+  energy=.07+.93*go+.21*sin(PI*turn)
+  g.rotation.z+=turn*2.86
+  f.lean+=11*go
+  f.yaw+=36*sin(PI*turn)
  }
  if(key===13){
-  const start=id==='driver'?1.76:id==='barista'?1.27:1.49
+  const start=id==='driver'?.74:.28
   const go=ramp(t,start,start+.68)
   energy=.13+.87*go
   z=(t-start)*(.27+(id==='driver'?1.77:1.98)*go)
@@ -224,7 +244,7 @@ function acting(g,key,t,d,abs){
    break
   case 31:case 34:
    {
-    const first=key===31?.65:.35,last=first+.7
+    const first=key===31?.65:.68,last=first+.7
     const ring=a=>-.74*hit(a-.24,.25)+hit(a,.21)-.32*hit(a+.2,.17)
     f.bell=ring(first)+ring(last);f.free=go(first-.11,first+.24)-.56*go(last+.13,last+.57)
     f.yaw+=-15+27*go(first-.27,first+.23)-21*go(last+.12,last+.53)
@@ -236,7 +256,7 @@ function acting(g,key,t,d,abs){
   case 32:case 35:
    if (!c.calling) break
    {
-    const at=key===32?.8:.4
+    const at=key===32?.8:.69
     f.call=hit(at+.02,.34)+.92*hit(at+.57,.39)
     f.signal=go(at-.69,at-.07)-go(at+1,at+1.49)*.68
     f.yaw+=-27+32*go(at-.6,at+.44)-22*go(at+.91,at+1.39)
@@ -272,18 +292,14 @@ function acting(g,key,t,d,abs){
    f.signal=1-go(.95,1.67);if(dad&&f.signal>.58)f.lips='round'
    break
   case 16:case 17:
-   if(id==='parent'){
-    if(key===16){
-     f.hands=go(.12,.58)+.08*hit(.59,.19);f.yaw+=36*(1-go(.09,.41))-16*go(.78,1.2)
-     f.twist+=17*(1-go(.1,.61));f.pitch+=12-22*go(.18,.55)
-     f.lean+=8*hit(.62,.39);f.lips=hit(.59,.52)>.4?'open':'frown';f.open=.74
-     f.gaze=.83-1.7*go(.08,.21)
-    }else{
-     f.yaw+=line(0,21,.59,-16,1.31,-18,1.92,-31)
-     f.gaze=-.98;f.pitch+=-13*hit(.81,.63)+5*go(1.33,1.88)
-     f.roll+=-9*go(.45,1.18);f.twist+=-13*go(.25,.78)
-     f.lean-=7*hit(.69,.56);f.brow+=.63*hit(.73,.57);f.lips=t<.45?'round':'frown'
-    }
+   if(g.userData.procession){
+     const dadHere=id==='parent'
+     f.yaw+=dadHere?line(0,8,.8,5,1.43,-24,2.12,-43,2.82,-19,3.41,8,4.9,-23,5.5,-24):17*sin(2*t+seed)
+     f.gaze=dadHere?look(0,0,.84,-1,2.73,-.8,3.32,.45,3.81,-.75):-.45*sin(t*1.6)
+     f.pitch+=-12*hit(1.7,.78)+8*go(2.9,3.28)-11*go(3.48,4.13)
+     f.roll-=7*go(1.26,1.77);f.twist-=6*go(.25,.78)
+     f.lean-=4*hit(1.83,.56);f.brow+=.87*hit(1.71,.73);f.lips=dadHere&&t>1.42&&t<2.21?'round':'frown'
+     f.blink=Math.max(f.blink,hit(3.37,.115));f.arch=.95
    }
    break
  }
@@ -381,6 +397,8 @@ function arms(T,g,key,t,f){
    pos.copy(byHead(target)).add(V(.056*draw,-.247*draw,.119*draw))
    hold.position.copy(rest.get(hold).p).sub(target).applyQuaternion(orient).add(pos)
    hold.quaternion.copy(orient).multiply(rest.get(hold).q)
+  }else if(pose==='grabbed'&&id!=='parent'){
+   pos.y+=.034*sin(5*t);pos.z+=.035*f.breath
   }else if(pose==='grabbed'){
    // Counter the walk and the twist. The two guard sockets are world-locked
    // relative to the parent group translated by the scene's common rail.

@@ -4,7 +4,7 @@ export function lighting(T,k){
  const {uni,p}=k
  const day={key:settings.key,solar:settings.solar,lightColor:0xfff0d9,bounce:0x8d9eb9,mist:0xabcff0}
  const dusk={key:[.101,-1,.355],solar:[.084,-1,.151],lightColor:[1.189,.472,.306],bounce:[.365,.287,.585],mist:[.571,.192,.49]}
- const night={key:[.11,-.8,.61],solar:[.172,-1,.265],lightColor:[.19,.313,.655],bounce:[.129,.128,.302],mist:[.083,.102,.287]}
+ const night={key:[.11,-.8,.61],solar:[.172,-1,.265],lightColor:[.355,.432,.551],bounce:[.185,.214,.274],mist:[.112,.146,.204]}
  const presets={day,dusk,night}
  k.setTime=value=>{
    const mode=value===true||value==='sunset'?'dusk':value===false?'day':value

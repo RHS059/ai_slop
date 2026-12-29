@@ -1,10 +1,22 @@
 # Oddtown model index
 
-## Hide and Seek · Station Square
+## Egg Pawns and Eggmobile
+
+Use the two approved Pawns in new Oddtown scenes. Both measure 2.15 m at their production scale. Classic handles every grasp, push and reach. Cannon has three bores per arm and joins Classic on patrol and in formation. P1 and the E03 airframe remain available for older work.
+
+| Asset | Source | Preview |
+| --- | --- | --- |
+| Classic and Cannon | [Editable Blender files, GLBs and rig tests](https://github.com/RHS059/ai_slop/tree/main/Oddtown/Models/Egg-Pawns) · [Drive kit](https://drive.google.com/file/d/1VCv_2l3SEYBBXlRMlBqaSNcYYH6udo5Q/view) | [Drive lineup](https://drive.google.com/file/d/1e63S-yzguL2874KjIV9nDLnqqb2ajIXk/view) |
+| Eggmobile E04 | [Blender, GLB and Studio hull](https://github.com/RHS059/ai_slop/tree/main/Oddtown/Models/Eggmobile-E04) · [Drive kit](https://drive.google.com/file/d/1AT4Rq_Y35lMtkQoefNK8VskKdJNMyFQQ/view) | [Drive turnaround](https://drive.google.com/file/d/1nq9gfiD_ORbTEdUBkfkWxs8kwDehAUEu/view) |
+
+## Station Square cuts
 
 [Studio motion kit](https://github.com/RHS059/ai_slop/tree/main/Oddtown/Models/Hide-and-Seek) · [Download the self-contained kit](https://drive.google.com/file/d/1Vsto6JuxGg230qjRfO4mD9nLW5Sr59p5/view)
 
-Open the viewer with the instructions in the kit README. The viewer has 28 shots on an 82-second timeline. The model archive is silent. The Studio project has captions, score and effects.
+Open the silent 3D viewers with the instructions in the kit README. The Studio film retains its original audio. The shot numbers below refer to Hide and Seek.
+
+- [Hide and Seek · 1:41](https://drive.google.com/file/d/12Z7y2XjahjgNf7NAOuOlNp2tJN9gjmul/view) includes 28 shots. The Pawns land in the square, track the whistle and cross the quay before the final formation.
+- [The Third Knock · 1:59 draft](https://drive.google.com/file/d/1A7OXzp6B_BVXctldSXp6379ZhgLEyeGC/view) includes 61 cues. Look for Cannon at the chamber, Classic at the door and trunk, and R391 in the E04 cockpit. [Scene source](https://github.com/RHS059/ai_slop/tree/main/Oddtown/Models/Hide-and-Seek/third-knock)
 
 | Model or set | What is included | Where to inspect it |
 | --- | --- | --- |
@@ -14,8 +26,8 @@ Open the viewer with the instructions in the kit README. The viewer has 28 shots
 | Barista and driver | Wave and running performances | 15 |
 | Red-jacket father and boy | Step forward, two-guard escort, hands over mouth and reaction | 21–24 |
 | Beagle | Three-colour coat, paws, collar and tag, articulated jaw, eyelids, ears and tail | 11, 21–22 |
-| Egg Robo P1 | Full and reduced-detail instances, reaching claw, paired arrest grips and 36-unit formation | 16–23, 27–28 |
-| E03 Eggmobile | Original Knuckles short hull, dashboard, seat, yoke, vector jets and lift turbine | 25–26 |
+| Classic and Cannon | Full and reduced-detail meshes, articulated fingers, paired grips and a mixed 36-unit formation | 12, 15–23, 27–28 |
+| E04 Eggmobile | Silver shell, recessed cyan lens, curved blue windscreen, slotted covers, seat and yoke | 25–26 |
 | R396 pilot | Seated performance, jaw, moustache, grip, pointing glove and command gesture | 25–26 |
 | Clock plaza | Warning horns, rotating beacon and light | 01–02 |
 | Riviera Hotel and platform | Enclosed stairwell with decorative panels, Bay Line cart and hinged lid | 03, 05–06, 09, 12–19 |
@@ -23,7 +35,7 @@ Open the viewer with the instructions in the kit README. The viewer has 28 shots
 | Quay shops | Blue saloon, masonry loading bay wall and returns | 11, 21–24 |
 | Upper Avenue and plaza | Aerial carrier instance, smoke and embers | 25–28 |
 
-Use the shot number in the viewer. In source, map it to the action key in `hide-and-seek/review/story.mjs`. The kit README links the factories, rig controls and staging modules. The application uses Three.js and packed meshes. The optional Blender exporter takes the airframe from the original E03 scene.
+Use the shot number in the viewer. In source, map it to the action key in `hide-and-seek/review/story.mjs`. The kit README links the factories, rig controls and staging modules. The application uses Three.js and packed meshes. Use the E04 source for the current cockpit and keep the pilot separate.
 
 ## Confirmed Blender characters
 
@@ -42,4 +54,4 @@ Use the shot number in the viewer. In source, map it to the action key in `hide-
 
 Station Square includes the hotel and beach, downtown, upper expressway and return loop, with day, dusk and night lighting. The Egg Carrier interior sits beneath the city with a separate sky. The flyover uses the exterior hull.
 
-The Hide-and-Seek-Models.zip SHA-256 is `cd305800e26f204753cecb6f7ed1b21237e2d369428377a694a3f0ae96ca8ce9`. The kit includes a separate SHA256SUMS file for the 80 source and model files.
+The Hide-and-Seek-Models.zip SHA-256 is `1a15f518634249a64e22dd9442a3be0afd11afb29a89ade040b32fe4ce50afa8`. The kit includes a separate SHA256SUMS file for the 98 source and model files.

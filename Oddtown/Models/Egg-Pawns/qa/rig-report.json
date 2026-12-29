@@ -1,0 +1,37 @@
+[
+  {
+    "variant": "Classic",
+    "height": 2.1500000581145287,
+    "floor": 3.725290289441352e-8,
+    "forwardY": -0.3492900431156154,
+    "controlCount": 23,
+    "missingP1": [],
+    "sanitizedNames": 0,
+    "pairedResponseCount": 10,
+    "peakMirrorGapMeters": 0,
+    "peakShiftMeters": 0.17989544018350107,
+    "allRestored": true
+  },
+  {
+    "variant": "Cannon",
+    "height": 2.1499989507719874,
+    "floor": -4.749745135916583e-8,
+    "forwardY": -0.799676418304443,
+    "controlCount": 15,
+    "missingP1": [
+      "Digit0.L",
+      "Digit0.R",
+      "Digit1.L",
+      "Digit1.R",
+      "Digit2.L",
+      "Digit2.R",
+      "Thumb.L",
+      "Thumb.R"
+    ],
+    "sanitizedNames": 0,
+    "pairedResponseCount": 6,
+    "peakMirrorGapMeters": 0,
+    "peakShiftMeters": 0.11825723178599326,
+    "allRestored": true
+  }
+]

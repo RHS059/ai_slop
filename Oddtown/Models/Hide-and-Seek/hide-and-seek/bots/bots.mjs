@@ -1,14 +1,16 @@
-// Locked poses for Hide and Seek. P1 meshes, materials and local pivots are supplied by
-// the studio's robot/world.mjs. The factory never mutates the world or advances a clock.
-// All poses face -Y. One world unit is one metre. Root is the floor, not the hip.
+// Classic is the contact actor. Cannon has three bores per arm and no grasping hand.
+import {loadPawns} from '../../egghead-review/robot/load.mjs?v=47'
 export async function robots(T,k,read,pilot){
-  const source=pilot.loadPilot(T,k,await read('robot/pilot.bin')).Root
+  const variants=await loadPawns(T,k,read,pilot)
   const degree=Math.PI/180
-  const units=2.15/1.545
+  const units=1
   const reduced=new Map(),templates=new Map()
-  function prototype(pose,far,lidTop){
+  function prototype(pose,far,lidTop,model){
+    const hands=['left','right','reach','listen'].includes(pose)
+    if(hands && model!=='classic')throw Error('Contact shots need Classic')
+    const source=variants[model]
     const g=new T.Group(), rig=source.clone()
-    g.name='Egg Robo / '+pose
+    g.name='Egg Robo / '+pose;g.userData.pawn=model
     g.add(rig)
     rig.position.z*=units
     rig.scale.setScalar(units)
@@ -60,7 +62,7 @@ export async function robots(T,k,read,pilot){
         set('LowerArm.L',-67.25,11.37,-32.54)
         set('Hand.L',46.57,6.05,5.29)
       }
-      if(lidTop!==1.033)fitReach(T,links,lidTop-1.033)
+
     }else if(pose==='left'||pose==='right'){
       const s=pose==='left'?1:-1
       set('Body',4,0,s)
@@ -74,12 +76,20 @@ export async function robots(T,k,read,pilot){
       leg(s===1?'R':'L',23.65,0,-23.65)
       leg(s===1?'L':'R',-20,10,10)
       const wrist=links['Hand.'+(s===1?'L':'R')]
-      wrist.scale.set(1.07,1.1,1.27)
+      wrist.scale.setScalar(1)
     }else if(pose==='stand'){
       set('Body',6)
       arm('R',[10],[-20],[5],30)
       arm('L',[-4],[-16],[10],25)
     }else throw new Error('Unknown Egg Robo pose: '+pose)
+    if(model==='cannon'){
+      for(const side of ['L','R']){
+        set('UpperArm.'+side,pose==='stand'?4:-3,0,pose==='turn'?27:0)
+        set('LowerArm.'+side,-2)
+        set('Hand.'+side,0)
+        leg(side,side==='L'?4:-5,0,side==='L'?-4:5)
+      }
+    }
     // Align the actual tread, including the articulated ankle offsets.
     rig.updateMatrixWorld(true)
     let floor=Infinity
@@ -93,14 +103,28 @@ export async function robots(T,k,read,pilot){
       }
     }
     rig.position.z-=floor
+    if(hands){
+      // Match the set marks with the new, longer tines. Pin solves the
+      // elbow in actor space, so both sides remain attached through a body turn.
+      const grasp=pose==='left'||pose==='right'
+      const side=pose==='right'?'R':'L',sgn=side==='L'?1:-1
+      const palm=links['Hand.'+side]
+      const q=new T.Quaternion().setFromEuler(new T.Euler(...(grasp?[-47,-8*sgn,2*sgn]:[-34,-3,-19]).map(a=>a*degree),'ZYX'))
+      const p=grasp?new T.Vector3(1.103*sgn,-.622,1.672):new T.Vector3(.624,-1.258,lidTop+.477)
+      for(let i=0;i<3;i++)set('Digit'+i+'.'+side,grasp?104:37+(1-i)*4,sgn*(i-1)*5)
+      set('Thumb.'+side,grasp?2:0,sgn*12,-8*sgn)
+      pin(T,g,{links,lock:{side,p,q}},new T.Vector3())
+    }
     g.updateMatrixWorld(true)
     return g
   }
-  return function bot(pose='stand',lod='full',lidTop=1.033){
+  return function bot(pose='stand',lod='full',lidTop=1.033,model='classic'){
     const far=lod==='far'
-    const id=pose+(far?'_far':'')+'_'+lidTop
-    if(!templates.has(id))templates.set(id,prototype(pose,far,lidTop))
-    return templates.get(id).clone()
+    const id=model+'_'+pose+(far?'_far':'')+'_'+lidTop
+    if(!templates.has(id))templates.set(id,prototype(pose,far,lidTop,model))
+    const clone=templates.get(id).clone()
+    if(!['reach','listen'].includes(pose))clearHands(T,clone)
+    return clone
   }
 }
 
@@ -108,7 +132,7 @@ export async function robots(T,k,read,pilot){
 // each local grid cell, preserving pigment, normals, and independent pivots.
 function cluster(T,source){
   const {position:p,pigment:rgb,normal:n,fx}=source.attributes
-  const cell=p.count>30000?.027:p.count>6500?.023:.019
+  const cell=p.count>30000?.024:p.count>6500?.019:.014
   const buckets=new Map(),remap=new Uint32Array(p.count),sums=[]
   for(let i=0;i<p.count;i++){
     const x=p.getX(i),y=p.getY(i),z=p.getZ(i)
@@ -144,36 +168,47 @@ function cluster(T,source){
 }
 
 
-// Place the fingers on the lid at the requested height. Solve a two-link
-// chain with the original elbow pole and preserve the original palm orientation.
-function fitReach(T,links,rise){
-  const arm=links['UpperArm.L'],elbow=links['LowerArm.L'],hand=links['Hand.L']
-  const at=o=>o.getWorldPosition(new T.Vector3())
-  const rot=o=>o.getWorldQuaternion(new T.Quaternion())
-  const a=at(arm),b=at(elbow),c=at(hand),q=rot(hand)
-  const u=a.distanceTo(b),l=b.distanceTo(c),dest=c.clone()
-  dest.z+=rise
-  const axis=dest.clone().sub(a)
-  const span=Math.min(axis.length(),u+l-.0001)
-  axis.normalize()
-  const projection=(u*u-l*l+span*span)/(2*span)
-  const pole=b.clone().sub(a)
-  pole.addScaledVector(axis,-axis.dot(pole)).normalize()
-  const mid=a.clone().addScaledVector(axis,projection)
-  mid.addScaledVector(pole,Math.sqrt(Math.max(0,u*u-projection*projection)))
-  function aim(base,end,to){
-    const from=at(end).sub(at(base)).normalize()
-    const toward=to.clone().sub(at(base)).normalize()
-    const delta=new T.Quaternion().setFromUnitVectors(from,toward)
-    base.quaternion.copy(rot(base.parent).invert().multiply(delta).multiply(rot(base)))
-  }
-  aim(arm,elbow,mid)
-  aim(elbow,hand,dest)
-  hand.quaternion.copy(rot(elbow).invert().multiply(q))
-}
-
-// Pose samples live on the actual P1 pivot hierarchy. Bind state is kept per
+// Pose samples live on the two Pawn pivot hierarchies. Bind state is kept per
 // clone so a seek, an export and a return to the board give the same result.
+// Forearms are longer than the previous rig. Flex an unloaded elbow outward
+// if a fingertip would pass through the plane containing the shoes.
+function clearHands(T,g){
+ if(g.userData.pawn!=='classic')return
+ const frame=g.children[0],v=new T.Vector3()
+ g.updateWorldMatrix(true,true)
+ const inv=g.matrixWorld.clone().invert()
+ for(const s of ['L','R']){
+   if(g.name.endsWith(s==='L'?'left':'right'))continue
+   const hand=frame.getObjectByName('Hand.'+s),elbow=hand.parent
+   function low(){
+     let lo=Infinity
+     hand.traverse(o=>{
+       if(!o.isMesh)return
+       const geo=o.geometry
+       if(!geo.boundingBox)geo.computeBoundingBox()
+       const box=geo.boundingBox,M=inv.clone().multiply(o.matrixWorld)
+       for(let i=0;i<8;i++){
+          v.set(i&1?box.min.x:box.max.x,i&2?box.min.y:box.max.y,i&4?box.min.z:box.max.z)
+          lo=Math.min(lo,v.applyMatrix4(M).z)
+       }
+     })
+     return lo
+   }
+   const floor=low()
+   if(floor<.022){
+      const old=elbow.rotation.y,sign=s==='L'?-1:1
+      let l=0,h=.86
+      for(let j=0;j<6;j++){
+        const m=(l+h)*.5;elbow.rotation.y=old+sign*m
+        elbow.updateMatrixWorld(true)
+        if(low()<.022)l=m
+        else h=m
+      }
+      elbow.rotation.y=old+sign*h
+      elbow.updateMatrixWorld(true)
+   }
+ }
+}
 const state=new WeakMap()
 const tau=Math.PI*2,deg=Math.PI/180,sin=Math.sin,cos=Math.cos
 function ease(x,a=0,b=1){const f=Math.min(1,Math.max(0,(x-a)/(b-a)));return f*f*(3-2*f)}
@@ -211,11 +246,12 @@ function bindBot(T,g){
 // travels rearward at ground speed, cancelling the root's forward motion.
 function stride(s,phase,speed,height,roll=0){
  const {rig,links:L,unit,u,l,rest1,rest2,sole}=s
- const amp=speed*.25
+ const cannon=rig.userData.pawn==='cannon'
+ const amp=Math.min((u+l)*.74,speed*.25)
  const base=Math.sqrt((u+l-.01)**2-amp*amp)
  const clock=phase-Math.floor(phase),p=clock*2%1
  const soft=sin(Math.PI*p)
- const hip=Math.min(Math.sqrt((u+l-.005)**2-amp*amp*(2*p-1)**2),base+(.551-base)*soft**1.6-.018*Math.exp(-((p-.07)**2)/.002))
+ const hip=Math.min(Math.sqrt((u+l-.005)**2-amp*amp*(2*p-1)**2),base+(Math.min(u+l-.01,base+(cannon?.032:.044))-base)*soft**1.6-.018*Math.exp(-((p-.07)**2)/.002))
  rig.position.z=sole+hip-L.Hips.position.z*unit
  const hipShift=.036*sin(tau*clock)
  L.Body.position.x+=hipShift/unit
@@ -271,6 +307,12 @@ export function moveBot(T,g,key,t,d,abs,index=0){
  }
  const stepArm=(side,swing,turn=0,amount=1)=>{
    const sign=side==='L'?1:-1
+   if(g.userData.pawn==='cannon'){
+     set('UpperArm.'+side,5-11*sign*swing*amount,0,turn*.63)
+     set('LowerArm.'+side,-4+6*sign*swing*amount)
+     set('Hand.'+side,3*sign*swing)
+     return
+   }
    set('UpperArm.'+side,-4-37*sign*swing*amount,sign*3,turn)
    set('LowerArm.'+side,-17-7*sign*swing*amount)
    set('Hand.'+side,3.5+3.5*sign*swing)
@@ -284,27 +326,55 @@ export function moveBot(T,g,key,t,d,abs,index=0){
  // Eye lenses are integral illuminated glass. Their mechanical iris closes
  // just slightly for a search, then reopens as the waist snaps around.
  let focus=0
- if(key===20||key===21){
+ if(key===10.25){
+   const touchdown=ease(t,-.08,.12)-ease(t,.12,.46)
+   const jet=ease(t,-1.9,-.36)*(1-ease(t,-.19,.26))
+   const span=index===0?1.325:1.19
+   const start=index===0?50.26:51.93+.29*index
+   const clock=Math.max(0,abs-start)
+   const speed=index===0?.576+.247*clock/15.9:.433
+   const pace=clock/span
+   g.translateY(-(index===0?.576+.1235*clock/15.9:speed)*clock)
+   const walk=ease(clock,.0,.23)
+   const p=stride(s,pace,speed*span*walk,.177*walk)
+   rig.position.z-=.101*touchdown
+   set('Body',5+19*touchdown+8*jet+1.7*cos(tau*2*pace),-2*sin(tau*pace),-5*p*walk+13*sin(3.1*t)*(1-walk))
+   for(const side of ['L','R']){
+     const sign=side==='L'?1:-1
+     stepArm(side,p,0,walk*.73)
+     L['UpperArm.'+side].rotation.y+=sign*(jet*.51+touchdown*.22)
+     L['UpperArm.'+side].rotation.x+=jet*.28-touchdown*.34
+     L['UpperLeg.'+side].rotation.x-=.41*touchdown
+     L['LowerLeg.'+side].rotation.x+=.83*touchdown
+     L['Foot.'+side].rotation.x-=.42*touchdown
+   }
+ }else if(key===20||key===21){
    const now=Math.min(abs,81.25)
    const phase=now-77.75
    const halt=ease(abs,80.91,81.33)
    const turn=ease(abs,80.96,81.395)+.09*(ease(abs,81.25,81.4)-ease(abs,81.4,81.61))
    g.position.y-=1.6*(now-79.5)
-   stride(s,phase,1.6,.216)
+   stride(s,phase,1.6,.168)
    march(phase,turn,1-.63*halt)
    if(halt){
     body.rotation.x+=.039*halt*sin((abs-81.265)*19)*Math.exp(-Math.max(0,abs-81.265)*4.2)
     focus=.8*(ease(abs,80.82,80.97)-ease(abs,80.97,81.23))
    }
- }else if(key===17&&s.escort){
+ }else if(g.userData.procession&&s.escort){
    const side=s.lock.side,free=side==='L'?'R':'L',sign=side==='L'?1:-1
    const phase=t-.25+(side==='L'?0:.5)
-   const swing=stride(s,phase,1.1,.147)
+   const swing=stride(s,phase,1.26,.153)
    set('Body',5+1.7*cos(phase*tau*2),-sin(phase*tau),sign*(1+3.5*cos(phase*tau)))
    stepArm(free,swing,0,.82)
-   const grab=1-ease(t,.025,.275)
+   const grab=0
    for(let j=0;j<3;j++)L['Digit'+j+'.'+side].rotation.x-=.38*grab
-   pin(T,g,s,new T.Vector3(-.053*sign*grab,.083*grab,.044*grab))
+   pin(T,g,s,new T.Vector3(.035*sign,.013,.0))
+ }else if(g.userData.procession){
+   const armed=g.userData.pawn==='cannon'
+   const phase=t*(armed?1.5:1)-.25
+   const swing=stride(s,phase,armed?.84:1.26,armed?.116:.155)
+   set('Body',6+2*cos(phase*tau*2),-sin(phase*tau),-5*swing)
+   for(const side of ['L','R'])stepArm(side,swing,0,.81)
  }else if(key===13.5){
    const clock=Math.min(t,.66)-.16
    g.translateY(-1.34*clock+.197)
@@ -329,32 +399,80 @@ export function moveBot(T,g,key,t,d,abs,index=0){
    const wind=1-ease(a,0,.548)
    pin(T,g,s,new T.Vector3(.074*wind-.182*away,.594*wind+.36*away,.245*lift+.168*away+.052*sin(lift*Math.PI)))
    focus=.74*anticipate
- }else if(key===34||key===35){
-   const bell=key===34
-   const turn=ease(t,bell?.4:.44,.91)
-   const seek=bell?-66:-52
-   const walk=Math.min(1,Math.max(0,t-.79))
-   g.translateY(.323-.858*walk)
-   stride(s,walk,.858,.149)
-   const wind=1-turn
-   const phase=Math.min(1,Math.max(0,walk))
-   const shake=.044*sin(10*t)*(1-turn)
-   set('Body',7+7*wind+3*sin(t*5),-1.8*sin(t*6),seek*wind+(bell?21:-4)*turn+shake*20)
-   for(const side of ['L','R'])stepArm(side,cos(phase*tau),-wind*seek*.54,.34+.63*(ease(t,.52,1)-ease(t,1.58,2)))
-   focus=(ease(t,.12,.35)-ease(t,.43,.75))
- }else if(key===36){
-   const lean=ease(t,0,.34)
-   const recoil=ease(t,.344,.58)-.48*ease(t,.58,.789)+.76*ease(t,.844,1.075)
-   const wary=ease(t,1.18,1.973)
-   set('Body',23+8*lean-13*recoil-3*wary,2*sin(6*t),-16+5*recoil-12*wary)
-   set('UpperArm.L',-43-48*lean+19*recoil+14*wary,0,-5+4*recoil)
-   set('LowerArm.L',-11-18*recoil-15*wary,0,-8)
-   set('Hand.L',31+8*recoil)
-   fingers('L',38-19*lean+33*recoil)
-   set('UpperArm.R',19+16*lean-21*recoil,6,8)
-   set('LowerArm.R',-21-11*wary)
-   focus=.56*lean-.42*recoil
+   if(key===15&&t>.61){
+     // Release first. The body leads the planted feet, then the sentry
+     // passes the north side of the fountain and follows the road.
+     const pivot=ease(t,.76,1.39),free=ease(t,.67,1.08)
+     const time=Math.max(0,t-1.16),walk=ease(t,1.16,1.5)
+     const distance=3.17*(time<.34?time*time/.68:time-.17)
+     const u=Math.min(1,distance/6.9)
+     const dx=distance*.944
+     const dy=distance*.502-.075*distance*distance
+     const turn=Math.atan2(.944,.502-.150*distance)
+     g.position.x+=dx;g.position.y+=dy;g.rotation.z-=turn*pivot
+     const phase=distance/1.78
+     const previousLegs=['UpperLeg.L','LowerLeg.L','Foot.L','UpperLeg.R','LowerLeg.R','Foot.R']
+     const legRot=previousLegs.map(n=>L[n].quaternion.clone()),height=rig.position.z
+     const pulse=stride(s,phase,1.78*walk,.195*walk)
+     previousLegs.forEach((n,i)=>L[n].quaternion.slerp(legRot[i],1-free))
+     rig.position.z=height+(rig.position.z-height)*free
+     const oldArm=['UpperArm.L','LowerArm.L','Hand.L','UpperArm.R','LowerArm.R','Hand.R']
+     const prior=oldArm.map(n=>L[n].quaternion.clone())
+     for(const side of ['L','R'])stepArm(side,pulse,0,.97*walk)
+     oldArm.forEach((n,i)=>L[n].quaternion.slerp(prior[i],1-free))
+     for(let j=0;j<3;j++)L['Digit'+j+'.L'].rotation.x=deg*(5+44*free)
+     set('Body',6+3*walk+1.9*cos(tau*2*phase),-3*sin(tau*phase)*walk,-(50+10*free)*(1-pivot)-6*pulse*walk-7*u)
+     if(pivot<1){
+       const lift=sin(Math.PI*pivot)
+       L['UpperLeg.L'].rotation.x-=.425*lift;L['LowerLeg.L'].rotation.x+=.776*lift;L['Foot.L'].rotation.x-=.351*lift
+       rig.position.z-=.039*lift
+     }
+   }
+ }else if(g.userData.chase){
+   // Measure the foot cycle in metres along the route, including the curved corner.
+   const {start,turn,curve,offset=0}=g.userData.chase
+   const a=t+offset+(g.userData.pursuer?(key===16?5:key===17?7.5:0):0), lead=ease(a,.79,1.24), pivot=ease(a,1,1.64)
+   const brake=0
+   const time=Math.max(0,a-1.39),walk=ease(a,1.39,1.73)
+   const distance=(g.userData.pursuer?5.86:3.58)*(time<.34?time*time/.68:time-.17)
+   const bend=curve?Math.min(1,Math.max(0,(distance-2.96)/4.85)):0
+   const bearing=(start+turn)*deg
+   const arc=1.104*bend,rad=4.85/1.104
+   if(curve){
+     const tail=Math.max(0,distance-7.81)
+     g.position.x-=rad*(1-cos(arc))+tail*sin(arc)
+     g.position.y-=Math.min(distance,2.96)+rad*sin(arc)+tail*cos(arc)
+     g.position.z-=.068*ease(distance,5.76,6.76)
+   }else{
+     g.position.x+=distance*sin(bearing);g.position.y-=distance*cos(bearing)
+     if(key===34)g.position.z-=.031*ease(distance,5.77,6.84)
+   }
+   g.rotation.z=(start+turn*pivot)*deg-arc
+   const phase=distance/(g.userData.pursuer?1.98:1.79),wind=sin(Math.PI*pivot)
+   const swing=stride(s,phase,(g.userData.pursuer?1.98:1.79)*walk,.205*walk)
+   const lag=turn*(lead-pivot)
+   set('Body',7+10*(1-lead)+3*walk+1.7*cos(tau*2*phase),-2*sin(tau*phase)-3*wind,lag-6*swing*walk-8*sin(Math.PI*bend))
+   for(const side of ['L','R'])stepArm(side,swing,-lag*.41,.18+.78*walk)
+   const foot=turn<0?'R':'L'
+   L['UpperLeg.'+foot].rotation.x-=.44*wind
+   L['LowerLeg.'+foot].rotation.x+=.81*wind
+   L['Foot.'+foot].rotation.x-=.37*wind
+   rig.position.z-=.045*wind
+   focus=.7*(1-lead)
  }
+ if(key===10.25||key===15||g.userData.chase){
+   g.updateWorldMatrix(true,true)
+   const local=g.matrixWorld.clone().invert()
+   let lo=Infinity
+   for(const side of ['L','R']){
+     const foot=L['Foot.'+side].children.find(o=>o.isMesh)
+     const a=foot.geometry.attributes.position.array
+     const m=local.clone().multiply(foot.matrixWorld).elements
+     for(let i=0;i<a.length;i+=3)lo=Math.min(lo,m[2]*a[i]+m[6]*a[i+1]+m[10]*a[i+2]+m[14])
+   }
+   rig.position.z-=lo
+ }
+ clearHands(T,g)
  for(const side of ['L','R']){
    const eye=L['Eye.'+side]
    eye.scale.z=1-.14*focus

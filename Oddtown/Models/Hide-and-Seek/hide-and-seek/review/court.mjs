@@ -43,23 +43,26 @@ export function court(T,k){
  planter.visible=false
  return function compose({i,cam,mayor,kit,troop,pupil}){
    const risk=i===35
-   const m=mayor('megaphone',22.312,3.23,74,{serious:risk},.065)
-   if(i===32)return cam([24.621,1.69,1.496],[22.527,3.214,1.695],55,-1)
    const cover=cam([32.306,5.91,1.563],[31.28,4.996,.964],84,-3)
-   if(!risk){
+   if(i===4){
      kit('tuck',31.264,5.028,86,{happy:true,pitch:4,roll:3},.063)
      return cover
    }
+   mayor('megaphone',21.35,-10.99,138,{serious:risk},.146)
+   const horn=cam([24.15,-9.62,1.52],[21.47,-10.74,1.66],55,-1)
+   const long=cam([30.77,2.81,4.42],[24.93,-6.53,1.02],49,1)
+   if(i===32)return {...long,angle:t=>t<.61?long:horn}
    pupil(3,'tuckMouth',31.264,5.028,87,.063,{pitch:-4})
-   const robot=troop('march',30.78,1.549,.079,-102)
-   const smooth=(a,b,x)=>{const u=Math.min(1,Math.max(0,(x-a)/(b-a)));return u*u*(3-2*u)}
-   robot.revise=(g,key,t)=>{
-     const swivel=smooth(.412,1.06,t),pivot=smooth(.656,1.21,t)
-     g.rotation.z=(165+93*pivot)*Math.PI/180
-     g.getObjectByName('Body').rotation.z=(-5+98*swivel-93*pivot)*Math.PI/180
-   }
-   const view=cam([21.2,2.96,1.95],[25.42,2.25,1.12],68,1)
-   const over=cam([31.97,2.77,1.76],[26.61,2.36,1.32],84,1)
-   return {...view,angle:t=>t<.463?cover:t<1.21?view:{...over,locked:true}}
+   const robot=troop('march',31.52,1.93,.079,169)
+   robot.userData.chase={start:169,turn:-169,curve:true}
+   const turn=cam([33.91,3.88,2.21],[31.55,2.35,1.23],79,-2)
+   return {...long,angle:t=>{
+     if(t<.45)return cover
+     if(t<1.04)return horn
+     if(t<1.68)return turn
+     const d=(t-1.56)*3.58
+     if(t<3.4)return {...cam([31.25,6.52-d*.63,5.75-d*.23],[29.02-.18*d,-1.47-d*.9,.89],68,1),locked:true}
+     return {...cam([34.01-(d-6.5)*.63,-2.64-(d-6.5)*.59,3.95],[27.51-(d-6.5)*.96,-6.15-(d-6.5)*.30,.82],55,-1),locked:true}
+   }}
  }
 }

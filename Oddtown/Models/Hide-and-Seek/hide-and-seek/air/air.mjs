@@ -1,7 +1,8 @@
-// E03 command skiff in its original paint, carrying the Station Square R396 rig.
+import {finishEggmobile} from './eggmobile.mjs?v=47'
+// E04 command skiff in its original paint, carrying the Station Square R396 rig.
 // Scene units are metres. Face -Y, up +Z. The origin is the centre of the hull.
 // read() supplies decompressed ArrayBuffers, just like the Studio world loader.
-export async function commander(T,k,read){
+export async function commander(T,k,read,{originalFace=false}={}){
  const v=(...xyz)=>new T.Vector3(...xyz)
  const group=(parent,name,at=[0,0,0])=>{const g=new T.Group();g.name=name;g.position.set(...at);parent?.add(g);return g}
  const root=group(null,'Eggmobile / invasion')
@@ -14,7 +15,7 @@ export async function commander(T,k,read){
   mat.fragmentShader=mat.fragmentShader.replace('float fog=',tweak+'\nfloat fog=')
   return mat
  }
- const finish=shade('E03 / flight deck enamel',`
+ const finish=shade('E04 / flight deck enamel',`
    float deck=pow(max(dot(n,normalize(v+vec3(-.43,-.61,.75))),0.),24.);
    c=mix(c,paint*.95,.19+.16*night)+paint*.037+vec3(.084,.119,.157)*(rim+.44*deck);
    if(paint.b>.76&&paint.g>.74&&paint.r<.67)c=mix(c,paint,.81);
@@ -26,7 +27,7 @@ export async function commander(T,k,read){
  const lenses=shade('R396 / optics',`
    c=vec3(.018,.116,.342)+paint*(.34+.71*clamp(1.-n.z,0.,1.))+.61*pow(max(dot(n,normalize(vec3(-.14,-1.,.12))),0.),90.);
  `)
- const emit=shade('E03 / ion',`c=paint*(1.08+clamp(-n.z*.55,0.,.41));`)
+ const emit=shade('E04 / ion',`c=paint*(1.08+clamp(-n.z*.55,0.,.41));`)
  function add(parent,geo,name,mat,hex){
    const count=geo.attributes.position.count
    if(hex!==undefined){
@@ -51,6 +52,7 @@ export async function commander(T,k,read){
    }
  }
  packed(hull,(g,name)=>add(craft,g,name,finish))
+ finishEggmobile(T,craft)
  // R396's head pivots from the base of the collar. No transform is applied to the rig file.
  const pilot=group(craft,'Eggman R396 / command pose',[0,.018,.008])
  pilot.scale.setScalar(.64)
@@ -59,7 +61,8 @@ export async function commander(T,k,read){
  neck.rotation.set(.294,.035,-.148,'ZYX')
  const head=group(neck,'Expression / order',[0,.14,-3.43])
  packed(egg,(geo,name,i,m)=>{
-   if(i===151||i===153||i===152||i===154||i===155||i===156||i===157){
+   // Leave every facial part at its packed coordinates for the default smile.
+   if(!originalFace&&i>=151&&i<=157){
      const p=geo.getAttribute('position')
      for(let j=0;j<p.count;j++){
        const x=p.getX(j),y=p.getY(j),z=p.getZ(j),w=Math.abs(x)
@@ -135,7 +138,7 @@ export async function commander(T,k,read){
    stroke(glove,['Middle','Ring','Little'][j],[[-.198,.024,z],[x+.061,-.014,z],[x,-.07,z-.02],[x+.012,-.152,z-.026],[x+.11,-.173,z-.008]],[.084,.082,.071,.069,.03],ivory,satin,22,16)
  }
  stroke(glove,'Thumb',[[-.047,.068,.016],[-.164,.13,.015],[-.282,.131,.032],[-.364,.087,.052],[-.38,.038,.075]],[.103,.107,.102,.082,.04],ivory)
- // Opposite hand wraps the starboard grip of the E03 yoke.
+ // Opposite hand wraps the starboard grip of the E04 yoke.
  const left=group(pilot,'Left arm / steering')
  const path=[[.50,-.125,3.22],[.786,-.09,3.138],[1.013,-.019,2.935],[1.095,-.089,2.637],[1.021,-.298,2.541],[.704,-.631,2.463]]
  stroke(left,'Scarlet sleeve',path,[.227,.199,.173,.146,.157,.151],red,satin,38,24)
@@ -148,9 +151,9 @@ export async function commander(T,k,read){
    stroke(grip,'Finger '+j,[[.58,-.755,z],[.493,-.826,z+.008],[.366,-.78,z],[.329,-.691,z-.025],[.369,-.63,z-.04]],[.062,.059,.056,.052,.018],ivory, satin,16)
  }
  stroke(grip,'Thumb',[[.559,-.639,2.41],[.48,-.58,2.523],[.403,-.595,2.572],[.369,-.65,2.584]],[.089,.08,.073,.019],ivory)
- // A fixed thrust plume under each vector jet, matching the E03 crosswind shot.
+ // A fixed thrust plume under each vector jet, matching the E04 crosswind shot.
  for(const s of [-1,1]){
-   const jet=group(craft,'Ion stream '+s,[s*1.27,.106,.28])
+   const jet=group(craft,'Ion stream '+s,[s*.91,.106,.30])
    const plasma=stroke(jet,'Ion plume',[[0,0,0],[0,0,-.14],[0,0,-.36],[0,0,-.65],[0,0,-.76]],[.186,.169,.106,.053,.002],0x34beff,emit,36,32)
    let c=plasma.geometry.attributes.pigment,p=plasma.geometry.attributes.position
    for(let i=0;i<c.count;i++){

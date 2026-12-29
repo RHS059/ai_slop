@@ -1,3 +1,4 @@
+import {avenue} from '../../egghead-review/station/downtown.mjs?v=11'
 // Quay Road. Three reverse angles share a single street and a single eye-line.
 // In metres, +Z is up, north is +Y. The child stays on the shop side of the car.
 export function quay(T,k,parked){
@@ -31,53 +32,97 @@ export function quay(T,k,parked){
  })
  parked.attach(wall)
  const ease=(x,a,b)=>{let n=Math.min(1,Math.max(0,(x-a)/(b-a)));return n*n*(3-2*n)}
- return ({i,place,dogs,boy,man,troop,cam})=>{
+ const angle=d=>Math.min(Math.PI*.5,Math.max(0,d/13))
+ const coord=(d,r,z=0)=>avenue(d,r,z)
+ const turnTime=t=>ease(t,1.39,2.02)
+ function dogD(t){
+   const x=Math.max(0,t-1.64)
+   return 2.6+4.16*(x<.5?x*x:x-.25)
+ }
+ function uphill(g,d,r,spin=1){
+   const h=angle(d)
+   const ground=coord(d,r,.023),rise=coord(d+.08,r)[2]-coord(d-.08,r)[2]
+   const yaw=(-87*Math.PI/180)*(1-spin)+(Math.PI*.5+h)*spin
+   g.position.set(...ground)
+   g.rotation.set(-Math.atan(rise/.16)*(2*spin-1),.056*Math.sin(Math.PI*spin),yaw,'ZXY')
+ }
+ return ({i,place,dogs,boy,man,troop,cam,june,finn})=>{
    const day=i===33
    const kid=()=>boy(day?'tuck':'tuckMouth',19.47,-10.22,-8,{yaw:12,pitch:-9,happy:day},.144)
-   const dog=()=>place(day?dogs.calling:dogs.braced,24.16,-3.31,.146,-55,1.14)
-   const tire=()=>cam([19.76,-11.57,.681],[19.738,-10.027,.624],76,1.5)
-   const bark=()=>cam([23.026,-4.844,.685],[24.013,-3.438,.625],54,-1)
-   if(i===17){
-     // The escorts travel on a common rail. The lookout remains behind
-     // the tyre while that rail passes the end of the loading bay.
-     const boyAtRest=kid(),home=boyAtRest.position.clone()
-     boyAtRest.revise=(g,key)=>{if(key===17)g.position.copy(home)}
-     man('grabbed',25.116,-5.288,0,{yaw:-25})
-     troop('left',22.986,-4.528);troop('right',27.246,-4.528)
-     return cam([27.377,-11.918,1.161],[25.023,-5.024,1.15],78,-3)
-   }
+   const tire=()=>cam([19.76,-11.57,.681],[19.744,-10.027,.624],76,1.5)
+   const bark=()=>cam([34.56,-6.68,.88],[36.01,-5.64,.86],54,-1)
+   const wide=cam([15.92,-6.35,3.26],[24.8,-7.69,.93],63,1)
    kid()
    if(i===18)return cam([19.952,-11.496,.756],[19.675,-10.089,.719],62,1)
-   dog()
-   if(day)return {...tire(),angle:t=>t<.71?tire():t>2.32&&t<3.72?cam([19.952,-11.496,.756],[19.675,-10.089,.719],62,1):bark()}
-   const robo=troop('reach',16.50,-7.667,.013,90)
-   const body=robo.getObjectByName('Body')
-   const joint=n=>robo.getObjectByName(n)
-   const pitch=(n,x,y,z)=>joint(n).rotation.set(x*.0174533,y*.0174533,z*.0174533,'ZYX')
-   const search=(t)=>{
-     const one=ease(t,.78,1.19),two=ease(t,1.18,1.71)
-     const recoil=one+.47*two
-     const reach=ease(t,0,.346)
-     const startled=ease(t,1.23,1.61)-ease(t,1.61,1.925)
-     pitch('Body',14+8*reach-11*recoil,1.6*Math.sin(t*7),-28+22*one+43*two+6*startled)
-     pitch('UpperArm.L',-51-21*reach+43*recoil,3,-26-18*two)
-     pitch('LowerArm.L',-15-13*two,0,-7)
-     pitch('Hand.L',17-8*two,0,0)
-     pitch('UpperArm.R',18-13*recoil,-4,4-15*two)
-     pitch('LowerArm.R',-21-11*one,0,-5)
+   if(day){
+     place(dogs.calling,36.22,-5.53,.263,-87,1.14)
+     return {...tire(),angle:t=>t<.71?tire():t<.99?wide:t>2.32&&t<3.72?cam([19.952,-11.496,.756],[19.675,-10.089,.719],62,1):t>4.9?cam([32.55,-7.55,1.09],[36.19,-5.59,.94],41,1):bark()}
    }
-   if(i===16){
-     search(2)
-     robo.revise=(g,key,t)=>{
-       search(2)
-       body.rotation.z-=.22*ease(t,.1,.49)
-       body.rotation.x+=.061*ease(t,.53,.85)
+   const age=t=>t+(i===17?7.5:i===16?5:0)
+   const pup=place(dogs.braced,36.22,-5.53,.263,-87,1.14)
+   pup.revise=(g,key,t)=>{
+     const a=age(t),bob=g.position.z-.263
+     uphill(g,dogD(a),1.749+.714*ease(a,1.61,3.01)+.634*(ease(a,4.97,6.07)-ease(a,6.86,7.38)),turnTime(a))
+     g.position.z+=bob+.139*(ease(a,5.71,5.84)-ease(a,7,7.13))
+   }
+   // The searcher stays in the uphill lane. The guards descend in the
+   // opposite lane with their palms and the moving fabric on one frame.
+   const robo=troop('march',20.24,-5.514,.013,0)
+   robo.userData.chase={start:0,turn:90,offset:0}
+   robo.userData.pursuer=true
+   robo.revise=(g,key,t)=>{
+     const a=age(t)
+     if(a<1.7)return
+     const d=5.86*(a-1.56)-13.76-1.34*Math.max(0,a-5.4)
+     uphill(g,Math.min(d,34),1.986+.46*ease(d,-4,4)+.93*ease(d,13.8,17.2)-.79*ease(d,23,25))
+     if(d>33)g.visible=false
+     else g.visible=true
+   }
+   const convoy=t=>21.7-1.26*(t-6.42)
+   const lane=-.96
+   function downhill(g,back,cross,phase=0){
+     g.userData.procession={phase}
+     g.revise=(o,key,t)=>{
+       const a=age(t),d=convoy(a)+back
+       const heading=angle(d),[x,y,z]=coord(d,lane,.024)
+       const ground=coord(d+.1,lane)[2]-coord(d-.1,lane)[2]
+       const slope=Math.atan(ground/.2)
+       o.position.set(x,y,z)
+       o.rotation.set(slope,0,heading-Math.PI/2,'ZXY')
+       o.translateX(cross)
+       if(o.name.startsWith('Egg Robo / ')&&back===0)o.translateY(.76)
      }
-     man('wave',25.116,-4.47,-53,{yaw:-3})
-     return cam([20.032,-6.326,1.214],[24.653,-4.24,1.053],59,-1)
+     return g
    }
-   search(.21)
-   robo.revise=(g,key,t)=>search(t)
-   return {...tire(),angle:t=>t<.305?tire():t<.887?bark():cam([18.82,-4.485,1.173],[17.186,-7.591,1.144],67,-2)}
+   downhill(man('grabbed',0,0,0,{yaw:4,serious:true}),0,0)
+   downhill(troop('left',0,0),0,-2.086)
+   downhill(troop('right',0,0),0,2.086)
+   downhill(june('grabbed',0,0,0,{yaw:15,serious:true}),3.16,.56,.43)
+   downhill(finn('grabbed',0,0,0,{yaw:-12,serious:true}),5.19,-.34,.74)
+   downhill(troop('march',0,0,0,0,false,'cannon'),7.42,.49,.22)
+   const turn=cam([23.78,-6.8,2.7],[20.55,-6.11,1.18],75,2)
+   const shot=(eye,aim,fov,roll=0)=>({...cam(eye,aim,fov,roll),locked:true})
+   return {...wide,angle:t=>{
+     const a=age(t),d=dogD(a),march=convoy(a)
+     if(a<.43)return tire()
+     if(a<.98)return bark()
+     if(a<1.385)return turn
+     if(a<2.73)return shot(coord(d-1.53,-.88,.78),coord(d,1.98,.47),43,1.2)
+     if(a<4.09){
+       const q=5.86*(a-1.56)-13.76
+       return shot(coord(q-5.38,.74,3.03),coord(q+2.67,2.67,1.48),46,-1)
+     }
+     if(a<5)return shot(coord(d+3.54,1.28,.78),coord(d,2.23,.687),43,-1.2)
+     if(a<6.14){
+       const f=a-5
+       return shot(coord(15.03-1.48*f,3.01,2.12),coord(march+.62,.13,.834),64-4*f,1)
+     }
+     if(a<7.5){
+       const f=ease(a,6.14,7.5)
+       return shot(coord(15.84+2.81*f,.52,6.69),coord(march-.21+3.98*f,1.04+.09*f,.79),72-3*f,-1.5)
+     }
+     if(a<8.56)return shot(coord(march-1.96,.07,1.391),coord(march,-.028,1.426),53,2)
+     return shot(coord(march-4.65,2.63,1.446),coord(march+.54,-.69,1.34),58,1.35)
+   }}
  }
 }

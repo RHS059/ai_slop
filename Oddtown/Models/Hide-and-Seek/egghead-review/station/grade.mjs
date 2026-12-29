@@ -1,8 +1,46 @@
-import {lights} from './lights.mjs'
-import {sky} from './sky.mjs'
+import {lights} from './lights.mjs?v=11'
+import {sky} from './sky.mjs?v=11'
 const luma=`
   bool wet=false;
-  if(sundown>.5){
+  if(night>.5){
+    // Moonlight and warm pools from the lamps. Keep tarmac fully diffuse.
+    vec2 span=vec2(10.47,12.0);
+    vec2 grid=mod(P.xy-vec2(32.47,-10.93)+span*.5,span)-span*.5;
+    float street=exp(-.107*dot(grid,grid))*(1.-smoothstep(2.7,6.3,P.z));
+    float lobby=(1.-smoothstep(4.,5.1,abs(P.x+17.7)))*(1.-smoothstep(4.3,5.9,abs(P.y+4.65)));
+    float shop=exp(-.194*pow(abs(P.y+11.88),2.))*(1.-smoothstep(2.4,4.6,P.z));
+    float lamp=.44*street+.24*shop+.45*lobby;
+    vec3 amber=vec3(1.,.803,.556);
+    vec3 moon=vec3(.152,.194,.269)+vec3(.281,.327,.422)*shade*(.73*sun+.096);
+    vec3 diffuse=moon*(.85+.22*t)+amber*(lamp*(.84+.16*n.z));
+    bool asphalt=pattern==5.&&n.z>.9&&(length(C-vec3(.341,.337,.408))<.015||length(C-vec3(.408,.408,.451))<.016||length(C-vec3(.475,.435,.408))<.017);
+    if(asphalt){
+      c=paint*(vec3(.306,.341,.385)+vec3(.071,.078,.092)*shade+lamp*amber*.69)*(.74+.358*fine+.141*coarse);
+    }else if(pattern==6.||pattern==7.){
+      float chop=noise(P.xy*vec2(1.8,8.9)+2.14*coarse);
+      c=mix(vec3(.028,.081,.119),vec3(.099,.212,.275),.64*chop+.32*rim);
+      c+=vec3(.52,.614,.75)*smoothstep(.779,.99,chop)*(.32+.62*rim);
+      if(!bulkWater)c+=vec3(.047,.093,.101);
+      if(pattern==7.)c+=vec3(.28,.34,.41);
+    }else if(pattern==88.||pattern==85.){
+      c=vec3(1.,.86,.643)*(pattern==88.?1.35:.62);
+    }else if(pattern==1.||pattern==8.||pattern==11.){
+      float l=dot(paint,vec3(.29,.59,.12));
+      c=mix(paint,vec3(l),.125)*(.62+.47*l)*vec3(1.,.965,.917);
+      if(pattern==8.)c*=.95+.19*sin(4.*time+P.x*4.+P.z*6.);
+    }else if(pattern>=71.&&pattern<=74.){
+      c*=vec3(.903,.93,.956);
+    }else if(pattern==62.||pattern==63.){
+      c=paint*(diffuse+.102)+vec3(.105,.127,.174)*rim;
+      if(pattern==63.)c=mix(c,vec3(.081,.125,.166),.36);
+    }else{
+      vec3 ground=paint*diffuse*(.916+.089*coarse+.062*fine);
+      vec3 edge=rim*vec3(.061,.092,.13)*(.43+.57*t);
+      c=mix(ground,c,.16)+edge;
+      if(pattern==5.&&n.z>.91)c=ground;
+      if(pattern==10.)c+=vec3(.58,.18,.036);
+    }
+  }else if(sundown>.5){
     vec3 blue=vec3(.025,.795,1.37),pink=vec3(1.42,.049,.473),hot=vec3(1.24,.428,.116);
     vec3 L=solar;
     vec2 waveRay=normalize(-v.xy+.00001);
@@ -101,9 +139,13 @@ const skyglass=`
     vec3 pinkLight=vec3(1.17,.1,.536),cyanLight=vec3(.026,.875,1.15);
     vec3 lit=mix(vec3(.898,.38,1.03),cyanLight,step(.27,style));
     if(style>.54)lit=mix(pinkLight,vec3(1.05,.524,.231),step(.93,style));
+    if(night>.5){
+      lit=mix(vec3(.864,.56,.282),vec3(.928,.821,.691),style)*.85;
+      light=step(.683,hash(cell+floor(dot(P,n))*5.6+vec2(style*28.,.84)));
+    }
     vec3 indoor=mix(vec3(.045,.095,.23),vec3(.019,.041,.093),night)+light*mix(vec3(1.335,.657,.241),lit,night)*(.42+.67*unit);
     vec3 skylineHue=mix(vec3(.963,.264,.347),vec3(.286,.083,.571),smoothstep(.04,.661,ref.z));
-    skylineHue=mix(skylineHue,mix(vec3(.021,.37,.617),vec3(.014,.030,.187),smoothstep(.0,.345,ref.z)),night);
+    skylineHue=mix(skylineHue,mix(vec3(.112,.163,.219),vec3(.022,.042,.087),smoothstep(.0,.345,ref.z)),night);
     reflection=mix(vec3(.029,.046,.108),skylineHue,sky);
     interior=indoor;
     occ=light;
@@ -142,8 +184,8 @@ export function installAtmosphere(T,k){
    }else if(src.includes('vec3 glass=mix(finish,')){
      src='uniform float night;\n'+src.replace('float fog=1.-exp(',`
        if(sundown>.5){
-         vec3 light=mix(vec3(.166,.893,1.343),vec3(1.28,.113,.65),smoothstep(.36,.75,r));
-         glass=mix(glass*vec3(1.064,.775,.803),glass*(.187+.762*max(business,occupied))*(light*.875+vec3(.235,.155,.22))+.047*light,night);
+         vec3 light=mix(vec3(.74,.82,.93),vec3(1.11,.862,.577),smoothstep(.31,.75,r));
+         glass=mix(glass*vec3(1.064,.775,.803),glass*(.132+.795*max(business,occupied))*(light*.81+vec3(.158,.157,.14))+.044*light,night);
        }
        float fog=1.-exp(`)
    }

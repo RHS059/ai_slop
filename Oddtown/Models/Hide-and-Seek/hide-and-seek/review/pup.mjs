@@ -186,13 +186,24 @@ export function pup(T,k,pose='calling'){
  const bell=(x,w)=>Math.exp(-((x/w)**2))
  const {sin,cos,PI}=Math
  dog.act=(key,t,abs)=>{
-   const active=!!key,run=key===33,guard=key===36,wait=key===16
+   const active=!!key,run=key===33,guard=key===36,wait=false
+   const escape=guard||key===16||key===17
+   if(key===16)t+=5
+   if(key===17)t+=7.5
+   const pivot=escape?step(t,1.39,2.02):0
+   const gallop=escape?step(t,1.64,2.14):0
+   const lead=escape?step(t,1.27,1.67)-pivot:0
+   const check=escape?step(t,6.01,6.49)-step(t,6.89,7.28):0
+   const cycle=(t-1.58)*3.29
+   const flight=.5-.5*cos(2*PI*(cycle-.38))
+   const heave=.081*flight*gallop+.066*sin(PI*pivot)
+   dog.position.z+=heave
    const start=run?.85:0, freq=run?2.65:1.44
-   const strikes=run?[34.6,35.25]:guard?[67.8,68.3]:[]
+   const strikes=run?[34.6,35.25]:guard?[68.21,68.73]:[]
    const bark=(offset,width)=>strikes.reduce((v,b)=>v+bell(abs-b-offset,width),0)
    const pulse=bark(.049,.09),coil=bark(-.111,.10),land=bark(.195,.091),pant=active?(.5+sin(abs*11)*.4):0
-   const speed=run?1-step(t,.46,.825):0
-   const phase=t*PI*5.2
+   const speed=run?1-step(t,.46,.825):gallop
+   const phase=escape?cycle*PI:t*PI*5.2
    const advance=run?Math.max(0,.806-t):0
    const path=x=>Math.max(0,.806-x)**2*.37+Math.max(0,.806-x)*.57
    if(run)dog.translateY(path(t)*dog.scale.x)
@@ -207,11 +218,11 @@ export function pup(T,k,pose='calling'){
    head.position.copy(home);head.position.x+=sway;head.position.z+=bow;head.position.y+=-.018*pulse+.015*coil
    head.rotation.set((brace?-.205:-.133)+.13*coil-.184*pulse+.087*land-.139*listen-.095*tilt+(active?.043*sin(5*t)+speed*.13*cos(2*phase):0),
      (brace?.015:-.075)+.409*tilt-.108*attend+(active?.039*cos(3*t):0),
-     (active?.056*sin(t*3.3):0)+.38*attend-.095*tilt-1.05*listen+(guard?.13*step(t,.62,1.13):0),'ZXY')
+     (active?.056*sin(t*3.3):0)+.38*attend-.095*tilt-1.05*listen+.94*lead-.74*check+.081*gallop*sin(6*t),'ZXY')
    collar.position.copy(tag);collar.position.z+=bow;collar.position.x+=sway;collar.rotation.x=-.036+bow*2
-   const wag=run?(.79-.65*tilt):guard?.172:wait?.086:0
+   const wag=run?(.79-.65*tilt):escape?.17+.093*gallop:0
    tail.rotation.z=wag*(.71*sin(abs*13.1)+.18*cos(abs*23))
-   tail.rotation.x=wag*.19*cos(abs*9.4)-.398*listen
+   tail.rotation.x=wag*.19*cos(abs*9.4)-.398*listen-.46*gallop-.22*lead
    mouth.rotation.x=active?-.216+.204*pant+.348*pulse-.066*coil-.078*tilt-.073*listen:0
    const blink=active?Math.max(bell(t-(run?2.36:1.17),.059),bell(t-5.59,.06),.69*bark(.08,.077)):0
    eyes.forEach((o,i)=>{o.scale.z=1-.953*blink;o.position.z=.04*(1-o.scale.z);o.position.x=-.005*listen+.005*attend})
@@ -223,8 +234,17 @@ export function pup(T,k,pose='calling'){
      const period=.385, swing=((t/period+offset+.25)%1)-.25
      const foot=t-swing*period
      const ds=step(swing,.25,.75)
-     const dy=run?path(foot)*(1-ds)+path(foot+period)*ds-path(t):0
-     const dz=run?.086*sin(ds*PI)*step(.9-foot,0,.31):0
+     let dy=run?path(foot)*(1-ds)+path(foot+period)*ds-path(t):0
+     let dz=run?.086*sin(ds*PI)*step(.9-foot,0,.31):0
+     if(escape){
+       // A rotary gallop. Two offset fore strikes and two offset hind strikes
+       // travel through stance at road speed before recovering under the chest.
+       const c=(cycle+(hind?.52:.02)+(s<0?.117:0)+9)%1
+       const stance=.264,u=step(c,stance,1)
+       const reach=.96*(c-.132-u)
+       dy=reach*gallop+sin(PI*pivot)*s*.109
+       dz=(.141*sin(PI*u)-heave/1.14)*gallop+.063*sin(PI*pivot)*(1+s*sin(4*PI*pivot))
+     }
      paw.position.copy(p);paw.position.y+=dy;paw.position.z+=dz;paw.rotation.x=dz*2.6
      const v=leg.geometry.attributes.position
      for(let j=0;j<neutral.length;j+=3){

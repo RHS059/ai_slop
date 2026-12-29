@@ -1,7 +1,7 @@
 import {glazing} from './interiors.mjs'
 import {civicSign} from './civic-type.mjs'
 import {shop,wordmark} from './signs.mjs'
-import {civicwater} from './civicwater.mjs'
+import {civicwater} from './civicwater.mjs?v=11'
 // Downtown extends the tram plaza to the east. Z-up. Street elevations are given by avenue().
 const {PI,cos,sin,abs}=Math,tau=2*PI,half=PI/2,R=13,L=R*half
 export function avenue(d,offset=0,z=0){

@@ -30,20 +30,24 @@ export function hotel(T,k,stairs){
    dad('hush',-15.23,-7.337,-43,{yaw:-15,pitch:14},.025)
    return cam([-16.02,-9.773,1.32],[-15.96,-7.25,1.54],90,-2)
   }
-  school('bell',-20.89,-2.74,63,{serious:i===34},.025)
-  if(i===31)return cam([-17.91,-3.451,1.34],[-20.88,-2.89,1.36],62,1)
+  school('bell',-32.41,-2.79,85,{serious:i===34},.018)
+  const bell=cam([-29.13,-3.79,1.52],[-32.33,-3.09,1.43],59,1)
+  const long=cam([-16.27,-4.44,1.61],[-26,-3.67,1.35],43,-1)
+  if(i===31)return {...long,angle:t=>t<.53?long:bell}
   pupil(1,'tuckMouth',-16.47,-7.41,7,.025,{pitch:-6})
   pupil(2,'tuckMouth',-15.56,-7.46,-14,.025,{pitch:-7})
-  const watch=troop('march',-14.724,-5.49,.046,-113)
-  watch.revise=(g,key,t)=>{
-   // Waist leads, then the planted feet pivot towards the second ring.
-   const lead=ease(t,.34,.91),spin=ease(t,.59,1.1)
-   g.rotation.z=(-36-77*spin)*Math.PI/180
-   g.getObjectByName('Body').rotation.z=(-4-73*lead+77*spin)*Math.PI/180
-  }
+  const watch=troop('march',-15.92,-5.17,.046,0)
+  watch.userData.chase={start:0,turn:-101.1}
   const inside=cam([-16.01,-9.33,.89],[-15.99,-7.41,.73],80,-2)
-  const pivot=cam([-18.457,-3.489,1.574],[-14.949,-5.49,1.376],68,1)
-  const outside=cam([-9.931,-4.913,1.562],[-16.427,-4.813,1.379],57,-1)
-  return {...inside,angle:t=>t<.487?inside:t<.978?pivot:outside}
+  const pivot=cam([-19.21,-5.47,1.52],[-16,-5.64,1.27],77,1)
+  return {...long,angle:t=>{
+    if(t<.45)return inside
+    if(t<1.01)return bell
+    if(t<1.67)return pivot
+    const d=Math.max(0,t-1.56)*3.58
+    const a=Math.min(d,7.34)
+    if(t<3.49)return {...cam([-11.46-a*.87,-3.58+.105*a,2.29],[-17.06-a,-4.95+.203*a,.88],60,-1),locked:true}
+    return {...cam([-18.65-(d-7)*1.032,-5.48+.042*(d-7),2.92],[-24.21-(d-7),-3.76+.125*(d-7),.98],58,1.4),locked:true}
+  }}
  }
 }

@@ -44,18 +44,14 @@ export const sky=`
     disc+=vec3(.16,.18,.21)*smoothstep(.50,1.,z);
     c=mix(c,disc,inside*stroke);
   }else{
-    c=mix(vec3(.021,.026,.139),vec3(.014,.009,.055),smoothstep(.116,.682,h));
-    c+=vec3(.02,.32,.52)*nearHorizon*(.666+.334*sin(5.1*st.x));
-    c+=vec3(.393,.014,.273)*pow(max(0.,cos(st.x*3.-.9)),4.)*exp(-6.2*h);
-    c+=vec3(.57,.82,1.13)*star*(.42+.88*fract(seed*561.));
-    c+=vec3(.045,.273,.406)*exp(-5.9*a);
-    c+=vec3(.05,.27,.306)*exp(-22.*a);
-    float lunar=1.-smoothstep(.054,.0559,a);
-    vec3 m=normalize(solar+vec3(-.021,.011,.016));
-    float bright=smoothstep(.049,.052,length(d-m));
-    c=mix(c,mix(vec3(.115,.296,.426),vec3(1.3,1.82,2.),bright),lunar);
-    c=mix(c,vec3(.083,.042,.197)+vec3(.147,.018,.28)*nearHorizon,cloud*.83);
-    c+=vec3(.102,.032,.19)*strand*.84;
+    c=mix(vec3(.069,.109,.173),vec3(.013,.029,.066),smoothstep(.012,.687,h));
+    c+=vec3(.175,.139,.107)*nearHorizon*(.75+.25*cos(st.x*3.5));
+    c+=vec3(.71,.78,.87)*star*(.31+.77*fract(seed*561.));
+    c+=vec3(.151,.195,.262)*exp(-7.1*a)+vec3(.113,.126,.138)*exp(-29.*a);
+    float lunar=1.-smoothstep(.032,.0336,a);
+    c=mix(c,vec3(1.32,1.29,1.18)*(1.-.11*billow),lunar);
+    c=mix(c,vec3(.133,.158,.204)+vec3(.036,.024,.01)*nearHorizon,cloud*.64);
+    c+=vec3(.084,.097,.108)*strand*.41;
   }
   gl_FragColor=vec4(c,1.);
 }`

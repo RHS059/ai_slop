@@ -16,7 +16,7 @@ export function street(T,k){
  vec3 q=p-vec3(.24,.048,.83)*time; float f=.52*clouds(q*1.4)+.30*clouds(q*3.6+.32*time)+.18*clouds(q*10.8);
  float depth=max(0.,dot(normalize(axis),normalize(l)));
  float heat=clamp((8.9-p.z)*.34+f*.52-.32,0.,1.);
- vec3 c=mix(vec3(.13,.095,.201)+vec3(.16,.15,.22)*f,vec3(2.84,.54,.076),heat*heat*heat);
+ vec3 c=mix(vec3(.098,.117,.144)+vec3(.19,.185,.18)*f,vec3(2.84,.54,.076),heat*heat*heat);
  gl_FragColor=vec4(c,.53*smoothstep(.16,.94,depth)*smoothstep(.17,.63,f));
  }`})
  const bank=k.part('Upper Avenue • embers',[0,0,0],g=>{

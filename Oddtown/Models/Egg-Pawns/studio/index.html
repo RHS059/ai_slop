@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Oddtown • Egg Pawns</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+*{box-sizing:border-box}body{margin:0;font:500 14px system-ui;background:linear-gradient(#9daebf 2%,#dae3eb 63%,#bccdd8 100%);height:100dvh;display:grid;grid-template-rows:auto 1fr auto;color:#122234}
+header,footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:16px 3vw}header{background:#122234;color:white}h1{font:bold 19px system-ui;margin:0}span{color:#83e4d6;padding-right:15px;letter-spacing:.08em}
+button{font:inherit;border:0;border-radius:5px;color:inherit;background:transparent;padding:8px 13px;cursor:pointer}button:hover{background:#8099aa55}button.on{background:#85ecda;color:#142433}#stage{display:block;width:100%;height:100%;position:absolute;cursor:grab;touch-action:none}#stage:active{cursor:grabbing}main{position:relative}#status{position:absolute;top:47%;width:100%;text-align:center}footer{font-size:13px}footer button{background:#ffffff50}
+</style>
+<header><h1><span>ODDTOWN</span> Egg Pawn</h1><div><button data-m="2" class="on">Both</button> <button data-m="0">Classic</button> <button data-m="1">Cannon</button></div></header>
+<main><canvas id="stage"></canvas><div id="status">Loading geometry…</div></main>
+<footer>Drag to orbit · Scroll to zoom<div><button data-a="0">Front</button> <button data-a="1.5707963">Side</button> <button data-a="3.141593">Back</button> <button id="wire">Wireframe</button></div></footer>
+<script type="module" src="view.js"></script></html>

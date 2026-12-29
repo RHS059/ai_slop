@@ -9,10 +9,10 @@
 <main><small>ODDTOWN &nbsp; / &nbsp; ANIMATION LIBRARY</small>
 <h1>Hide and Seek</h1>
 <select id="shots" aria-label="Shot" disabled></select>
-<input type="range" id="seek" aria-label="Frame" min="0" max="4919" value="0" disabled>
+<input type="range" id="seek" aria-label="Frame" min="0" max="6059" value="0" disabled>
 <div><button id="play" disabled>Play</button> <button id="prev" disabled>−1</button> <button id="next" disabled>+1</button> <output id="time"></output></div>
 <p id="notes">Preparing Station Square…</p>
-<small>Silent model review · 60 fps timeline · 82 seconds</small>
+<small>Silent model review · 60 fps timeline · 101 seconds</small><br><a style="color:#a4f1db" href="./third-knock/">Open The Third Knock →</a>
 </main>
 <script type="module">
 import {shots} from './hide-and-seek/review/story.mjs'
@@ -23,17 +23,17 @@ try{
  for(const s of shots)el('shots').add(new Option(s.id+' / '+s.name,s.id))
  let f=0,start,playing=false,raf
  function sample(frame){
-   f=Math.max(0,Math.min(4919,frame));v.show(f,540)
+   f=Math.max(0,Math.min(6059,frame));v.show(f,540)
    const s=shots.find(s=>f<60*s.end)
    el('shots').value=s.id;el('seek').value=f;el('notes').textContent=s.note
-   el('time').value=(f/60).toFixed(2)+' s  ·  '+f+' / 4919'
+   el('time').value=(f/60).toFixed(2)+' s  ·  '+f+' / 6059'
  }
  function pause(){playing=false;cancelAnimationFrame(raf);el('play').textContent='Play'}
  function tick(){const n=Math.floor((performance.now()-start)*.06);if(n!==f)sample(n)
-   if(n>=4919)return pause()
+   if(n>=6059)return pause()
    raf=requestAnimationFrame(tick)
  }
- el('play').onclick=()=>{if(playing)return pause();if(f===4919)sample(0);playing=true;el('play').textContent='Pause';start=performance.now()-f/0.06;tick()}
+ el('play').onclick=()=>{if(playing)return pause();if(f===6059)sample(0);playing=true;el('play').textContent='Pause';start=performance.now()-f/0.06;tick()}
  el('shots').onchange=e=>{pause();sample(shots[+e.target.value-1].start*60)}
  el('seek').oninput=e=>{pause();sample(+e.target.value)}
  for(const id of ['prev','next'])el(id).onclick=()=>{pause();sample(f+(id==='prev'?-1:1))}

@@ -26,14 +26,14 @@ const shader=`
                mix(hash(i+vec2(0.,1.)).x,hash(i+1.).x,f.x),f.y);
   }
   vec3 fog(vec3 c){
-    c=mix(c,c*vec3(.17,.75,.98)+vec3(.09,.035,.19),night);
+    c=mix(c,mix(c,vec3(dot(c,vec3(.3,.59,.11))),.62)*vec3(.437,.53,.61)+vec3(.025,.032,.046),night);
     return mix(c,mist,1.-exp(-haze*max(0.,distance(P,cameraPosition)-10.)));
   }
   vec3 sky(vec3 dir){
     float a=smoothstep(-.2,.84,dir.z);
     vec3 day=mix(vec3(.86,.99,1.),vec3(.18,.59,1.),a);
     vec3 dusk=mix(vec3(1.,.55,.26),vec3(.22,.09,.53),a);
-    return mix(mix(day,dusk,sundown),mix(vec3(.52,.085,.464),vec3(.021,.092,.369),a),night);
+    return mix(mix(day,dusk,sundown),mix(vec3(.186,.169,.161),vec3(.024,.057,.118),a),night);
   }`
 // Shallow tiled pool. The closest nozzle in each tier drives its own wavetrain.
 const pool=shader+`
